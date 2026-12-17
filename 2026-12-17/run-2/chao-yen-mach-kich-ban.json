@@ -1,0 +1,7 @@
+{"title":"Cháo yến mạch rau củ 5 phút","caption":"Bữa sáng no tới trưa chỉ trong 5 phút. Lưu lại để làm sáng mai nhé!","hashtags":["5phuthealthy","anchay","buasang"],"mood":"warm",
+"hook":{"say":"Bữa sáng no tới trưa, chỉ mất 5 phút.","screen":"NO TỚI TRƯA","screen2":"chỉ 5 phút"},
+"beats":[
+{"say":"Cho nửa chén yến mạch và một chén nước vào nồi, đun sôi.","screen":"Yến mạch + nước","sub":"nửa chén : một chén","visual":"broll","broll":"oatmeal pot","emoji":"🥣"},
+{"say":"Thêm cà rốt, nấm và rau cải thái nhỏ, nấu thêm ba phút.","screen":"Rau củ thái nhỏ","sub":"cà rốt, nấm, cải","visual":"broll","broll":"chopped vegetables","emoji":"🥕"},
+{"say":"Nêm chút muối, tiêu và dầu mè là xong.","screen":"Nêm nhẹ","sub":"muối, tiêu, dầu mè","visual":"broll","broll":"bowl of porridge","emoji":"✨"}],
+"cta":{"say":"Lưu lại để nấu sáng mai nhé.","screen":"LƯU LẠI NGAY","button":"FOLLOW"}}
