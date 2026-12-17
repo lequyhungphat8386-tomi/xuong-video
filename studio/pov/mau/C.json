@@ -1,0 +1,51 @@
+{
+  "ten": "C · Daily sang",
+  "hoc_tu": "tiktok.com/@thaohuong696/video/7620051167623712021 (129s)",
+  "so_do": "~1,2s/cảnh xen cảnh giữ lâu; chữ 'Daily' → 'Daily Vlog' serif nghiêng gõ từng chữ ở góc trên trái, mốc giờ '5:00 am' nhỏ giữa 1/4 trên; chú thích nhỏ giữa khung; cắt thẳng; tối ấm (sáng 89, R-B +23); tiếng gốc + nhạc nhẹ",
+  "nhip": {
+    "canh": 1.3,
+    "canh_ngan_nhat": 0.8
+  },
+  "mo_dau": {
+    "kieu": "khong"
+  },
+  "mau_sac": "",
+  "nhac_mac_dinh": "piano_minimal",
+  "logo_chu": {
+    "chu": "Daily Vlog",
+    "font": "PlayfairDisplay-Italic.ttf",
+    "co": 120,
+    "x": 0.07,
+    "y": 0.085,
+    "hieu_ung": "go_chu",
+    "toc_do_go": 9,
+    "dai": 3.0
+  },
+  "tieu_de": null,
+  "chu_clip": {
+    "font": "BeVietnamPro-Regular.ttf",
+    "co": 38,
+    "y": 0.36,
+    "canh": "giua",
+    "kieu": "bong_nhe",
+    "hieu_ung": "hien",
+    "gio_rieng_dong": true,
+    "gio_font": "BeVietnamPro-Regular.ttf",
+    "gio_co": 46,
+    "gio_kieu": "am",
+    "gio_y": 0.25
+  },
+  "sfx": {
+    "go_chu": [
+      "typewriter_keys_2s",
+      0.14,
+      "mot_lan"
+    ],
+    "chu": [
+      "chime_soft",
+      0.12
+    ]
+  },
+  "ma": "C",
+  "chuyen_canh": "cat_thang"
+}

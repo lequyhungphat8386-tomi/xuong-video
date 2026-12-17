@@ -1,0 +1,55 @@
+{
+  "ten": "A · Một ngày của tôi",
+  "hoc_tu": "tiktok.com/@meowtrenmay/video/7696868577969769735 (45,6s)",
+  "so_do": "30 cảnh, TB 1,5s (trung vị 1,3s); 1,5s đầu là 6 cảnh nhá trước 0,25s; cắt thẳng, không chuyển cảnh, không zoom; ấm sáng (R-B +29, sáng 145); chỉ nhạc, ~115 BPM; làm bằng CapCut",
+  "nhip": {
+    "canh": 1.5,
+    "canh_ngan_nhat": 0.7
+  },
+  "mo_dau": {
+    "kieu": "nha_truoc",
+    "so_canh": 6,
+    "canh": 0.25
+  },
+  "mau_sac": "",
+  "nhac_mac_dinh": "acoustic_warm",
+  "tieu_de": {
+    "dong_tren": "( POV )",
+    "bo_tien_to_pov": true,
+    "font": "BeVietnamPro-Regular.ttf",
+    "co": 46,
+    "y": 0.22,
+    "canh": "giua",
+    "kieu": "bong_nhe",
+    "hieu_ung": "go_chu",
+    "toc_do_go": 22,
+    "dai": 2.4,
+    "tren": "clip_dau"
+  },
+  "chu_clip": {
+    "font": "BeVietnamPro-Regular.ttf",
+    "co": 44,
+    "y": 0.47,
+    "canh": "giua",
+    "kieu": "bong_nhe",
+    "hieu_ung": "go_chu",
+    "toc_do_go": 26,
+    "gio_rieng_dong": true,
+    "gio_font": "BeVietnamPro-Regular.ttf",
+    "gio_co": 48,
+    "gio_kieu": "24h"
+  },
+  "sfx": {
+    "go_chu": [
+      "ui_type_key",
+      0.16
+    ],
+    "chu": null,
+    "nha_truoc": [
+      "camera_shutter_2",
+      0.18
+    ]
+  },
+  "ma": "A",
+  "chuyen_canh": "cat_thang"
+}

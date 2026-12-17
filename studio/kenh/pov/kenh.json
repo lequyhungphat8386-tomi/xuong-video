@@ -1,0 +1,13 @@
+{
+  "ma": "pov",
+  "ten": "POV",
+  "trang_thai": "tam-hoan",
+  "phu_trach": "Claude tài khoản chính",
+  "kich_ban": "pov-yeu-cau/ (phiếu Telegram, không dùng kich-ban/)",
+  "may_dung": null,
+  "ghi_chu_may_dung": "Dựng bằng workflow riêng .github/workflows/dung-pov.yml → studio/pov/dung_pov.py. Không đi qua dung_kenh.py.",
+  "phong_cach": "studio/pov/mau/B.json",
+  "ghi_chu_phong_cach": "POV đã là dữ liệu từ đầu: mỗi mẫu edit 1 file studio/pov/mau/<A|B|C|D>.json. Anh chốt mẫu B (07/12).",
+  "workflow": ".github/workflows/dung-pov.yml",
+  "qc": ["Sheet POV: tab Tiêu chuẩn QC (mã E)", "tomi-claude/qc-chung.md"]
+}

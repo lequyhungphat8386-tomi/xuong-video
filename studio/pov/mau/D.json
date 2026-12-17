@@ -1,0 +1,42 @@
+{
+  "ten": "D · POV lang thang",
+  "hoc_tu": "tiktok.com/@dinhlinh235/video/7590725013292993812 (60s, series 'Phần N')",
+  "so_do": "góc nhìn thứ nhất, cầm tay, ~0,9s/cảnh; dòng 'POV: ...' chữ trắng đậm viền tối đứng yên ở trên suốt video; lời thoại/chú thích chữ trắng nhỏ ở dưới; cắt thẳng; màu dịu; nhạc suốt video",
+  "nhip": {
+    "canh": 1.0,
+    "canh_ngan_nhat": 0.6
+  },
+  "mo_dau": {
+    "kieu": "khong"
+  },
+  "mau_sac": "",
+  "nhac_mac_dinh": "mellow",
+  "tieu_de": {
+    "tien_to": "POV: ",
+    "font": "BeVietnamPro-Bold.ttf",
+    "co": 52,
+    "y": 0.15,
+    "canh": "giua",
+    "kieu": "vien",
+    "hieu_ung": "hien",
+    "dai": "het",
+    "tren": "ca_video"
+  },
+  "chu_clip": {
+    "font": "BeVietnamPro-SemiBold.ttf",
+    "co": 42,
+    "y": 0.77,
+    "canh": "giua",
+    "kieu": "vien_mong",
+    "hieu_ung": "hien",
+    "gio_rieng_dong": false
+  },
+  "sfx": {
+    "chu": [
+      "ui_click_soft",
+      0.14
+    ]
+  },
+  "ma": "D",
+  "chuyen_canh": "cat_thang"
+}

@@ -1,0 +1,53 @@
+{
+  "_ghi_chu": "Phong cách edit kênh Tin Chay. Máy dựng studio/tin-chay/dung_tin.py đọc file này. Mọi góp ý sửa video của anh: ghi vào tab Tiêu chuẩn QC Sheet Tin chay TRƯỚC, rồi sửa số ở đây. Màu ghi [R,G,B].",
+  "khung": {"rong": 1080, "cao": 1920, "fps": 30},
+  "bo_cuc": {
+    "dai_xanh_y": 1440,
+    "chuyen_mo": 260,
+    "le_trai_phai": 120,
+    "le_tren": 150,
+    "cot_nut_phai": 900
+  },
+  "mau": {
+    "xanh_dam": [8, 46, 26],
+    "xanh": [20, 83, 45],
+    "xanh_nhat": [74, 222, 128],
+    "nhan_theo_kieu": {"tin-nong": [234, 88, 12], "ke-chuyen": [22, 163, 74]}
+  },
+  "chu": {
+    "nguon": ["Medium", 24],
+    "chu_thich_anh": ["Medium", 26],
+    "nhan": ["ExtraBold", 30],
+    "nhan_nho": ["ExtraBold", 23],
+    "phu_de": ["ExtraBold", 54],
+    "tieu_de_mo_dau": ["oswald", 104],
+    "the_bao_ten": ["Bold", 34],
+    "the_bao_ngay": ["Medium", 28],
+    "the_bao_tieu_de": ["ExtraBold", 52],
+    "ket_thuc": ["ExtraBold", 58],
+    "ket_thuc_nho": ["Medium", 34],
+    "ngay": ["Bold", 28],
+    "tieu_de_dai_xanh": ["oswald", 66]
+  },
+  "phu_de": {
+    "_ghi_chu": "QC P5 (anh góp ý 15/12): mỗi đoạn phụ đề là 1 cụm nghĩa liền mạch, câu dài ngắt ở dấu câu/ranh giới cụm, không để từ lẻ trôi sang đoạn sau. Đoạn phải vừa tối đa 2 dòng trong dải xanh.",
+    "toi_da_dong": 2,
+    "toi_da_tu": 10,
+    "toi_thieu_tu": 3
+  },
+  "giong": {
+    "edge_theo_kieu": {"tin-nong": {"rate": "+12%", "pitch": "+2Hz"}, "ke-chuyen": {"rate": "+12%", "pitch": "+3Hz"}},
+    "gemini_giong": "Leda",
+    "gemini_mo_ta_theo_kieu": {
+      "tin-nong": "Young Vietnamese female news anchor. Fast, crisp, confident and energetic delivery, like a modern social-media news bulletin. Clear northern Vietnamese pronunciation.",
+      "ke-chuyen": "Young Vietnamese female storyteller. Warm, gentle and inspiring, but with a lively, brisk pace like a social-media story video, never slow. Clear northern Vietnamese pronunciation."
+    },
+    "toc_do_chuan_tu_moi_giay": 4.0,
+    "tempo_theo_kieu": {"tin-nong": 1.10, "ke-chuyen": 1.10}
+  },
+  "am_thanh": {
+    "nhac_theo_kieu": {"tin-nong": "news_bg.mp3", "ke-chuyen": "piano_minimal.mp3"},
+    "am_luong_nhac": 0.13,
+    "lufs": -14
+  }
+}

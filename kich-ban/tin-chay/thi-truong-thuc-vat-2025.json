@@ -1,0 +1,55 @@
+{
+ "title": "Thị trường thực phẩm thực vật 2025",
+ "caption": "Thực phẩm từ thực vật đang chững lại ở Mỹ nhưng vẫn tăng trên toàn cầu 🌱\n• Doanh số toàn cầu thịt và sữa thực vật năm 2025: tăng 3%, đạt 28,9 tỷ USD\n• Riêng Mỹ: 7,9 tỷ USD, giảm nhẹ so với năm trước\n• Rào cản lớn nhất vẫn là hương vị, kết cấu và giá\nNguồn: FoodNavigator, 17/11/2026 (foodnavigator.com)",
+ "hashtags": [
+  "tinchay",
+  "thucphamthucvat",
+  "anchay"
+ ],
+ "mood": "news",
+ "hook": {
+  "say": "Thịt và sữa thực vật năm qua bán được bao nhiêu?",
+  "screen": "28,9 TỶ USD",
+  "screen2": "thị trường toàn cầu 2025"
+ },
+ "beats": [
+  {
+   "say": "Theo FoodNavigator, doanh số thịt và sữa thực vật toàn cầu năm 2025 tăng ba phần trăm, đạt hai mươi tám phẩy chín tỷ đô la.",
+   "screen": "Toàn cầu +3%",
+   "sub": "28,9 tỷ USD năm 2025",
+   "visual": "broll",
+   "broll": "growth chart",
+   "emoji": "📈"
+  },
+  {
+   "say": "Riêng nước Mỹ đạt bảy phẩy chín tỷ đô la, giảm nhẹ so với năm trước.",
+   "screen": "Mỹ: 7,9 tỷ USD",
+   "sub": "giảm nhẹ so với 2024",
+   "visual": "broll",
+   "broll": "supermarket",
+   "emoji": "🇺🇸"
+  },
+  {
+   "say": "Rào cản lớn nhất vẫn là hương vị, kết cấu và giá, nên các hãng đang tập trung làm sản phẩm ngon hơn và rẻ hơn.",
+   "screen": "Ngon hơn, rẻ hơn",
+   "sub": "hương vị, kết cấu, giá",
+   "visual": "broll",
+   "broll": "plant based food",
+   "emoji": "🌱"
+  }
+ ],
+ "cta": {
+  "say": "Theo dõi Tin Chay để cập nhật tin ngành chay mỗi ngày.",
+  "screen": "NGUỒN: FOODNAVIGATOR",
+  "button": "FOLLOW"
+ },
+ "sources": [
+  {
+   "title": "What will bring consumers back to plant-based meat and dairy?",
+   "publisher": "FoodNavigator",
+   "author": "Elizabeth Crawford",
+   "date": "2026-11-17",
+   "page": "https://www.foodnavigator.com/Article/2026/11/17/plant-based-foods-what-will-bring-consumers-back/"
+  }
+ ]
+}

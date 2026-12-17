@@ -1,0 +1,16 @@
+{
+  "ma": "ommani",
+  "ten": "Nhà máy sữa hạt Ommani",
+  "trang_thai": "dang-chay",
+  "theo_thu_muc": true,
+  "phu_trach": "Claude tài khoản 2 (tk2). Bên tài khoản chính KHÔNG sửa máy dựng/phong cách kênh này.",
+  "kich_ban": "kich-ban/ommani/",
+  "may_dung": null,
+  "ghi_chu_may_dung": "Hiện dựng trên nhánh ommani-thu bằng workflow riêng (ommani-dung.yml → studio/ommani/dung.py). Trên main, khi may_dung = null thì dung-video.yml dựng bằng máy dựng chung (topic_video). Khi đưa máy dựng riêng về main: điền may_dung dạng [\"python\", \"studio/ommani/dung.py\", \"{kich_ban}\", \"{ra}\", ...] để dung-video.yml dựng được.",
+  "phong_cach": "studio/kenh/ommani/phong-cach.json (tk2 tạo khi cần; tham khảo tab Khuôn dựng K1–K12 Sheet Ommani)",
+  "workflow": "nhánh ommani-thu: .github/workflows/ommani-*.yml",
+  "qc": [
+    "Sheet Ommani: tab Khuôn dựng (K1, K2...)",
+    "tomi-claude/qc-chung.md"
+  ]
+}

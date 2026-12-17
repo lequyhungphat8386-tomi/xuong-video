@@ -1,0 +1,11 @@
+{
+  "ma": "mac-dinh",
+  "ten": "Máy dựng chung (kênh chưa có máy riêng, bài thử)",
+  "trang_thai": "dang-chay",
+  "kich_ban": "kich-ban/thu-nghiem/ và kênh chưa đăng ký",
+  "may_dung": ["node", "studio/scripts/topic_video.mjs", "{tieu_de}", "--out", "out/{ten}", "--script", "{kich_ban}",
+               "--voice", "{giong}", "--export", "--quality", "{chat_luong}", "{them}"],
+  "ra_tim_trong": "out/{ten}",
+  "phong_cach": null,
+  "workflow": ".github/workflows/dung-video.yml (nhánh main)"
+}

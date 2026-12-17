@@ -1,0 +1,16 @@
+{
+  "ma": "tram-tra-chay",
+  "ten": "Trạm trà & chay Behapy",
+  "trang_thai": "dang-chay",
+  "theo_thu_muc": true,
+  "phu_trach": "Claude tài khoản 2 (tk2). Bên tài khoản chính KHÔNG sửa máy dựng/phong cách kênh này.",
+  "kich_ban": "kich-ban/tram-tra-chay/",
+  "may_dung": null,
+  "ghi_chu_may_dung": "Hiện dựng trên nhánh behapy-video bằng workflow riêng (behapy-video.yml → studio/tram-tra-chay/dung_behapy.py). Trên main, khi may_dung = null thì dung-video.yml dựng bằng máy dựng chung (topic_video). Khi đưa máy dựng riêng về main: điền may_dung dạng [\"python\", \"studio/tram-tra-chay/dung_behapy.py\", \"{kich_ban}\", \"{ra}\"].",
+  "phong_cach": "studio/kenh/tram-tra-chay/phong-cach.json (tk2 tạo khi cần)",
+  "workflow": "nhánh behapy-video: .github/workflows/behapy-*.yml",
+  "qc": [
+    "Sheet dự án Behapy của tk2",
+    "tomi-claude/qc-chung.md"
+  ]
+}

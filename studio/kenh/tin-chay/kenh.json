@@ -1,0 +1,11 @@
+{
+  "ma": "tin-chay",
+  "ten": "Tin Chay",
+  "trang_thai": "dang-chay",
+  "phu_trach": "Claude tài khoản chính (thread Tin Chay)",
+  "kich_ban": "kich-ban/tin-chay/",
+  "may_dung": ["python", "studio/tin-chay/dung_tin.py", "{kich_ban}", "{ra}", "--voice", "{giong}"],
+  "phong_cach": "studio/kenh/tin-chay/phong-cach.json",
+  "workflow": ".github/workflows/dung-video.yml (nhánh main)",
+  "qc": ["Sheet Tin chay: tab Tiêu chuẩn QC (mã G, A, V, H...)", "tomi-claude/tin-chay-hang-ngay.md", "tomi-claude/qc-chung.md"]
+}

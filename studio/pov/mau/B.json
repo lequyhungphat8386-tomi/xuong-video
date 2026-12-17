@@ -1,0 +1,57 @@
+{
+  "ten": "B · Vlog routine",
+  "hoc_tu": "tiktok.com/@chillwithlannie/video/7590723603289754901 (73s)",
+  "so_do": "~1,0s/cảnh, có cụm cắt 0,4s; 3,4s đầu: tiêu đề đậm + dòng phụ giãn chữ đứng yên trên chuỗi cảnh cắt nhanh 0,45s; chữ từng đoạn nhỏ (giờ + 1 dòng) ở 1/3 trên; cắt thẳng; màu tự nhiên (R-B ~0, sáng 113); chỉ nhạc nhẹ ~70 BPM",
+  "nhip": {
+    "canh": 1.0,
+    "canh_ngan_nhat": 0.6
+  },
+  "mo_dau": {
+    "kieu": "chuoi_tieu_de",
+    "canh": 0.45,
+    "dai": 3.4
+  },
+  "mau_sac": "",
+  "nhac_mac_dinh": "lofi",
+  "tieu_de": {
+    "bo_tien_to_pov": true,
+    "font": "BeVietnamPro-Bold.ttf",
+    "co": 74,
+    "y": 0.35,
+    "canh": "giua",
+    "kieu": "bong_dam",
+    "hieu_ung": "hien",
+    "dai": 3.4,
+    "tren": "mo_dau",
+    "phu_de": {
+      "font": "BeVietnamPro-Regular.ttf",
+      "co": 38,
+      "gian_chu": 6,
+      "lay_tu": "ghi_chu"
+    }
+  },
+  "chu_clip": {
+    "font": "BeVietnamPro-SemiBold.ttf",
+    "co": 36,
+    "y": 0.3,
+    "canh": "giua",
+    "kieu": "bong_nhe",
+    "hieu_ung": "hien",
+    "gio_rieng_dong": true,
+    "gio_font": "BeVietnamPro-SemiBold.ttf",
+    "gio_co": 40,
+    "gio_kieu": "24h"
+  },
+  "sfx": {
+    "chu": [
+      "pop_2",
+      0.16
+    ],
+    "tieu_de": [
+      "whoosh_7",
+      0.2
+    ]
+  },
+  "ma": "B",
+  "chuyen_canh": "cat_thang"
+}
