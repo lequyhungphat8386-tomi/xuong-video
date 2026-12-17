@@ -39,6 +39,17 @@ export const LopChu: React.FC<{c: Chu}> = ({c}) => {
         </div>
       );
     }
+    case 'moc_gio': { // "8:00|Đi mua hoa"
+      const [gio, ...hd] = c.noi_dung.split('|');
+      return (
+        <div style={{...goc, top: height * 0.14, textShadow: vien, opacity: vao}}>
+          <div style={{fontSize: co, lineHeight: 1}}>{gio.trim()}</div>
+          {hd.length > 0 && <div style={{fontSize: ts.co_phu ?? 36, fontWeight: 600, marginTop: 8}}>{hd.join('|').trim()}</div>}
+        </div>
+      );
+    }
+    case 'dem_so':
+      return <div style={{position: 'absolute', left: '50%', top: '48%', fontFamily: FONT, fontWeight: 800, fontSize: co, color: '#fff', textShadow: vien, transform: `translateY(${(1 - vao) * 20}px)`, opacity: vao}}>{c.noi_dung}</div>;
     case 'chip_tu_khoa':
       return (
         <div style={{...goc, top: height * 0.72, opacity: vao, transform: `translateX(${(1 - vao) * -60}px)`}}>

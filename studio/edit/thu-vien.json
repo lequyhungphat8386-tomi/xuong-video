@@ -7005,7 +7005,7 @@
 "ma": "pov_doi_thuong",
 "ten": "POV đời thường",
 "nhom": "pov",
-"mo_ta": "Clip quay thật, cắt theo nhịp nhạc, phụ đề tô từ, giữ màu gốc (anh chốt mẫu B 07/12)",
+"mo_ta": "POV đời thường (rút từ 3 video mẫu anh gửi 17/12): kể theo mốc giờ, cắt nhanh 1,3–2,8s/cảnh, xen góc tay thứ nhất + góc đặt máy rộng, giữ tiếng gốc, chữ ít",
 "tags": [
 "pov"
 ],
@@ -7021,9 +7021,19 @@
 "nhac_mood": "lofi",
 "giu_mau_goc": true,
 "nhip_canh_giay": [
-1.2,
-3.0
-]
+1.3,
+2.8
+],
+"hook": "0-3s: nhãn (POV) hoặc màn hình báo thức + số tập",
+"nhan_moc_gio": "giờ to giữa trên (vd 3:50) + 1 dòng hành động nhỏ",
+"xen_goc": [
+"tay thứ nhất",
+"đặt máy rộng thấy người"
+],
+"dem_so": "lặp thao tác thì hiện +1 +2 +3",
+"am_thanh": "giữ tiếng gốc (ASMR) + nhạc nhỏ",
+"ket": "mốc giờ hoàn thành (vd 16:00 Hoàn thành)",
+"chu_it": true
 },
 "tep": null,
 "nguon": "tự viết (TOMI)",
@@ -7048,6 +7058,45 @@
 "tep": null,
 "nguon": "tự viết (TOMI)",
 "giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "kieu_chu",
+"ma": "moc_gio",
+"ten": "Mốc giờ POV",
+"nhom": "nhan",
+"mo_ta": "Giờ chữ to đậm giữa trên + 1 dòng hành động nhỏ bên dưới",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"font": "BeVietnamPro-ExtraBold",
+"co": 96,
+"co_phu": 36,
+"mau": "#ffffff",
+"vi_tri": "tren_giua"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "OFL",
+"dung_cong_khai": true
+},
+{
+"loai": "kieu_chu",
+"ma": "dem_so",
+"ten": "Đếm số +1",
+"nhom": "nhan",
+"mo_ta": "Số nhỏ +1, +2… bật cạnh vật khi lặp thao tác",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"co": 40,
+"mau": "#ffffff"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "OFL",
 "dung_cong_khai": true
 }
 ]
