@@ -39,6 +39,17 @@
     0.75,
     0.72
    ]
+  },
+  {
+   "url": "https://images2.thanhnien.vn/528068263637045248/2026/12/15/tnw-3-17973456498191904725284.jpg",
+   "chu_thich": "Ảnh: Trần Kha/Thanh Niên",
+   "ghi_chu": "cắt cận lớp tiếng Anh (1280px gốc, phần cắt 921px)",
+   "cat": [
+    0.14,
+    0.1,
+    0.86,
+    0.9
+   ]
   }
  ],
  "caption": "GHÉ TRẠM DỪNG CHÂN 0 ĐỒNG, TỰ NẤU MÌ, TỰ RỬA TÔ\n\nTại số 28 đường 59, phường An Khánh (TP.HCM), trong trụ sở Hội Chữ thập đỏ phường, có một trạm dừng chân 0 đồng mở từ 8 giờ đến 17 giờ mỗi ngày, kể cả thứ bảy, chủ nhật. Người lỡ bữa ghé tự nấu mì, ăn xong tự rửa tô cho người sau.\n\nTrạm hoạt động theo tiêu chí \"ai cần đến lấy, ai thừa đến cho\". Nơi đây vốn là cửa hàng 0 đồng thành lập từ tháng 7/2022, mùng 1 và 15 âm lịch hằng tháng còn phát suất ăn chay miễn phí.\n\nMỗi tối từ 18 giờ đến 19 giờ 30 có lớp tiếng Anh miễn phí: 3 lớp cho người lao động, 1 lớp cho trẻ 8 - 10 tuổi, với 8 giáo viên và 4 trợ giảng. Hội còn phối hợp bác sĩ khám bệnh, bốc thuốc y học cổ truyền miễn phí cho người nghèo.\n\nTheo Báo Thanh Niên",
@@ -59,8 +70,8 @@
    "page": "https://thanhnien.vn/ghe-tram-dung-chan-0-dong-tu-nau-mi-tu-rua-to-185261215214516078.htm"
   }
  ],
- "qc": "Lô 18/12. N2: Thanh Niên 16/12/2026 (2 ngày). Câu chuyện cộng đồng, có phát suất ăn chay mùng 1 và 15. N8: không nhắc trứng, xúc xích (bài bản 16/12 có nêu đồ quyên góp), chỉ nói mì gói. Không thương hiệu mì (N1). Khác bài cơm tấm chay 10.000 đồng (12/12) và nhà trọ 0 đồng. A1: 4 ảnh gốc của bài; bản 2: bỏ ảnh 'tnw-box' (ô chữ 394px, trượt V1), thay bằng ảnh cắt cận biển Hội Chữ thập đỏ từ ảnh 1; không cảnh nào lặp ảnh liền trước.",
- "phien_ban": 2,
+ "qc": "Lô 18/12. N2: Thanh Niên 16/12/2026 (2 ngày). Câu chuyện cộng đồng, có phát suất ăn chay mùng 1 và 15. N8: không nhắc trứng, xúc xích (bài bản 16/12 có nêu đồ quyên góp), chỉ nói mì gói. Không thương hiệu mì (N1). Khác bài cơm tấm chay 10.000 đồng (12/12) và nhà trọ 0 đồng. A1: 4 ảnh gốc của bài; bản 2: bỏ ảnh 'tnw-box' (ô chữ 394px, trượt V1), thay bằng ảnh cắt cận biển Hội Chữ thập đỏ từ ảnh 1; không cảnh nào lặp ảnh liền trước. Bản 3 (anh góp ý 17/12 'lặp lại 1 ảnh quá nhiều'): bản 2 có 8/12 cảnh là ảnh tòa nhà (ảnh 1 + ảnh cắt biển). Gộp câu còn 9 cảnh, thêm ảnh cắt cận lớp học; ảnh tòa nhà còn 2 cảnh + 2 cảnh biển (1 cảnh nằm sau thẻ báo), mỗi khung ảnh tối đa 2 lần trong thân bài (QC A2).",
+ "phien_ban": 3,
  "gio_dang": "12:00",
  "cau": [
   {
@@ -69,25 +80,17 @@
    "loai": "intro"
   },
   {
-   "anh": 1,
+   "anh": 3,
    "doc": "Theo báo Thanh Niên, trạm dừng chân 0 đồng nằm ở số 28 đường 59, phường An Khánh, ngay trong trụ sở Hội Chữ thập đỏ phường.",
    "loai": "the-bao"
   },
   {
-   "anh": 3,
-   "doc": "Trạm mở từ 8 giờ sáng đến 5 giờ chiều tất cả các ngày trong tuần."
-  },
-  {
-   "anh": 0,
-   "doc": "Ở đây có sẵn bình đun nước và mì gói, khách tự nấu, ăn xong tự rửa tô cho người sau."
+   "anh": 1,
+   "doc": "Trạm mở từ 8 giờ sáng đến 5 giờ chiều tất cả các ngày trong tuần. Ở đây có sẵn bình đun nước và mì gói, khách tự nấu, ăn xong tự rửa tô cho người sau."
   },
   {
    "anh": 3,
-   "doc": "Ông Phạm Đức Hùng, Chủ tịch Hội Chữ thập đỏ phường, cho biết trạm ra đời vì nhiều điểm phát cơm chỉ phục vụ theo giờ cố định."
-  },
-  {
-   "anh": 2,
-   "doc": "Trạm hoạt động theo tiêu chí, ai cần đến lấy, ai thừa đến cho."
+   "doc": "Ông Phạm Đức Hùng, Chủ tịch Hội Chữ thập đỏ phường, cho biết trạm ra đời vì nhiều điểm phát cơm chỉ phục vụ theo giờ cố định. Trạm hoạt động theo tiêu chí, ai cần đến lấy, ai thừa đến cho."
   },
   {
    "anh": 0,
@@ -102,15 +105,11 @@
    "doc": "Bà Huỳnh Thị Mỹ Vân, 80 tuổi, giáo viên về hưu, gắn bó với trạm nhiều năm, hướng dẫn người dân chọn đồ và giới thiệu lớp học."
   },
   {
-   "anh": 3,
-   "doc": "Bà Nguyễn Thị Minh Thuận, 65 tuổi, nói việc thiện nguyện mang lại niềm vui cho cả người nhận lẫn người trao."
+   "anh": 4,
+   "doc": "Bà Nguyễn Thị Minh Thuận, 65 tuổi, nói việc thiện nguyện mang lại niềm vui cho cả người nhận lẫn người trao. Hội còn phối hợp với bác sĩ khám bệnh, bốc thuốc y học cổ truyền miễn phí cho người nghèo."
   },
   {
-   "anh": 2,
-   "doc": "Hội còn phối hợp với bác sĩ khám bệnh, bốc thuốc y học cổ truyền miễn phí cho người nghèo."
-  },
-  {
-   "anh": 0,
+   "anh": 1,
    "doc": "Theo dõi Tin Chay để cập nhật tin tức mới nhất và những câu chuyện về ngành chay.",
    "loai": "outro"
   }
