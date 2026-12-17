@@ -1,0 +1,199 @@
+name: Dựng video
+
+# Dựng video từ kịch bản JSON trong kich-ban/ trên máy chủ GitHub (máy anh không cần bật).
+# - Tự chạy khi đẩy kịch bản mới/sửa vào kich-ban/**.json
+# - Hoặc bấm tay: Actions → Dựng video → Run workflow
+# Video thành phẩm tải ở mục Artifacts của lần chạy.
+
+on:
+  push:
+    branches: [main]  # chỉ dựng trên main: nhánh phụ dựng trùng sẽ tốn lượt Gemini (10 lượt/ngày) mà không gửi về TOMI
+    paths:
+      - 'kich-ban/**.json'
+  workflow_dispatch:
+    inputs:
+      kich_ban:
+        description: 'Đường dẫn kịch bản (vd kich-ban/thu-nghiem/chao-yen-mach.json)'
+        required: true
+        default: 'kich-ban/thu-nghiem/chao-yen-mach.json'
+      giong:
+        description: 'Giọng đọc'
+        required: true
+        default: 'edge:vi-VN-HoaiMyNeural'
+        type: choice
+        options: ['edge:vi-VN-HoaiMyNeural', 'edge:vi-VN-NamMinhNeural']
+      anh_that:
+        description: 'Lấy ảnh thật (Pexels/Pixabay/Openverse/Wikimedia) cho các cảnh'
+        type: boolean
+        default: true
+      chat_luong:
+        description: 'Độ phân giải'
+        type: choice
+        default: '1080'
+        options: ['720', '1080']
+
+permissions:
+  contents: write
+  id-token: write   # để gửi video về app TOMI (Supabase) mà không cần lưu bí mật
+
+concurrency:
+  group: dung-video-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  dung:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      PUPPETEER_SKIP_DOWNLOAD: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Chọn kịch bản cần dựng
+        id: chon
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "${{ inputs.kich_ban }}" > /tmp/ds.txt
+          else
+            git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'kich-ban/*.json' 'kich-ban/**/*.json' > /tmp/ds.txt 2>/dev/null || true
+            [ -s /tmp/ds.txt ] || echo "kich-ban/thu-nghiem/chao-yen-mach.json" > /tmp/ds.txt
+          fi
+          cat /tmp/ds.txt
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Mở kho nhạc/sfx (mã hóa, chưa công khai vì chưa rõ giấy phép)
+        env:
+          AM_THANH_KEY: ${{ secrets.AM_THANH_KEY }}
+        run: |
+          if [ -n "$AM_THANH_KEY" ]; then
+            printf '%s' "$AM_THANH_KEY" > /tmp/amkey
+            openssl enc -d -aes-256-cbc -pbkdf2 -pass file:/tmp/amkey -in ma-hoa/am-thanh.tar.gz.enc | tar xzf - -C studio/assets
+            rm -f /tmp/amkey; ls studio/assets/music | wc -l
+          else
+            echo "::warning::Thiếu secret AM_THANH_KEY: video sẽ không có nhạc/sfx"
+          fi
+
+      - name: Cài ffmpeg, phông chữ
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core fonts-noto-color-emoji >/dev/null
+          ffmpeg -version | head -1
+
+      - name: Cài thư viện
+        run: |
+          pip install -q edge-tts numpy scipy faster-whisper pillow
+          cd studio/scripts && npm install --no-audit --no-fund --silent
+
+      - name: Dựng
+        run: |
+          # Chrome trên máy chủ GitHub cần --no-sandbox (Ubuntu 24.04 chặn sandbox)
+          printf '#!/bin/sh\nexec "%s" --no-sandbox "$@"\n' "$(command -v google-chrome || command -v chromium)" > /tmp/chrome-ns && chmod +x /tmp/chrome-ns
+          export CHROME_PATH=/tmp/chrome-ns
+          GIONG="${{ inputs.giong || 'edge:vi-VN-HoaiMyNeural' }}"
+          CL="${{ inputs.chat_luong || '1080' }}"
+          ANH="${{ github.event_name == 'workflow_dispatch' && inputs.anh_that == false && 'no' || 'yes' }}"
+          # Chưa có mã Pexels/Pixabay thì không lấy ảnh stock (Wikimedia hay lệch món, có thể ra món mặn)
+          [ -z "$PEXELS_API_KEY$PIXABAY_API_KEY" ] && ANH="no"
+          mkdir -p thanh-pham
+          while read -r kb <&3; do
+            [ -f "$kb" ] || { echo "không thấy $kb"; continue; }
+            ten=$(basename "$kb" .json)
+            tieu_de=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['title'])" "$kb")
+            extra=""; [ "$ANH" = "yes" ] && extra="--stock"
+            # ảnh riêng (nếu có): kich-ban/.../<ten>/ chứa jpg/png → dùng thay ảnh stock
+            [ -d "$(dirname "$kb")/$ten" ] && extra="--images $(dirname "$kb")/$ten"
+            # mỗi kênh 1 máy dựng + phong cách riêng (studio/kenh/<kênh>/kenh.json); kịch bản cũ có "may_dung" vẫn chạy y như trước
+            python studio/dung_kenh.py "$kb" "thanh-pham/$ten.mp4" --voice "$GIONG" --quality "$CL" --them="$extra" \
+              || { echo "::warning::Dựng lỗi: $kb"; continue; }
+            [ -f "thanh-pham/$ten.mp4" ] || { echo "bỏ qua $kb (kênh đã hủy hoặc không có video)"; continue; }
+            ffmpeg -v error -y -ss 2 -i "thanh-pham/$ten.mp4" -frames:v 1 "thanh-pham/$ten-khung.jpg" || true
+            cp "$kb" "thanh-pham/$ten-kich-ban.json"
+            [ -f "out/$ten/media/stock/credits.json" ] && cp "out/$ten/media/stock/credits.json" "thanh-pham/$ten-nguon-anh.json"
+          done 3< /tmp/ds.txt
+          ls -la thanh-pham
+
+      - name: Gửi video về app TOMI
+        env:
+          TOMI_URL: ${{ secrets.TOMI_URL }}
+          DRIVE_URL: ${{ secrets.DRIVE_WEBAPP_URL }}
+          DRIVE_TOKEN: ${{ secrets.DRIVE_WEBAPP_TOKEN }}
+        run: |
+          # nhánh thử: chỉ đẩy lên Drive để kiểm tra, không gửi về app TOMI (Edge Function chỉ nhận nhánh main)
+          MAIN=0; [ "$GITHUB_REF" = "refs/heads/main" ] && MAIN=1
+          TOK=$(curl -sS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=tomi-nhan-video" | python -c "import json,sys;print(json.load(sys.stdin)['value'])")
+          while read -r kb <&3; do
+            ten=$(basename "$kb" .json); kenh=$(basename "$(dirname "$kb")")
+            [ "$kenh" = "thu-nghiem" ] && { echo "bỏ qua bài thử $kb"; continue; }
+            [ -f "thanh-pham/$ten.mp4" ] || { echo "không có video $ten"; continue; }
+            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "thanh-pham/$ten.mp4")
+            echo '{}' > /tmp/drive.json
+            if [ -n "$DRIVE_URL" ] && [ -n "$DRIVE_TOKEN" ]; then
+              # video lên Google Drive của anh (thư mục TOMI video/<kênh>/<ngày>), TOMI chỉ giữ link
+              python - "thanh-pham/$ten.mp4" "$kenh" > /tmp/drive-req.json <<'PY'
+          import base64, datetime, json, os, sys
+          f, kenh = sys.argv[1:3]
+          ngay = (datetime.datetime.utcnow() + datetime.timedelta(hours=7)).strftime("%Y-%m-%d")
+          print(json.dumps({"k": os.environ["DRIVE_TOKEN"], "kenh": kenh, "ngay": ngay, "ten": os.path.basename(f), "mime": "video/mp4",
+                            "data": base64.b64encode(open(f, "rb").read()).decode()}))
+          PY
+              curl -sS -L --fail-with-body -H "Content-Type: application/json" --data-binary @/tmp/drive-req.json "$DRIVE_URL" > /tmp/drive.json \
+                || { echo "::warning::Lên Drive lỗi: $(head -c 300 /tmp/drive.json)"; echo '{}' > /tmp/drive.json; }
+              echo "Drive: $(head -c 300 /tmp/drive.json)"
+            fi
+            python - "$kb" "$kenh" "$dur" "thanh-pham/$ten-nguon-anh.json" /tmp/drive.json > /tmp/meta.json <<'PY'
+          import json, os, sys
+          kb, kenh, dur, src, drv = sys.argv[1:6]
+          s = json.load(open(kb))
+          try:
+              d = json.load(open(drv))
+          except Exception:
+              d = {}
+          m = {"channel": kenh, "script_path": kb, "script": s, "duration": float(dur or 0),
+               "sources": json.load(open(src)) if os.path.exists(src) else s.get("sources", [])}
+          if d.get("ok") and d.get("id"):
+              m["drive"] = {"id": d["id"], "url": d.get("url")}
+          print(json.dumps(m, ensure_ascii=False))
+          PY
+            extra=(); [ -f "thanh-pham/$ten-khung.jpg" ] && extra=(-F "thumb=@thanh-pham/$ten-khung.jpg;type=image/jpeg")
+            [ "$MAIN" = 1 ] || { echo "nhánh thử: bỏ qua gửi TOMI"; continue; }
+            vid=(-F "video=@thanh-pham/$ten.mp4;type=video/mp4")  # luôn gửi bản xem duyệt; TOMI xóa bản này khi anh duyệt, chỉ giữ link Drive
+            curl -sS --fail-with-body -H "Authorization: Bearer $TOK" -F "meta=</tmp/meta.json" \
+              "${vid[@]}" "${extra[@]}" "$TOMI_URL" \
+              || { echo "gửi link Drive chưa được, gửi kèm file video như cũ"; \
+                   curl -sS --fail-with-body -H "Authorization: Bearer $TOK" -F "meta=</tmp/meta.json" \
+                   -F "video=@thanh-pham/$ten.mp4;type=video/mp4" "${extra[@]}" "$TOMI_URL"; }; echo
+          done 3< /tmp/ds.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-thanh-pham
+          path: thanh-pham/
+          retention-days: 30
+
+      - name: Lưu thành phẩm vào nhánh thanh-pham
+        run: |
+          d="$(date -u +%Y-%m-%d)/run-${{ github.run_number }}"
+          git config user.name "TOMI bot"; git config user.email "tomi-bot@users.noreply.github.com"
+          git fetch -q origin thanh-pham 2>/dev/null && git checkout -q -B thanh-pham FETCH_HEAD || git checkout -q --orphan thanh-pham
+          git rm -rq --cached . >/dev/null 2>&1 || true
+          mkdir -p "$d" && cp thanh-pham/* "$d/"
+          # QC: 3 khung hình mỗi video (giây 3, 12, 25) để Claude xem mà không cần tải video
+          for v in "$d"/*.mp4; do
+            [ -f "$v" ] || continue
+            for t in 3 12 25; do ffmpeg -v error -y -ss $t -i "$v" -frames:v 1 -vf scale=360:-1 "${v%.mp4}-qc$t.jpg" || true; done
+          done
+          # nhánh main: video đã lên Drive/TOMI, không lưu mp4 vào git cho kho khỏi nặng
+          [ "${{ github.ref }}" = "refs/heads/main" ] && rm -f "$d"/*.mp4
+          git add "$d" && git commit -qm "Thành phẩm $d" && git push -q origin thanh-pham
+          echo "Đã lưu: $d"
