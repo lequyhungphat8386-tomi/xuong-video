@@ -5,12 +5,17 @@
   "theo_thu_muc": true,
   "phu_trach": "Claude tài khoản 2 (tk2). Bên tài khoản chính KHÔNG sửa máy dựng/phong cách kênh này.",
   "kich_ban": "kich-ban/tram-tra-chay/",
-  "may_dung": null,
-  "ghi_chu_may_dung": "Hiện dựng trên nhánh behapy-video bằng workflow riêng (behapy-video.yml → studio/tram-tra-chay/dung_behapy.py). Trên main, khi may_dung = null thì dung-video.yml dựng bằng máy dựng chung (topic_video). Khi đưa máy dựng riêng về main: điền may_dung dạng [\"python\", \"studio/tram-tra-chay/dung_behapy.py\", \"{kich_ban}\", \"{ra}\"].",
+  "may_dung": [
+    "bash",
+    "studio/tram-tra-chay/dung.sh",
+    "{kich_ban}",
+    "{ra}"
+  ],
+  "ghi_chu_may_dung": "Máy dựng Remotion (TR-K28): dung.sh → tai_nguon.py (cảnh kho Mixkit theo kich-ban/tram-tra-chay/kho-mixkit.txt, clip sản phẩm từ Drive theo secret BEHAPY_CLIP) → dung_behapy.py --props → remotion render. Giọng Gemini Sulafat lưu ở kich-ban/tram-tra-chay/<ten>/giong.wav. Chuyển từ nhánh behapy-video kho TOMI ngày 17/12/2026.",
   "phong_cach": "studio/kenh/tram-tra-chay/phong-cach.json (tk2 tạo khi cần)",
-  "workflow": "nhánh behapy-video: .github/workflows/behapy-*.yml",
+  "workflow": "main: dung-video.yml (dựng + gửi TOMI). Nhánh thử: behapy-remotion.yml (dựng, lưu vào nhánh thanh-pham, không gửi TOMI)",
   "qc": [
-    "Sheet dự án Behapy của tk2",
+    "Sheet dự án Behapy của tk2 (TR-K1…K28)",
     "tomi-claude/qc-chung.md"
   ]
 }

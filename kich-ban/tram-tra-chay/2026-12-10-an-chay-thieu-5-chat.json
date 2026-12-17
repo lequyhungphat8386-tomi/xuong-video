@@ -1,0 +1,190 @@
+{
+ "ten": "2026-12-10-an-chay-thieu-5-chat",
+ "ma": "D01",
+ "title": "Ăn chay dễ thiếu 5 chất: bổ sung thế nào?",
+ "nhac": "acoustic_warm.mp3",
+ "phat_am": {
+  "Behapy": "Bi ha pi",
+  "B12": "B mười hai",
+  "Dragon": "Đra-gơn",
+  "Superfoods": "Su-pơ-phút",
+  "Protein": "Prô-tê-in",
+  "Super": "Su-pơ",
+  "Mix": "Mích",
+  "755.000": "bảy trăm năm mươi lăm nghìn",
+  "269.000": "hai trăm sáu mươi chín nghìn",
+  "500g,": "năm trăm gam,",
+  "500g": "năm trăm gam",
+  "60g": "sáu mươi gam",
+  "30g,": "ba mươi gam,",
+  "30g": "ba mươi gam"
+ },
+ "canh": [
+  {
+   "loi": "Ăn chay mà bữa nào cũng chỉ có cơm với rau, bạn có chắc mình đủ chất?",
+   "chu": "ĂN CHAY\nĐỦ CHẤT CHƯA?",
+   "kho": "kho/com-bat-1.mp4",
+   "clip": "clip/C1.mp4"
+  },
+  {
+   "loi": "Báo Hà Nội Mới dẫn lời chuyên gia Viện Dinh dưỡng Quốc gia: ăn chay không đúng cách dễ thiếu đạm, canxi, sắt, iốt và vitamin B12.",
+   "chu": "5 CHẤT DỄ THIẾU",
+   "nguon": "Nguồn: Báo Hà Nội Mới, 19/09/2024",
+   "kho": "kho/bao-2.mp4",
+   "ds": [
+    {
+     "chu": "Đạm",
+     "khop": "đạm,"
+    },
+    {
+     "chu": "Canxi",
+     "khop": "canxi,"
+    },
+    {
+     "chu": "Sắt",
+     "khop": "sắt,"
+    },
+    {
+     "chu": "Iốt",
+     "khop": "iốt"
+    },
+    {
+     "chu": "Vitamin B12",
+     "khop": "vitamin"
+    }
+   ]
+  },
+  {
+   "loi": "Cách đơn giản là mỗi bữa có đủ bốn nhóm: tinh bột, chất đạm, chất béo, và thật nhiều rau quả.",
+   "chu": "ĐỦ 4 NHÓM MỖI BỮA",
+   "kho": "kho/an-chay-2.mp4",
+   "ds": [
+    {
+     "chu": "Tinh bột",
+     "khop": "tinh bột",
+     "kho": "kho/banh-mi-1.mp4"
+    },
+    {
+     "chu": "Chất đạm",
+     "khop": "chất đạm",
+     "kho": "kho/dau-ga-1.mp4"
+    },
+    {
+     "chu": "Chất béo",
+     "khop": "chất béo",
+     "kho": "kho/bo-1.mp4"
+    },
+    {
+     "chu": "Rau quả",
+     "khop": "rau quả",
+     "kho": "kho/rau-cu-1.mp4"
+    }
+   ]
+  },
+  {
+   "loi": "Đạm thực vật nên lấy từ nhiều nguồn như đậu, đậu phụ và các loại hạt, để đủ các axit amin.",
+   "chu": "ĐẠM: ĂN ĐA DẠNG",
+   "nguon": "Nguồn: NHS (Anh)",
+   "kho": "kho/dau-ha-lan-3.mp4",
+   "ds": [
+    {
+     "chu": "Đậu",
+     "khop": "đậu,",
+     "kho": "kho/dau-ga-1.mp4"
+    },
+    {
+     "chu": "Đậu phụ",
+     "khop": "đậu phụ"
+    },
+    {
+     "chu": "Các loại hạt",
+     "khop": "hạt,",
+     "kho": "kho/hanh-nhan-2.mp4"
+    }
+   ]
+  },
+  {
+   "loi": "Riêng vitamin B12, nên chọn thực phẩm có bổ sung và hỏi ý kiến bác sĩ.",
+   "chu": "B12: HỎI BÁC SĨ",
+   "nguon": "Nguồn: NHS (Anh)",
+   "kho": "kho/vien-uong-3.mp4",
+   "nen": [
+    {
+     "khop": "bác sĩ",
+     "kho": "kho/vien-uong-2.mp4"
+    }
+   ]
+  },
+  {
+   "loi": "Bữa sáng vội, mình hay lắc một ly Protein Super Mix của Dragon Superfoods, có bán tại Behapy.",
+   "chu": "PROTEIN SUPER MIX",
+   "clip": "clip/P1.mp4",
+   "kho": "kho/hoa-qua-2.mp4"
+  },
+  {
+   "loi": "Bột làm từ bốn nguồn đạm thực vật hữu cơ: gạo, đậu Hà Lan, gai dầu và hạnh nhân.",
+   "chu": "4 NGUỒN ĐẠM",
+   "clip": "clip/P2.mp4",
+   "kho": "kho/sua-hat-2.mp4",
+   "ds": [
+    {
+     "chu": "Gạo",
+     "khop": "gạo,"
+    },
+    {
+     "chu": "Đậu Hà Lan",
+     "khop": "đậu hà"
+    },
+    {
+     "chu": "Gai dầu",
+     "khop": "gai"
+    },
+    {
+     "chu": "Hạnh nhân",
+     "khop": "hạnh"
+    }
+   ]
+  },
+  {
+   "loi": "Mỗi lần dùng hai muỗng, khoảng 30g, lắc cùng sữa hạt và hoa quả là xong.",
+   "chu": "2 MUỖNG ≈ 30G\n+ SỮA HẠT",
+   "kho": "kho/may-xay-2.mp4"
+  },
+  {
+   "loi": "Hộp 500g, giá 755.000 đồng trên website Behapy.",
+   "chu": "HỘP 500G\n755.000Đ",
+   "clip": "clip/P1.mp4",
+   "nguon": "Giá tại behapymart.com, 10/12/2026",
+   "an": true
+  },
+  {
+   "loi": "Mua sản phẩm tại link dưới bình luận hoặc nhắn Behapy hỗ trợ nhé.",
+   "chu": "LINK DƯỚI\nBÌNH LUẬN",
+   "kho": "kho/hoa-qua-1.mp4",
+   "clip": "clip/P1.mp4"
+  }
+ ],
+ "caption": "Ăn chay dễ thiếu đạm, canxi, sắt, iốt và vitamin B12 nếu ăn không đúng cách (Báo Hà Nội Mới, 19/09/2024, dẫn lời chuyên gia Viện Dinh dưỡng Quốc gia). Mẹo: mỗi bữa đủ 4 nhóm tinh bột – đạm – chất béo – rau quả; đạm thực vật nên ăn đa dạng nguồn; riêng B12 nên hỏi ý kiến bác sĩ (NHS).\n\nBữa sáng vội: Bột protein hỗn hợp 4 hạt hữu cơ Dragon Superfoods (Protein Super Mix) tại Behapy, từ 4 nguồn đạm thực vật gạo, đậu Hà Lan, gai dầu, hạnh nhân. Dùng 2 muỗng (30g), lắc cùng sữa hạt và hoa quả. Hộp 500g: 755.000đ (behapymart.com, 10/12/2026).\n\nMua sản phẩm tại link dưới bình luận hoặc nhắn Behapy hỗ trợ nhé. Gọi/Zalo 0338.066.889 · www.behapymart.com",
+ "caption_tiktok": "Ăn chay dễ thiếu 5 chất này nếu ăn sai cách, nhớ đủ 4 nhóm mỗi bữa",
+ "hashtags": [
+  "anchay",
+  "dinhduongchay",
+  "behapy",
+  "healthy"
+ ],
+ "sources": [
+  {
+   "title": "Ăn chay trường có nguy cơ gây thiếu chất dinh dưỡng",
+   "publisher": "Hà Nội Mới",
+   "date": "2024-09-19",
+   "page": "https://hanoimoi.vn/an-chay-truong-co-nguy-co-gay-thieu-chat-dinh-duong-678631.html"
+  },
+  {
+   "title": "The vegetarian diet",
+   "publisher": "NHS",
+   "page": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegetarian-diet/"
+  }
+ ],
+ "ghi_chu_kho": "Cảnh kho: Mixkit Stock Video Free License (kho/credits.json)",
+ "link_binh_luan": "https://www.behapymart.com/shop/bot-protein-hon-hop-4-hat-huu-co-dragon-superfoods-500g-protein-super-mix"
+}

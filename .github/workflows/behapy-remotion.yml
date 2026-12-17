@@ -1,0 +1,80 @@
+name: Behapy dựng thử (Remotion)
+
+# Dựng thử video kênh Trạm trà & chay Behapy ở NHÁNH PHỤ (TR-K28), không gửi về app TOMI.
+# Trên main, video Behapy dựng và gửi TOMI bằng dung-video.yml như mọi kênh (máy dựng: studio/tram-tra-chay/dung.sh).
+# Kết quả: nhánh thanh-pham, thư mục behapy/<nhánh>/ (mp4 + ảnh QC).
+on:
+  push:
+    branches-ignore: [main, thanh-pham]
+    paths:
+      - 'kich-ban/tram-tra-chay/**'
+      - 'studio/tram-tra-chay/**'
+      - '.github/workflows/behapy-remotion.yml'
+  workflow_dispatch:
+    inputs:
+      kich_ban:
+        description: 'Kịch bản (để trống = dựng mọi kịch bản Behapy)'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: behapy-remotion-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  dung:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 80
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      BEHAPY_CLIP: ${{ secrets.BEHAPY_CLIP }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Mở kho nhạc/sfx (mã hóa)
+        env:
+          AM_THANH_KEY: ${{ secrets.AM_THANH_KEY }}
+        run: |
+          if [ -n "$AM_THANH_KEY" ]; then
+            printf '%s' "$AM_THANH_KEY" > /tmp/amkey
+            openssl enc -d -aes-256-cbc -pbkdf2 -pass file:/tmp/amkey -in ma-hoa/am-thanh.tar.gz.enc | tar xzf - -C studio/assets
+            rm -f /tmp/amkey
+          else
+            echo "::warning::Thiếu secret AM_THANH_KEY: video sẽ không có nhạc/sfx"
+          fi
+      - name: Cài
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q numpy pillow faster-whisper
+      - name: Dựng
+        run: |
+          O=thanh-pham-behapy; mkdir -p $O
+          if [ -n "${{ inputs.kich_ban }}" ]; then echo "${{ inputs.kich_ban }}" > /tmp/ds.txt; else ls kich-ban/tram-tra-chay/*.json > /tmp/ds.txt; fi
+          while read -r kb; do
+            ten=$(basename "$kb" .json)
+            bash studio/tram-tra-chay/dung.sh "$kb" "$O/$ten.mp4" || { echo "::warning::Dựng lỗi: $kb"; continue; }
+            [ -f "$O/$ten.mp4" ] || continue
+            for t in 2 10 18 26 33 40; do ffmpeg -v error -y -ss $t -i "$O/$ten.mp4" -frames:v 1 -vf scale=360:-1 "$O/$ten-qc$t.jpg" || true; done
+          done < /tmp/ds.txt
+          ls -la $O
+      - name: Lưu vào nhánh thanh-pham
+        run: |
+          O=thanh-pham-behapy; ls $O/*.mp4 >/dev/null 2>&1 || exit 0
+          d="behapy/${GITHUB_REF_NAME//\//-}"
+          git config user.name "TOMI bot"; git config user.email "tomi-bot@users.noreply.github.com"
+          for i in 1 2 3; do
+            git fetch -q origin thanh-pham 2>/dev/null && git checkout -q -f -B thanh-pham FETCH_HEAD || git checkout -q -f --orphan thanh-pham
+            git rm -rq --cached . >/dev/null 2>&1 || true
+            rm -rf "$d"; mkdir -p "$d" && cp $O/* "$d/"
+            git add "$d" && git commit -qm "Behapy dựng thử $d [skip ci]" && git push -q origin thanh-pham && break
+            sleep 5
+          done
+          echo "Đã lưu: $d"

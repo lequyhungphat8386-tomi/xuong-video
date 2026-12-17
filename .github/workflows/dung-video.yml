@@ -48,6 +48,7 @@ jobs:
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      BEHAPY_CLIP: ${{ secrets.BEHAPY_CLIP }}   # kênh Behapy: mã file Drive clip sản phẩm (kho công khai nên không ghi trong git)
       PUPPETEER_SKIP_DOWNLOAD: '1'
     steps:
       - uses: actions/checkout@v4

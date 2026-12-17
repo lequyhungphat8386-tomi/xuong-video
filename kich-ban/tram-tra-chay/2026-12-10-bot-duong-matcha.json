@@ -1,0 +1,153 @@
+{
+ "ten": "2026-12-10-bot-duong-matcha",
+ "ma": "D09",
+ "title": "Bớt đường mỗi ngày: chọn matcha ít ngọt",
+ "nhac": "lofi.mp3",
+ "phat_am": {
+  "Behapy": "Bi ha pi",
+  "latte": "la tê",
+  "Dragon": "Đra-gơn",
+  "Superfoods": "Su-pơ-phút",
+  "Protein": "Prô-tê-in",
+  "Super": "Su-pơ",
+  "Mix": "Mích",
+  "755.000": "bảy trăm năm mươi lăm nghìn",
+  "269.000": "hai trăm sáu mươi chín nghìn",
+  "500g,": "năm trăm gam,",
+  "500g": "năm trăm gam",
+  "60g": "sáu mươi gam",
+  "30g,": "ba mươi gam,",
+  "30g": "ba mươi gam"
+ },
+ "canh": [
+  {
+   "loi": "Ngày nào cũng phải một ly đồ uống ngọt mới chịu được?",
+   "chu": "NGÀY NÀO\nCŨNG UỐNG NGỌT?",
+   "kho": "kho/nuoc-ngot-2.mp4",
+   "nen": [
+    {
+     "khop": "mới chịu",
+     "kho": "kho/duong-2.mp4"
+    }
+   ]
+  },
+  {
+   "loi": "Tổ chức Y tế Thế giới khuyên: đường tự do nên dưới mười phần trăm năng lượng mỗi ngày.",
+   "chu": "ĐƯỜNG TỰ DO",
+   "so": "< 10%",
+   "nguon": "Nguồn: WHO – Healthy diet",
+   "kho": "kho/duong-1.mp4"
+  },
+  {
+   "loi": "Đường tự do là đường cho thêm vào đồ ăn uống, kể cả mật ong và siro.",
+   "chu": "ĐƯỜNG TỰ DO LÀ GÌ?",
+   "kho": "kho/nuoc-ngot-1.mp4",
+   "ds": [
+    {
+     "chu": "Đường cho thêm",
+     "khop": "cho thêm"
+    },
+    {
+     "chu": "Mật ong",
+     "khop": "mật",
+     "kho": "kho/mat-ong-2.mp4"
+    },
+    {
+     "chu": "Siro",
+     "khop": "siro",
+     "kho": "kho/siro-3.mp4"
+    }
+   ]
+  },
+  {
+   "loi": "Với người ăn khoảng hai nghìn ca lo mỗi ngày, tính ra chưa tới năm mươi gam đường.",
+   "chu": "2.000 kcal/ngày",
+   "so": "< 50g",
+   "nguon": "Tính từ khuyến nghị WHO",
+   "kho": "kho/an-lanh-1.mp4"
+  },
+  {
+   "loi": "Mình đổi sang Matcha Ô Long Nhài của Behapy: trà ô long Bảo Lộc xay chậm thành bột, thơm nhẹ hương hoa nhài.",
+   "chu": "MATCHA Ô LONG NHÀI",
+   "clip": "clip/M1.mp4",
+   "kho": "kho/tra-1.mp4"
+  },
+  {
+   "loi": "Pha với sữa thực vật, không đường hoặc chỉ một chút, là có ly latte mát lành.",
+   "chu": "TỰ PHA, ÍT ĐƯỜNG",
+   "clip": "clip/M2.mp4",
+   "kho": "kho/sua-hat-2.mp4"
+  },
+  {
+   "loi": "Nhà sản xuất cho biết sản phẩm không dùng hương liệu tổng hợp, không phẩm màu, không chất bảo quản.",
+   "chu": "THEO NHÀ SẢN XUẤT",
+   "kho": "kho/la-tra-1.mp4",
+   "nguon": "Thông tin sản phẩm, behapymart.com",
+   "ds": [
+    {
+     "chu": "Không hương liệu tổng hợp",
+     "khop": "hương liệu"
+    },
+    {
+     "chu": "Không phẩm màu",
+     "khop": "phẩm"
+    },
+    {
+     "chu": "Không chất bảo quản",
+     "khop": "bảo quản"
+    }
+   ]
+  },
+  {
+   "loi": "Nhớ uống cách xa bữa chính, vì trà uống trong bữa làm giảm hấp thu sắt từ thực vật.",
+   "chu": "UỐNG XA BỮA CHÍNH",
+   "nguon": "Nguồn: NHS (Anh)",
+   "kho": "kho/an-lanh-3.mp4",
+   "nen": [
+    {
+     "khop": "trà uống",
+     "kho": "kho/tra-1.mp4"
+    },
+    {
+     "khop": "sắt",
+     "kho": "kho/bong-cai-2.mp4"
+    }
+   ]
+  },
+  {
+   "loi": "Loại 60g giá 269.000 đồng, ngọt bao nhiêu là bạn tự chọn.",
+   "chu": "LOẠI 60G\n269.000Đ",
+   "clip": "clip/M2.mp4",
+   "nguon": "Giá tại behapymart.com, 10/12/2026",
+   "an": true
+  },
+  {
+   "loi": "Mua sản phẩm tại link dưới bình luận hoặc nhắn Behapy hỗ trợ nhé.",
+   "chu": "LINK DƯỚI\nBÌNH LUẬN",
+   "kho": "kho/hoa-qua-4.mp4",
+   "clip": "clip/M2.mp4"
+  }
+ ],
+ "caption": "WHO khuyên đường tự do dưới 10% năng lượng mỗi ngày (người ăn khoảng 2.000 kcal thì tính ra dưới 50g). Đường tự do gồm đường cho thêm vào đồ ăn uống, cả mật ong và siro.\n\nMình đổi sang Matcha Ô Long Nhài Behapy: trà ô long Bảo Lộc xay chậm thành bột, thơm nhẹ hương hoa nhài; theo nhà sản xuất không dùng hương liệu tổng hợp, phẩm màu, chất bảo quản. Pha với sữa thực vật, ít hoặc không đường. Uống cách xa bữa chính (NHS: trà uống trong bữa làm giảm hấp thu sắt từ thực vật). Loại 60g: 269.000đ; 250g: 890.000đ (behapymart.com, 10/12/2026).\n\nMua sản phẩm tại link dưới bình luận hoặc nhắn Behapy hỗ trợ nhé. Gọi/Zalo 0338.066.889 · www.behapymart.com",
+ "caption_tiktok": "WHO khuyên bớt đường, mình đổi sang matcha tự pha ít đường",
+ "hashtags": [
+  "matcha",
+  "itduong",
+  "behapy",
+  "healthy"
+ ],
+ "sources": [
+  {
+   "title": "Healthy diet (fact sheet)",
+   "publisher": "WHO",
+   "page": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+  },
+  {
+   "title": "The vegan diet",
+   "publisher": "NHS",
+   "page": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"
+  }
+ ],
+ "ghi_chu_kho": "Cảnh kho: Mixkit Stock Video Free License (kho/credits.json)",
+ "link_binh_luan": "https://www.behapymart.com/shop/matcha-oolong-nhai-60gr"
+}
