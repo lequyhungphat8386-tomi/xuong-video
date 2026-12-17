@@ -1,0 +1,12 @@
+name: Kiểm tra máy chạy
+on:
+  push:
+    paths: ['.github/workflows/kiem-tra.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  chao:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo "Máy chạy GitHub Actions hoạt động"
