@@ -58,12 +58,12 @@ jobs:
         run: |
           O=thanh-pham-behapy; mkdir -p $O
           if [ -n "${{ inputs.kich_ban }}" ]; then echo "${{ inputs.kich_ban }}" > /tmp/ds.txt; else ls kich-ban/tram-tra-chay/*.json > /tmp/ds.txt; fi
-          while read -r kb; do
+          while read -r kb <&3; do
             ten=$(basename "$kb" .json)
             bash studio/tram-tra-chay/dung.sh "$kb" "$O/$ten.mp4" || { echo "::warning::Dựng lỗi: $kb"; continue; }
             [ -f "$O/$ten.mp4" ] || continue
             for t in 2 10 18 26 33 40; do ffmpeg -v error -y -ss $t -i "$O/$ten.mp4" -frames:v 1 -vf scale=360:-1 "$O/$ten-qc$t.jpg" || true; done
-          done < /tmp/ds.txt
+          done 3< /tmp/ds.txt
           ls -la $O
       - name: Lưu vào nhánh thanh-pham
         run: |
