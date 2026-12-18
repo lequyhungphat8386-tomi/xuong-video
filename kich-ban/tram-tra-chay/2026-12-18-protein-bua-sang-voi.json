@@ -20,24 +20,18 @@
   {
    "loi": "Sáng nào cũng vội, ăn chay thì thường chỉ kịp một ổ bánh mì hay gói xôi.",
    "chu": "BỮA SÁNG VỘI?",
-   "kho": "kho/bua-sang-1.mp4",
-   "nen": [
-    {
-     "khop": "bánh mì",
-     "kho": "kho/banh-mi-2.mp4"
-    }
-   ]
+   "kho": "kho/banh-mi-1.mp4"
   },
   {
    "loi": "Bữa như vậy chủ yếu là tinh bột, còn đạm thì rất ít.",
    "chu": "NHIỀU TINH BỘT\nÍT ĐẠM",
-   "kho": "kho/banh-mi-1.mp4"
+   "kho": "kho/com-bat-1.mp4"
   },
   {
    "loi": "Theo NHS, người ăn chay nên ăn đa dạng nguồn đạm như các loại đậu, đậu phụ và các loại hạt.",
    "chu": "ĐẠM: ĂN ĐA DẠNG",
    "nguon": "Nguồn: NHS (Anh)",
-   "kho": "kho/dau-ha-lan-2.mp4",
+   "kho": "kho/dau-ha-lan-3.mp4",
    "ds": [
     {
      "chu": "Các loại đậu",
@@ -58,7 +52,7 @@
   {
    "loi": "Nhưng buổi sáng thì đâu có thời gian nấu đủ món.",
    "chu": "KHÔNG KỊP NẤU",
-   "kho": "kho/bua-sang-2.mp4"
+   "kho": "kho/an-chay-2.mp4"
   },
   {
    "loi": "Cách nhanh hơn là Protein Super Mix của Dragon Superfoods, có bán tại Behapy.",
