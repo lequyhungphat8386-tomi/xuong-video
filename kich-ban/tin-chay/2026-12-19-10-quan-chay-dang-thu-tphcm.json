@@ -1,10 +1,10 @@
 {
- "title": "Gợi ý 25 nhà hàng chay đáng trải nghiệm ở TP.HCM",
+ "title": "Quán chay đáng thử ở TP.HCM (phần 1)",
  "may_dung": "tin-chay",
  "kieu": "ke-chuyen",
  "nhan": "Ẩm thực chay",
- "tieu_de_man_hinh": "10 quán chay đáng thử ở TP.HCM",
- "nhan_manh": "10 QUÁN CHAY",
+ "tieu_de_man_hinh": "Quán chay đáng thử ở TP.HCM (phần 1)",
+ "nhan_manh": "QUÁN CHAY",
  "nguon": {
   "bao": "iVIVU",
   "ngay": "17/12/2026",
@@ -23,62 +23,81 @@
   "Marina": "ma-ri-na",
   "Shamballa": "sam-ba-la",
   "Moi": "Mơi",
-  "iVIVU": "ai-vi-vu"
+  "iVIVU": "ai-vi-vu",
+  "Heli": "hê-li",
+  "Sanité": "sa-ni-tê",
+  "Heye": "hê-dê",
+  "Pure": "piu-ờ",
+  "Vegan": "vi-gần",
+  "Zenhouse": "zen-hao",
+  "Mantra": "man-tra",
+  "D’GEMMA": "đi-giem-ma",
+  "plant-based": "thuần thực vật"
  },
  "anh": [
   {
-   "file": "anh-2026-12-19-quan-chay-tphcm/hoan-hy.jpg",
-   "chu_thich": "Ảnh: iVIVU",
-   "ghi_chu": "Nhà hàng chay Hoan Hỷ (cắt bỏ chữ và linh vật iVIVU, 891x827)"
-  },
-  {
    "file": "anh-2026-12-19-quan-chay-tphcm/nam-bistro.jpg",
    "chu_thich": "Ảnh: iVIVU",
-   "ghi_chu": "Nấm Vegetarian Bistro (cắt bỏ chữ và linh vật iVIVU, 891x827)"
+   "ghi_chu": "Nấm Vegetarian Bistro (cắt bỏ chữ và linh vật iVIVU)"
   },
   {
    "file": "anh-2026-12-19-quan-chay-tphcm/om-eatery.jpg",
    "chu_thich": "Ảnh: iVIVU",
-   "ghi_chu": "OM Eatery (cắt bỏ chữ và linh vật iVIVU, 891x827)"
+   "ghi_chu": "OM Eatery - Ẩm thực chay (cắt bỏ chữ và linh vật iVIVU)"
   },
   {
    "file": "anh-2026-12-19-quan-chay-tphcm/be-an.jpg",
    "chu_thich": "Ảnh: iVIVU",
-   "ghi_chu": "Be An Vegetarian Bistro (cắt bỏ chữ và linh vật iVIVU, 891x827)"
+   "ghi_chu": "Be An Vegetarian Bistro (cắt bỏ chữ và linh vật iVIVU)"
   },
   {
    "file": "anh-2026-12-19-quan-chay-tphcm/chay-garden.jpg",
    "chu_thich": "Ảnh: iVIVU",
-   "ghi_chu": "Chay Garden (cắt bỏ chữ và linh vật iVIVU, 891x827)"
+   "ghi_chu": "Chay Garden (cắt bỏ chữ và linh vật iVIVU)"
   },
   {
    "file": "anh-2026-12-19-quan-chay-tphcm/chay-tue-marina.jpg",
    "chu_thich": "Ảnh: iVIVU",
-   "ghi_chu": "Chay Tuệ Marina (cắt bỏ chữ và linh vật iVIVU, 891x827)"
+   "ghi_chu": "Chay Tuệ Marina (cắt bỏ chữ và linh vật iVIVU)"
   },
   {
    "file": "anh-2026-12-19-quan-chay-tphcm/shamballa.jpg",
    "chu_thich": "Ảnh: iVIVU",
-   "ghi_chu": "Shamballa Sài Gòn (cắt bỏ chữ và linh vật iVIVU, 891x827)"
+   "ghi_chu": "Shamballa Sài Gòn (cắt bỏ chữ và linh vật iVIVU)"
   },
   {
    "file": "anh-2026-12-19-quan-chay-tphcm/la-moi.jpg",
    "chu_thich": "Ảnh: iVIVU",
-   "ghi_chu": "La Moi plant-based Restaurant (cắt bỏ chữ và linh vật iVIVU, 891x827)"
+   "ghi_chu": "La Moi plant-based Restaurant (cắt bỏ chữ và linh vật iVIVU)"
   },
   {
    "file": "anh-2026-12-19-quan-chay-tphcm/bong-sung.jpg",
    "chu_thich": "Ảnh: iVIVU",
-   "ghi_chu": "Bông Súng Vegetarian food - coffee (cắt bỏ chữ và linh vật iVIVU, 891x827)"
+   "ghi_chu": "Bông Súng Vegetarian food - coffee (cắt bỏ chữ và linh vật iVIVU)"
+  },
+  {
+   "file": "anh-2026-12-19-quan-chay-tphcm/hoan-hy.jpg",
+   "chu_thich": "Ảnh: iVIVU",
+   "ghi_chu": "Nhà hàng chay Hoan Hỷ (cắt bỏ chữ và linh vật iVIVU)"
   },
   {
    "file": "anh-2026-12-19-quan-chay-tphcm/ba-xa.jpg",
    "chu_thich": "Ảnh: iVIVU",
-   "ghi_chu": "Nhà Hàng Thuần Chay Bà Xã (cắt bỏ chữ và linh vật iVIVU, 891x827)"
+   "ghi_chu": "Nhà Hàng Thuần Chay Bà Xã (cắt bỏ chữ và linh vật iVIVU)"
+  },
+  {
+   "file": "anh-2026-12-19-quan-chay-tphcm/heli.jpg",
+   "chu_thich": "Ảnh: iVIVU",
+   "ghi_chu": "Heli Vegetarian Bistro (cắt bỏ chữ và linh vật iVIVU)"
+  },
+  {
+   "file": "anh-2026-12-19-quan-chay-tphcm/sanite.jpg",
+   "chu_thich": "Ảnh: iVIVU",
+   "ghi_chu": "Sanité - Nhà hàng chay (cắt bỏ chữ và linh vật iVIVU)"
   }
  ],
- "caption": "10 QUÁN CHAY ĐÁNG THỬ Ở TP.HCM\n\n1. Nấm Vegetarian Bistro: 67C Đinh Công Tráng, P. Tân Định\n2. OM Eatery - Ẩm thực chay: 80 Đinh Công Tráng, P. Tân Định\n3. Be An Vegetarian Bistro: 11B Trần Cao Vân, P. Sài Gòn; Saigon Garden, 99 Nguyễn Huệ, P. Sài Gòn\n4. Chay Garden: 20 Nguyễn Thị Minh Khai, P. Sài Gòn; 52 Xuân Thủy, P. An Khánh; 52 Võ Văn Tần, P. Xuân Hòa\n5. Chay Tuệ Marina: Tầng 3, số 2 Tôn Đức Thắng, P. Bến Nghé\n6. Shamballa Sài Gòn: 20 Lê Lai, P. Bến Thành; 31 Lý Tự Trọng, P. Sài Gòn\n7. La Moi plant-based Restaurant: 84 Nguyễn Du, P. Sài Gòn\n8. Bông Súng Vegetarian food - coffee: 4 Bà Huyện Thanh Quan, P. Xuân Hòa\n9. Nhà hàng chay Hoan Hỷ: 290/7 Nam Kỳ Khởi Nghĩa, P. Xuân Hòa\n10. Nhà Hàng Thuần Chay Bà Xã: nhiều chi nhánh (P. Xuân Hòa, P. Phú Nhuận, P. Tân Bình, P. An Đông)\n\nBạn đã thử quán nào? Bình luận chia sẻ cho mọi người nhé.\n\nTheo iVIVU (bài \"Gợi ý 25 nhà hàng chay đáng trải nghiệm ở TP.HCM\", 17/12/2026)",
- "caption_tiktok": "10 quán chay đáng thử ở TP.HCM, bạn đã ghé quán nào rồi?",
+ "caption": "QUÁN CHAY ĐÁNG THỬ Ở TP.HCM (PHẦN 1)\n\n1. Nấm Vegetarian Bistro: 67C Đinh Công Tráng, P. Tân Định\n2. OM Eatery - Ẩm thực chay: 80 Đinh Công Tráng, P. Tân Định\n3. Be An Vegetarian Bistro: 11B Trần Cao Vân, P. Sài Gòn; Saigon Garden, 99 Nguyễn Huệ, P. Sài Gòn\n4. Chay Garden: 20 Nguyễn Thị Minh Khai, P. Sài Gòn; 52 Xuân Thủy, P. An Khánh; 52 Võ Văn Tần, P. Xuân Hòa\n5. Chay Tuệ Marina: Tầng 3, số 2 Tôn Đức Thắng, P. Bến Nghé\n6. Shamballa Sài Gòn: 20 Lê Lai, P. Bến Thành; 31 Lý Tự Trọng, P. Sài Gòn\n7. La Moi plant-based Restaurant: 84 Nguyễn Du, P. Sài Gòn\n8. Bông Súng Vegetarian food - coffee: 4 Bà Huyện Thanh Quan, P. Xuân Hòa\n9. Nhà hàng chay Hoan Hỷ: 290/7 Nam Kỳ Khởi Nghĩa, P. Xuân Hòa\n10. Nhà Hàng Thuần Chay Bà Xã: nhiều chi nhánh: P. Xuân Hòa, P. Phú Nhuận, P. Tân Bình, P. An Đông\n11. Heli Vegetarian Bistro: 92-94 Hoa Cúc, P. Cầu Kiệu\n12. Sanité - Nhà hàng chay: 92-94 Hoa Cúc, P. Cầu Kiệu\n\nPhần 2 với 12 quán nữa lên sóng trưa 20/12. Bạn đã thử quán nào? Bình luận chia sẻ nhé.\n\nTheo iVIVU (bài \"Gợi ý 25 nhà hàng chay đáng trải nghiệm ở TP.HCM\", 17/12/2026)",
+ "caption_tiktok": "Quán chay đáng thử ở TP.HCM (phần 1). Phần 2 với 12 quán nữa lên sóng trưa 20/12. Bạn đã thử quán nào? Bình luận chia sẻ nhé.",
  "hashtags": [
   "tinchay",
   "tintucnganhchay",
@@ -95,66 +114,74 @@
    "page": "https://www.facebook.com/story.php?story_fbid=1635983805232532&id=100064627841973"
   }
  ],
- "qc": "Bài anh Phát yêu cầu 18/12 (gửi link Facebook iVIVU, 17/12/2026). N2: nguồn là fanpage iVIVU, không phải báo; anh chỉ định nên ghi 'Theo iVIVU'. N1: video điểm quán theo yêu cầu của anh, không nói giá, không khuyến mãi, không gắn Behapy. N8: không nhắc món động vật. A1: 10 ảnh gốc khác nhau từ bài, mỗi ảnh cắt bỏ ô chữ và linh vật iVIVU (891x827, bài gốc chỉ có ảnh 1200px, V1 gần đạt). Giọng đọc chỉ nêu đường/phường, số nhà đầy đủ ở caption để phụ đề không lệch.",
- "phien_ban": 1,
+ "qc": "Bài anh Phát yêu cầu 18/12, link Facebook iVIVU 17/12/2026. Anh chọn chia 2 phần đủ cả bài (album thực có 24 quán + 1 ảnh bìa); phần 1 gợi người xem chờ phần 2. N2: nguồn fanpage iVIVU, anh chỉ định, ghi 'Theo iVIVU'. N1: chỉ tên và địa chỉ, không giá, không khuyến mãi, không mô tả không có trong bài. N8: không nhắc món động vật. A1: 12 ảnh gốc khác nhau, cắt bỏ ô chữ và linh vật iVIVU (891x827, ảnh gốc chỉ 1200px). Giọng chỉ đọc đường/phường, địa chỉ đủ ở caption.",
+ "phien_ban": 2,
  "gio_dang": "12:00",
  "cau": [
   {
    "anh": 0,
-   "doc": "Cuối tuần muốn đi ăn chay ở Thành phố Hồ Chí Minh, bạn đã biết những quán này chưa?",
+   "doc": "Ăn chay ở Thành phố Hồ Chí Minh nên ghé đâu? Đây là phần 1 trong danh sách 24 quán.",
    "loai": "intro"
   },
   {
-   "anh": 9,
-   "doc": "Theo trang iVIVU, đây là những nhà hàng chay đáng trải nghiệm, từ quán nhỏ ấm cúng đến nhà hàng rộng rãi.",
+   "anh": 11,
+   "doc": "Theo trang iVIVU, đây là những nhà hàng chay đáng trải nghiệm ở Thành phố Hồ Chí Minh.",
    "loai": "the-bao"
   },
   {
+   "anh": 0,
+   "doc": "Nấm Vegetarian Bistro, ở đường Đinh Công Tráng, phường Tân Định."
+  },
+  {
    "anh": 1,
-   "doc": "Đầu tiên là Nấm Vegetarian Bistro, trên đường Đinh Công Tráng, phường Tân Định, ấm như về nhà."
+   "doc": "Cũng trên đường Đinh Công Tráng là OM Eatery, ẩm thực chay."
   },
   {
    "anh": 2,
-   "doc": "Cũng trên con đường này là OM Eatery, ẩm thực chay với tông gỗ ấm và ánh đèn dịu."
+   "doc": "Be An Vegetarian Bistro, ở đường Trần Cao Vân và trong Saigon Garden, đường Nguyễn Huệ."
   },
   {
    "anh": 3,
-   "doc": "Be An Vegetarian Bistro có hai chi nhánh, ở đường Trần Cao Vân và trong Saigon Garden, số 99 Nguyễn Huệ."
+   "doc": "Chay Garden có ba chi nhánh, trên đường Nguyễn Thị Minh Khai, Xuân Thủy và Võ Văn Tần."
   },
   {
    "anh": 4,
-   "doc": "Chay Garden có ba chi nhánh, trên các đường Nguyễn Thị Minh Khai, Xuân Thủy và Võ Văn Tần."
+   "doc": "Chay Tuệ Marina, ở tầng 3, số 2 Tôn Đức Thắng, phường Bến Nghé."
   },
   {
    "anh": 5,
-   "doc": "Chay Tuệ Marina nằm ở tầng 3, số 2 Tôn Đức Thắng, phường Bến Nghé."
+   "doc": "Shamballa Sài Gòn, có cơ sở trên đường Lê Lai và đường Lý Tự Trọng."
   },
   {
    "anh": 6,
-   "doc": "Shamballa Sài Gòn có hai cơ sở, trên đường Lê Lai và đường Lý Tự Trọng."
+   "doc": "Nhà hàng thuần thực vật La Moi, ở số 84 Nguyễn Du, phường Sài Gòn."
   },
   {
    "anh": 7,
-   "doc": "Nhà hàng thuần thực vật La Moi ở số 84 Nguyễn Du, phường Sài Gòn."
+   "doc": "Quán chay và cà phê Bông Súng, ở số 4 Bà Huyện Thanh Quan, phường Xuân Hòa."
   },
   {
    "anh": 8,
-   "doc": "Quán Bông Súng, vừa ăn chay vừa uống cà phê, ở số 4 Bà Huyện Thanh Quan, phường Xuân Hòa."
-  },
-  {
-   "anh": 0,
-   "doc": "Nhà hàng chay Hoan Hỷ, trong hẻm 290 Nam Kỳ Khởi Nghĩa, có món lẩu chay nhiều nấm và rau."
+   "doc": "Nhà hàng chay Hoan Hỷ, trong hẻm 290 Nam Kỳ Khởi Nghĩa, phường Xuân Hòa."
   },
   {
    "anh": 9,
-   "doc": "Cuối cùng là Nhà hàng Thuần Chay Bà Xã, có chi nhánh ở Xuân Hòa, Phú Nhuận, Tân Bình và An Đông."
+   "doc": "Nhà hàng thuần chay Bà Xã, có chi nhánh ở Xuân Hòa, Phú Nhuận, Tân Bình và An Đông."
   },
   {
-   "anh": 1,
-   "doc": "Bạn đã thử quán nào rồi? Bình luận để mọi người cùng tham khảo nhé."
+   "anh": 10,
+   "doc": "Heli Vegetarian Bistro, ở đường Hoa Cúc, phường Cầu Kiệu."
   },
   {
-   "anh": 7,
+   "anh": 11,
+   "doc": "Nhà hàng chay Sanité, cũng trên đường Hoa Cúc, phường Cầu Kiệu."
+  },
+  {
+   "anh": 2,
+   "doc": "Phần 2 với 12 quán chay nữa sẽ lên sóng vào trưa mai. Bạn đã thử quán nào? Bình luận cho mọi người cùng biết nhé."
+  },
+  {
+   "anh": 5,
    "doc": "Theo dõi Tin Chay để cập nhật tin tức mới nhất và những câu chuyện về ngành chay.",
    "loai": "outro"
   }
