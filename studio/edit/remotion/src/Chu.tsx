@@ -1,6 +1,6 @@
 import React from 'react';
 import {interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
-import {thongSo} from './thu-vien';
+import {useThuVien} from './nguon';
 import type {Chu} from './kieu';
 
 const FONT = 'TomiSans, sans-serif';
@@ -16,7 +16,7 @@ const toTu = (s: string, nhan: string) =>
 export const LopChu: React.FC<{c: Chu}> = ({c}) => {
   const f = useCurrentFrame();
   const {fps, width, height} = useVideoConfig();
-  const ts = thongSo('kieu_chu', c.kieu);
+  const ts = useThuVien().thongSo('kieu_chu', c.kieu);
   const vao = spring({frame: f, fps, config: {damping: 14, stiffness: 160}});
   const nhan = ts.mau_nhan ?? '#ff7a1a';
   const co = ts.co ?? 54;

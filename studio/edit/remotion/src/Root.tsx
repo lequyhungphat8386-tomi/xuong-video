@@ -4,11 +4,20 @@ import {TomiEdit} from './TomiEdit';
 import {tongGiay} from './thoi-gian';
 import type {Timeline} from './kieu';
 import mau from '../vi-du/timeline-mau.json';
+import tv from '../../thu-vien.json';
+import {ThuVienCtx} from './nguon';
+import type {Muc} from './kieu';
+
+const CoThuVien: React.FC<{timeline: Timeline}> = (p) => (
+  <ThuVienCtx.Provider value={(tv as any).muc as Muc[]}>
+    <TomiEdit {...p} />
+  </ThuVienCtx.Provider>
+);
 
 export const Root: React.FC = () => (
   <Composition
     id="TomiEdit"
-    component={TomiEdit as any}
+    component={CoThuVien as any}
     width={1080}
     height={1920}
     fps={30}

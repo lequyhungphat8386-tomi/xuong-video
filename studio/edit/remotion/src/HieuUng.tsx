@@ -1,11 +1,12 @@
 import React from 'react';
 import {AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
-import {thongSo} from './thu-vien';
+import {useThuVien} from './nguon';
 
 // Bọc nội dung cảnh bằng các hiệu ứng chuyển động/nhấn mạnh trong thư viện
 export const HieuUng: React.FC<{ds: string[]; children: React.ReactNode}> = ({ds, children}) => {
   const f = useCurrentFrame();
   const {fps, durationInFrames: n} = useVideoConfig();
+  const {thongSo} = useThuVien();
   let scale = 1, x = 0, y = 0;
   for (const ma of ds) {
     const ts = thongSo('hieu_ung', ma);
@@ -34,6 +35,7 @@ export const HieuUng: React.FC<{ds: string[]; children: React.ReactNode}> = ({ds
 };
 
 export const Nen: React.FC<{ma?: string}> = ({ma}) => {
+  const {thongSo} = useThuVien();
   if (ma !== 'nen_luoi_toi') return <AbsoluteFill style={{background: '#000'}} />;
   const ts = thongSo('hieu_ung', 'nen_luoi_toi');
   const o = ts.o_px ?? 48, a = ts.do_mo ?? 0.08;

@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, staticFile, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, Video, getRemotionEnvironment, useVideoConfig} from 'remotion';
 import {TransitionSeries, linearTiming, type TransitionPresentation} from '@remotion/transitions';
 import {fade} from '@remotion/transitions/fade';
 import {slide} from '@remotion/transitions/slide';
@@ -11,14 +11,14 @@ import type {Canh, Timeline} from './kieu';
 import {giayCanh, giayChuyen} from './thoi-gian';
 import {LopChu} from './Chu';
 import {HieuUng, Nen} from './HieuUng';
-import {thongSo, tim} from './thu-vien';
+import {useThuVien, useNguon} from './nguon';
 
-const fontCss = `
-@font-face{font-family:TomiSans;font-weight:500;src:url(${staticFile('fonts/BeVietnamPro-Medium.ttf')})}
-@font-face{font-family:TomiSans;font-weight:600;src:url(${staticFile('fonts/BeVietnamPro-SemiBold.ttf')})}
-@font-face{font-family:TomiSans;font-weight:800;src:url(${staticFile('fonts/BeVietnamPro-ExtraBold.ttf')})}
-@font-face{font-family:TomiTieuDe;src:url(${staticFile('fonts/Oswald-VF.ttf')})}
-@font-face{font-family:TomiSerif;src:url(${staticFile('fonts/PlayfairDisplay-Italic.ttf')})}`;
+const fontCss = (f: (t: string) => string) => `
+@font-face{font-family:TomiSans;font-weight:500;src:url(${f('fonts/BeVietnamPro-Medium.ttf')})}
+@font-face{font-family:TomiSans;font-weight:600;src:url(${f('fonts/BeVietnamPro-SemiBold.ttf')})}
+@font-face{font-family:TomiSans;font-weight:800;src:url(${f('fonts/BeVietnamPro-ExtraBold.ttf')})}
+@font-face{font-family:TomiTieuDe;src:url(${f('fonts/Oswald-VF.ttf')})}
+@font-face{font-family:TomiSerif;src:url(${f('fonts/PlayfairDisplay-Italic.ttf')})}`;
 
 const trinhChieu = (ma: string, w: number, h: number): TransitionPresentation<any> => {
   switch (ma) {
@@ -34,13 +34,17 @@ const trinhChieu = (ma: string, w: number, h: number): TransitionPresentation<an
 
 const NoiDungCanh: React.FC<{c: Canh; nen?: string}> = ({c, nen}) => {
   const {fps} = useVideoConfig();
+  const {thongSo, tim} = useThuVien();
+  const nguon = useNguon();
   const n = c.nguon;
   const hu = c.hieu_ung ?? [];
-  const src = n.tep ? staticFile(n.tep) : '';
+  const src = n.tep ? nguon(n.tep) : '';
+  // xem trước trong trình duyệt: <Video>; khi xuất: <OffthreadVideo> (chính xác từng khung)
+  const V = getRemotionEnvironment().isRendering ? OffthreadVideo : Video;
   let hinh: React.ReactNode = null;
   if (n.loai === 'clip' && src) {
     const video = (style: React.CSSProperties, am: number) => (
-      <OffthreadVideo src={src} startFrom={Math.round((n.tu ?? 0) * fps)} endAt={n.den ? Math.round(n.den * fps) : undefined}
+      <V src={src} startFrom={Math.round((n.tu ?? 0) * fps)} endAt={n.den ? Math.round(n.den * fps) : undefined}
         playbackRate={c.toc_do ?? 1} volume={am} style={{width: '100%', height: '100%', ...style}} />
     );
     hinh = hu.includes('nen_mo') ? (
@@ -65,7 +69,7 @@ const NoiDungCanh: React.FC<{c: Canh; nen?: string}> = ({c, nen}) => {
         const m = tim('sfx', s.ma);
         return m?.tep ? (
           <Sequence key={'s' + i} from={Math.round((s.tai ?? 0) * fps)} layout="none">
-            <Audio src={staticFile(m.tep)} volume={s.am_luong ?? 0.6} />
+            <Audio src={nguon(m.tep)} volume={s.am_luong ?? 0.6} />
           </Sequence>
         ) : null;
       })}
@@ -75,12 +79,14 @@ const NoiDungCanh: React.FC<{c: Canh; nen?: string}> = ({c, nen}) => {
 
 export const TomiEdit: React.FC<{timeline: Timeline}> = ({timeline: t}) => {
   const {fps, width, height} = useVideoConfig();
+  const {thongSo, tim} = useThuVien();
+  const nguon = useNguon();
   const pc = thongSo('phong_cach', t.phong_cach);
   const nhac = t.nhac ? tim('nhac', t.nhac.ma) : undefined;
   const f = (g: number) => Math.max(1, Math.round(g * fps));
   return (
     <AbsoluteFill style={{background: '#000'}}>
-      <style>{fontCss}</style>
+      <style>{fontCss(nguon)}</style>
       <TransitionSeries>
         {t.canh.flatMap((c, i) => {
           const out: React.ReactNode[] = [];
@@ -104,7 +110,7 @@ export const TomiEdit: React.FC<{timeline: Timeline}> = ({timeline: t}) => {
           <LopChu c={{kieu: t.phu_de?.kieu ?? pc.phu_de ?? 'phu_de_karaoke', noi_dung: d.noi_dung}} />
         </Sequence>
       ))}
-      {nhac?.tep && <Audio src={staticFile(nhac.tep)} loop volume={t.nhac?.am_luong ?? pc.am_luong_nhac ?? 0.12} />}
+      {nhac?.tep && <Audio src={nguon(nhac.tep)} loop volume={t.nhac?.am_luong ?? pc.am_luong_nhac ?? 0.12} />}
     </AbsoluteFill>
   );
 };
