@@ -65,6 +65,13 @@ jobs:
             for t in 2 10 18 26 33 40; do ffmpeg -v error -y -ss $t -i "$O/$ten.mp4" -frames:v 1 -vf scale=360:-1 "$O/$ten-qc$t.jpg" || true; done
           done 3< /tmp/ds.txt
           ls -la $O
+      - name: Lưu giọng đã đọc về nhánh (lần dựng sau không gọi lại Gemini, quota 10 lượt/ngày dùng chung)
+        run: |
+          git config user.name "TOMI bot"; git config user.email "tomi-bot@users.noreply.github.com"
+          git add kich-ban/tram-tra-chay/*/giong.wav kich-ban/tram-tra-chay/*/giong.txt 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "Behapy: lưu giọng đã đọc [skip ci]"
+          for i in 1 2 3; do git pull -q --rebase --autostash origin "$GITHUB_REF_NAME" && git push -q origin HEAD:"$GITHUB_REF_NAME" && break; sleep 5; done
       - name: Lưu vào nhánh thanh-pham
         run: |
           O=thanh-pham-behapy; ls $O/*.mp4 >/dev/null 2>&1 || exit 0
