@@ -24,9 +24,9 @@ can_kho, can_clip = set(), set()
 for s in spec.get("canh", []):
     if s.get("clip"):
         can_clip.add(s["clip"])
-    for e in [s] + s.get("nen", []) + s.get("ds", []):
+    for e in [s] + s.get("nen", []) + s.get("ds", []) + s.get("tron", []):
         if e.get("kho"):
-            can_kho.add(e["kho"])
+            (can_clip if e["kho"].startswith("clip/") else can_kho).add(e["kho"])
 
 ma = {}
 for line in open(os.path.join(base, "kho-mixkit.txt"), encoding="utf-8"):

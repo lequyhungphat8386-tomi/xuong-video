@@ -1,7 +1,7 @@
 {
  "ten": "2026-12-18-protein-bua-sang-voi",
  "ma": "D01b",
- "title": "Bữa sáng vội của người ăn chay: thêm đạm thế nào?",
+ "title": "Ăn chay mà mau đói? Thêm đạm thực vật cho bữa sáng",
  "nhac": "acoustic_warm.mp3",
  "phat_am": {
   "Behapy": "Bi ha pi",
@@ -14,27 +14,41 @@
   "30g": "ba mươi gam",
   "30g,": "ba mươi gam,",
   "21,1g": "hai mươi mốt phẩy một gam",
-  "0,7g": "không phẩy bảy gam"
+  "0,7g": "không phẩy bảy gam",
+  "21,1": "hai mươi mốt phẩy một",
+  "0,7": "không phẩy bảy"
  },
  "canh": [
   {
-   "loi": "Sáng nào cũng vội, ăn chay thì thường chỉ kịp một ổ bánh mì hay gói xôi.",
-   "chu": "BỮA SÁNG VỘI?",
-   "kho": "kho/banh-mi-1.mp4"
+   "loi": "Ăn chay mà mới ăn xong đã đói, chiều nào cũng thèm ăn vặt?",
+   "chu": "ĂN XONG\nLẠI ĐÓI?",
+   "kho": "kho/banh-mi-1.mp4",
+   "nen": [
+    {
+     "khop": "thèm",
+     "kho": "kho/nuoc-ngot-2.mp4"
+    }
+   ]
   },
   {
-   "loi": "Bữa như vậy chủ yếu là tinh bột, còn đạm thì rất ít.",
+   "loi": "Cơm, xôi, bánh mì làm no bụng, nhưng đạm thì rất ít.",
    "chu": "NHIỀU TINH BỘT\nÍT ĐẠM",
-   "kho": "kho/com-bat-1.mp4"
+   "kho": "kho/com-bat-2.mp4",
+   "nen": [
+    {
+     "khop": "bánh",
+     "kho": "kho/banh-mi-3.mp4"
+    }
+   ]
   },
   {
-   "loi": "Theo NHS, người ăn chay nên ăn đa dạng nguồn đạm như các loại đậu, đậu phụ và các loại hạt.",
+   "loi": "Theo NHS, người ăn chay nên ăn đa dạng nguồn đạm mỗi ngày: đậu, đậu phụ và các loại hạt.",
    "chu": "ĐẠM: ĂN ĐA DẠNG",
    "nguon": "Nguồn: NHS (Anh)",
    "kho": "kho/dau-ha-lan-3.mp4",
    "ds": [
     {
-     "chu": "Các loại đậu",
+     "chu": "Đậu",
      "khop": "đậu,",
      "kho": "kho/dau-ga-1.mp4"
     },
@@ -50,75 +64,87 @@
    ]
   },
   {
-   "loi": "Nhưng buổi sáng thì đâu có thời gian nấu đủ món.",
+   "loi": "Nhưng sáng vội, trưa ăn ngoài, đâu phải lúc nào cũng nấu đủ.",
    "chu": "KHÔNG KỊP NẤU",
    "kho": "kho/an-chay-2.mp4"
   },
   {
-   "loi": "Cách nhanh hơn là Protein Super Mix của Dragon Superfoods, có bán tại Behapy.",
-   "chu": "PROTEIN SUPER MIX",
-   "clip": "clip/P1.mp4",
-   "kho": "kho/sua-hat-1.mp4"
+   "loi": "Cách nhanh nhất là thêm một ly đạm thực vật vào bữa sáng, pha chỉ một phút.",
+   "chu": "1 LY ĐẠM\n1 PHÚT",
+   "kho": "kho/sua-hat-1.mp4",
+   "nen": [
+    {
+     "khop": "pha",
+     "kho": "kho/smoothie-1.mp4"
+    }
+   ]
   },
   {
-   "loi": "Bột hữu cơ từ bốn nguồn đạm thực vật: gạo, đậu Hà Lan, gai dầu và hạnh nhân.",
+   "loi": "Behapy chọn Protein Super Mix của Dragon Superfoods.",
+   "chu": "PROTEIN SUPER MIX",
+   "clip": "clip/P1.mp4",
+   "kho": "kho/sua-hat-2.mp4"
+  },
+  {
+   "loi": "Bột hữu cơ từ bốn nguồn đạm: gạo, đậu Hà Lan, gai dầu và hạnh nhân.",
    "chu": "4 NGUỒN ĐẠM",
    "clip": "clip/P2.mp4",
    "kho": "kho/dau-hat-1.mp4",
-   "ds": [
+   "tron": [
     {
      "chu": "Gạo",
-     "khop": "gạo,"
+     "khop": "gạo,",
+     "kho": "kho/com-bat-1.mp4"
     },
     {
      "chu": "Đậu Hà Lan",
-     "khop": "đậu hà"
+     "khop": "đậu hà",
+     "kho": "kho/dau-ha-lan-1.mp4"
     },
     {
      "chu": "Gai dầu",
-     "khop": "gai"
+     "khop": "gai",
+     "kho": "clip/G1.jpg"
     },
     {
      "chu": "Hạnh nhân",
-     "khop": "hạnh"
+     "khop": "hạnh",
+     "kho": "kho/hanh-nhan-1.mp4"
     }
    ]
   },
   {
-   "loi": "Trên nhãn ghi đủ chín loại axit amin thiết yếu từ đạm gạo, đậu Hà Lan và gai dầu.",
-   "chu": "9 AXIT AMIN\nTHIẾT YẾU",
+   "loi": "Theo nhãn, 30g có 21,1 gam đạm, đủ chín axit amin thiết yếu, đường chỉ 0,7 gam.",
+   "chu": "THEO NHÃN / 30G",
    "nguon": "Nguồn: nhãn sản phẩm",
    "clip": "clip/P3.mp4",
-   "kho": "kho/hanh-nhan-1.mp4"
-  },
-  {
-   "loi": "Theo nhãn, mỗi khẩu phần 30g có 21,1g đạm, đường chỉ 0,7g.",
-   "chu": "30G = 21,1G ĐẠM",
-   "nguon": "Nguồn: nhãn sản phẩm",
-   "clip": "clip/P1.mp4",
-   "kho": "kho/smoothie-1.mp4",
+   "kho": "kho/hanh-nhan-3.mp4",
    "ds": [
     {
-     "chu": "Đạm 21,1 g",
-     "khop": "21,1g"
+     "chu": "21,1 g đạm",
+     "khop": "21,1"
+    },
+    {
+     "chu": "9 axit amin thiết yếu",
+     "khop": "chín"
     },
     {
      "chu": "Đường 0,7 g",
-     "khop": "0,7g."
+     "khop": "đường"
     }
    ]
   },
   {
-   "loi": "Mỗi lần hai muỗng, lắc với sữa hạt và chút hoa quả là xong bữa sáng trong một phút.",
+   "loi": "Hai muỗng, lắc với sữa hạt và chút hoa quả là xong.",
    "chu": "2 MUỖNG\n+ SỮA HẠT",
+   "clip": "clip/P4.mp4",
    "kho": "kho/may-xay-2.mp4",
    "nen": [
     {
      "khop": "hoa quả",
      "kho": "kho/smoothie-2.mp4"
     }
-   ],
-   "clip": "clip/P4.mp4"
+   ]
   },
   {
    "loi": "Mua sản phẩm tại link dưới bình luận hoặc nhắn Behapy hỗ trợ nhé.",
@@ -127,7 +153,7 @@
    "kho": "kho/sua-hat-2.mp4"
   }
  ],
- "caption": "Sáng vội, ăn chay chỉ kịp ổ bánh mì? Bữa đó chủ yếu là tinh bột, ít đạm. NHS khuyên người ăn chay ăn đa dạng nguồn đạm: đậu, đậu phụ, các loại hạt.\n\nCách nhanh: Protein Super Mix của Dragon Superfoods tại Behapy, bột hữu cơ từ gạo, đậu Hà Lan, gai dầu, hạnh nhân. Theo nhãn: mỗi 30g có 21,1g đạm, 0,7g đường. Hai muỗng lắc với sữa hạt và hoa quả.\n\nMua sản phẩm tại link dưới bình luận hoặc nhắn Behapy hỗ trợ nhé. Gọi/Zalo 0338.066.889 · www.behapymart.com",
+ "caption": "Ăn chay mà mới ăn xong đã đói? Cơm, xôi, bánh mì no bụng nhưng ít đạm. NHS khuyên người ăn chay ăn đa dạng nguồn đạm mỗi ngày: đậu, đậu phụ, các loại hạt.\n\nSáng vội thì thêm 1 ly đạm thực vật: Protein Super Mix của Dragon Superfoods tại Behapy, bột hữu cơ từ gạo, đậu Hà Lan, gai dầu, hạnh nhân. Theo nhãn: 30g có 21,1g đạm, đủ 9 axit amin thiết yếu, 0,7g đường.\n\nMua sản phẩm tại link dưới bình luận hoặc nhắn Behapy hỗ trợ nhé. Gọi/Zalo 0338.066.889 · www.behapymart.com",
  "hashtags": [
   "anchay",
   "proteinthucvat",

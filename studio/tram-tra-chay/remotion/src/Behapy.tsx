@@ -16,7 +16,8 @@ type Word = {t0: number; t1: number; w: string};
 export type Props = {
   ten: string; total: number; vdur: number; voice: string; music: string | null; musicVol: number;
   bgs: {t0: number; t1: number; src: string; dur: number; k: number}[];
-  scenes: {a: number; b: number; chu: string; so?: string; nguon?: string; ds: {chu: string; t: number}[]}[];
+  scenes: {a: number; b: number; chu: string; so?: string; nguon?: string; ds: {chu: string; t: number}[];
+    tron?: {chu: string; t: number; src: string; anh: boolean}[]}[];
   subs: {t0: number; t1: number; words: Word[]}[];
   sfx: {t: number; src: string; v: number}[];
   logo: string; phone: string; web: string;
@@ -78,6 +79,28 @@ const Item: React.FC<{text: string; y: number}> = ({text, y}) => {
       paddingRight: 44, boxShadow: '0 10px 30px rgba(0,0,0,0.18)', overflow: 'hidden'}}>
       <div style={{width: 16, height: '100%', background: GREEN}} />
       <div style={{fontFamily: FONT, fontWeight: 800, fontSize: 60, color: GREEN_D, marginLeft: 36}}>{text}</div>
+    </div>
+  );
+};
+
+// Ô tròn thành phần (TR-K29): bật lên đúng lúc đọc tên, xếp lưới 2 cột như video mẫu
+const Circle: React.FC<{src: string; anh: boolean; chu: string; j: number; n: number}> = ({src, anh, chu, j, n}) => {
+  const fr = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const sp = spring({frame: fr, fps, config: {damping: 11, stiffness: 150}});
+  const D = 300;
+  const col = j % 2, row = Math.floor(j / 2);
+  const lone = n % 2 === 1 && j === n - 1;
+  const x = lone ? 540 - D / 2 : (col === 0 ? 540 - D - 30 : 540 + 30);
+  const y = 470 + row * (D + 95);
+  const media = anh ? <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+    : <OffthreadVideo src={staticFile(src)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />;
+  return (
+    <div style={{position: 'absolute', left: x, top: y, width: D, transform: `scale(${sp})`, opacity: Math.min(1, sp * 1.5)}}>
+      <div style={{width: D, height: D, borderRadius: '50%', overflow: 'hidden', border: '9px solid #fff',
+        boxShadow: '0 14px 40px rgba(0,0,0,0.35)', boxSizing: 'border-box'}}>{media}</div>
+      <div style={{marginTop: 14, textAlign: 'center', fontFamily: FONT, fontWeight: 800, fontSize: 50, color: '#fff',
+        textShadow: '0 3px 12px rgba(0,0,0,0.7)'}}>{chu}</div>
     </div>
   );
 };
@@ -157,6 +180,11 @@ export const Behapy: React.FC<Props> = (p) => {
             {s.ds.map((it, j) => (
               <Sequence key={j} from={f(it.t)}>
                 <Item text={it.chu} y={560 + j * 132} />
+              </Sequence>
+            ))}
+            {(s.tron || []).map((it, j) => (
+              <Sequence key={'t' + j} from={f(it.t)}>
+                <Circle src={it.src} anh={it.anh} chu={it.chu} j={j} n={(s.tron || []).length} />
               </Sequence>
             ))}
             {s.nguon ? <Source text={s.nguon} /> : null}

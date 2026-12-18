@@ -233,7 +233,7 @@ def main():
             if t1 - tt > 0.05:
                 bgs.append([tt, t1, pp, k, None])
     for it_k, s_ in enumerate(scenes):
-        for it in s_.get("ds", []):
+        for it in s_.get("ds", []) + s_.get("tron", []):  # "tron": ô tròn thành phần bật lên khi đọc tới (TR-K29)
             if it.get("khop"):
                 tt = khop_t(it_k, it["khop"])
                 if tt is not None:
@@ -271,8 +271,16 @@ def main():
                 bgl.append({"t0": t0, "t1": t1, "src": nm, "dur": T.duration(pp), "k": k})
         sc = []
         for k, s_ in enumerate(scenes):
+            tr = []
+            for j, it in enumerate(s_.get("tron", [])):
+                src_ = os.path.join(base, it["kho"]) if it.get("kho") else None
+                if src_ and os.path.exists(src_):
+                    ext = os.path.splitext(src_)[1].lower()
+                    tr.append({"chu": it["chu"], "t": it.get("t", 0), "src": pub_copy(src_, f"{ten}/tron{k}-{j}{ext}"),
+                               "anh": ext in (".jpg", ".jpeg", ".png", ".webp")})
             sc.append({"a": bounds[k][0], "b": bounds[k][1], "chu": s_.get("chu", ""), "so": s_.get("so"),
-                       "nguon": s_.get("nguon"), "ds": [{"chu": it["chu"], "t": it.get("t", 0)} for it in s_.get("ds", [])]})
+                       "nguon": s_.get("nguon"), "ds": [{"chu": it["chu"], "t": it.get("t", 0)} for it in s_.get("ds", [])],
+                       "tron": tr})
         sb = []
         for (a0, a1, tx) in subs:
             ws = [{"t0": w0, "t1": w1, "w": ww} for (w0, w1, ww) in words if w0 >= a0 - 0.02 and w1 <= a1 + 0.02]
