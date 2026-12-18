@@ -45,12 +45,11 @@
    "loi": "Theo NHS, người ăn chay nên ăn đa dạng nguồn đạm mỗi ngày: đậu, đậu phụ và các loại hạt.",
    "chu": "ĐẠM: ĂN ĐA DẠNG",
    "nguon": "Nguồn: NHS (Anh)",
-   "kho": "kho/dau-ha-lan-3.mp4",
+   "kho": "kho/dau-ga-1.mp4",
    "ds": [
     {
      "chu": "Đậu",
-     "khop": "đậu,",
-     "kho": "kho/dau-ga-1.mp4"
+     "khop": "đậu,"
     },
     {
      "chu": "Đậu phụ",
