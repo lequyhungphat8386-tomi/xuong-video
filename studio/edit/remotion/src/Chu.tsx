@@ -5,6 +5,7 @@ import type {Chu} from './kieu';
 
 const FONT = 'TomiSans, sans-serif';
 const vien = '0 0 2px #000, 0 3px 10px rgba(0,0,0,.65)';
+const net: React.CSSProperties = {WebkitTextStroke: '6px rgba(0,0,0,.85)', paintOrder: 'stroke fill'};
 
 // "Từ *khóa* nhấn" → từ trong dấu * được tô màu nhấn
 const toTu = (s: string, nhan: string) =>
@@ -42,7 +43,7 @@ export const LopChu: React.FC<{c: Chu}> = ({c}) => {
     case 'moc_gio': { // "8:00|Đi mua hoa"
       const [gio, ...hd] = c.noi_dung.split('|');
       return (
-        <div style={{...goc, top: height * 0.14, textShadow: vien, opacity: vao}}>
+        <div style={{...goc, ...net, top: height * 0.14, textShadow: vien, opacity: vao}}>
           <div style={{fontSize: co, lineHeight: 1}}>{gio.trim()}</div>
           {hd.length > 0 && <div style={{fontSize: ts.co_phu ?? 36, fontWeight: 600, marginTop: 8}}>{hd.join('|').trim()}</div>}
         </div>
@@ -79,7 +80,7 @@ export const LopChu: React.FC<{c: Chu}> = ({c}) => {
       );
     default: // phu_de_karaoke, phu_de_tu_khoa
       return (
-        <div style={{...goc, top: height * 0.78, width, fontSize: co, textShadow: vien, opacity: Math.min(1, f / 3)}}>
+        <div style={{...goc, ...net, top: height * 0.74, width, fontSize: co, textShadow: vien, opacity: Math.min(1, f / 3)}}>
           {toTu(c.noi_dung, nhan)}
         </div>
       );
