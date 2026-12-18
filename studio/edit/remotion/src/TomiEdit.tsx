@@ -20,7 +20,7 @@ const fontCss = (f: (t: string) => string) => `
 @font-face{font-family:TomiTieuDe;src:url(${f('fonts/Oswald-VF.ttf')})}
 @font-face{font-family:TomiSerif;src:url(${f('fonts/PlayfairDisplay-Italic.ttf')})}`;
 
-const trinhChieu = (ma: string, w: number, h: number): TransitionPresentation<any> => {
+export const trinhChieu = (ma: string, w: number, h: number): TransitionPresentation<any> => {
   switch (ma) {
     case 'truot_trai': return slide({direction: 'from-right'});
     case 'truot_len': return slide({direction: 'from-bottom'});
@@ -45,16 +45,21 @@ const NoiDungCanh: React.FC<{c: Canh; nen?: string}> = ({c, nen}) => {
   if (n.loai === 'clip' && src) {
     const video = (style: React.CSSProperties, am: number) => (
       <V src={src} startFrom={Math.round((n.tu ?? 0) * fps)} endAt={n.den ? Math.round(n.den * fps) : undefined}
-        playbackRate={c.toc_do ?? 1} volume={am} style={{width: '100%', height: '100%', ...style}} />
+        playbackRate={c.toc_do ?? 1} volume={am} {...(getRemotionEnvironment().isRendering ? {} : {onError: () => undefined})} style={{width: '100%', height: '100%', ...style}} />
     );
-    hinh = hu.includes('nen_mo') ? (
+    const vua = c.vua ?? (hu.includes('nen_mo') ? 'mo' : 'lap');
+    hinh = vua === 'vua' ? video({objectFit: 'contain'}, c.am_thanh_goc ?? 1) : vua === 'mo' ? (
       <AbsoluteFill>
         {video({objectFit: 'cover', filter: `blur(${thongSo('hieu_ung', 'nen_mo').blur ?? 40}px) brightness(.7)`, transform: 'scale(1.15)'}, 0)}
         <AbsoluteFill>{video({objectFit: 'contain'}, c.am_thanh_goc ?? 1)}</AbsoluteFill>
       </AbsoluteFill>
     ) : video({objectFit: 'cover'}, c.am_thanh_goc ?? 1);
   } else if (n.loai === 'anh' && src) {
-    hinh = <Img src={src} style={{width: '100%', height: '100%', objectFit: hu.includes('khung_bo_goc') ? 'contain' : 'cover'}} />;
+    const vua = c.vua ?? (hu.includes('khung_bo_goc') ? 'vua' : 'lap');
+    const anh = (fit: 'cover' | 'contain', st: React.CSSProperties = {}) => <Img src={src} style={{width: '100%', height: '100%', objectFit: fit, ...st}} />;
+    hinh = vua === 'mo'
+      ? <AbsoluteFill>{anh('cover', {filter: 'blur(40px) brightness(.7)', transform: 'scale(1.15)'})}<AbsoluteFill>{anh('contain')}</AbsoluteFill></AbsoluteFill>
+      : anh(vua === 'vua' ? 'contain' : 'cover');
   }
   return (
     <AbsoluteFill>
@@ -67,9 +72,10 @@ const NoiDungCanh: React.FC<{c: Canh; nen?: string}> = ({c, nen}) => {
       ))}
       {(c.sfx ?? []).map((s, i) => {
         const m = tim('sfx', s.ma);
-        return m?.tep ? (
+        const u = m?.tep ? nguon(m.tep) : '';
+        return u ? (
           <Sequence key={'s' + i} from={Math.round((s.tai ?? 0) * fps)} layout="none">
-            <Audio src={nguon(m.tep)} volume={s.am_luong ?? 0.6} />
+            <Audio src={u} volume={s.am_luong ?? 0.6} />
           </Sequence>
         ) : null;
       })}
@@ -82,7 +88,7 @@ export const TomiEdit: React.FC<{timeline: Timeline}> = ({timeline: t}) => {
   const {thongSo, tim} = useThuVien();
   const nguon = useNguon();
   const pc = thongSo('phong_cach', t.phong_cach);
-  const nhac = t.nhac ? tim('nhac', t.nhac.ma) : undefined;
+  const nhacTep = t.nhac?.tep || (t.nhac?.ma ? tim('nhac', t.nhac.ma)?.tep : undefined);
   const f = (g: number) => Math.max(1, Math.round(g * fps));
   return (
     <AbsoluteFill style={{background: '#000'}}>
@@ -110,7 +116,7 @@ export const TomiEdit: React.FC<{timeline: Timeline}> = ({timeline: t}) => {
           <LopChu c={{kieu: t.phu_de?.kieu ?? pc.phu_de ?? 'phu_de_karaoke', noi_dung: d.noi_dung}} />
         </Sequence>
       ))}
-      {nhac?.tep && <Audio src={nguon(nhac.tep)} loop volume={t.nhac?.am_luong ?? pc.am_luong_nhac ?? 0.12} />}
+      {nhacTep && nguon(nhacTep) && <Audio src={nguon(nhacTep)} loop startFrom={Math.round((t.nhac?.tu ?? 0) * fps)} volume={t.nhac?.am_luong ?? pc.am_luong_nhac ?? 0.12} />}
     </AbsoluteFill>
   );
 };
