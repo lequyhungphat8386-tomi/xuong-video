@@ -73,6 +73,7 @@ Giọng Gemini free chỉ ~10 lượt/ngày: **đừng dựng thử nhiều lầ
 | N7 | 150–280 từ, video 45–90 giây |
 | N8 | Không đụng/nhắc động vật |
 | N9 | Đa dạng chủ đề trong lô và so với các ngày gần đây |
+| N10 | Rà soát kỹ thông tin TRƯỚC khi dựng (anh chốt 18/12): đếm và đối chiếu đủ mọi mục trong bài gốc (danh sách quán, người, số liệu) với tiêu đề bài; con số nói trong video/caption phải khớp số mục thật. Bài gốc lệch (vd tiêu đề 25 mà chỉ có 24) thì báo anh trước khi dựng. Bài danh sách phải làm đủ, không tự cắt bớt; quá 90 giây thì chia phần, phần trước gợi xem phần sau |
 | A1 | ≥4 ảnh thật khác nhau, không lặp ảnh liền nhau; ảnh lỗi thì máy dựng dừng |
 | A2 | Ảnh đúng chủ đề (không ảnh rau củ chung chung cho tin cụ thể) |
 | V1 | Ảnh gốc ≥900px, không thumbnail (bài gốc chỉ có ảnh nhỏ thì đa dạng ảnh ưu tiên hơn độ nét) |
