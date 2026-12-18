@@ -20,7 +20,7 @@ studio/
 | `tin-chay` | đang chạy | Claude tài khoản chính | `studio/tin-chay/dung_tin.py` | `kenh/tin-chay/phong-cach.json` |
 | `pov` | tạm hoãn | Claude tài khoản chính | workflow riêng `dung-pov.yml` → `studio/pov/dung_pov.py` | `studio/pov/mau/<A–D>.json` (anh chốt B) |
 | `ommani` | đang chạy | Claude tk2 | nhánh `ommani-thu` (`studio/ommani/dung.py`); trên main tạm dùng máy chung | tk2 tạo `kenh/ommani/phong-cach.json` |
-| `tram-tra-chay` | đang chạy | Claude tk2 | nhánh `behapy-video` (`studio/tram-tra-chay/dung_behapy.py`); trên main tạm dùng máy chung | tk2 tạo `kenh/tram-tra-chay/phong-cach.json` |
+| `tram-tra-chay` | đang chạy | Claude tk2 | `studio/tram-tra-chay/dung.sh` (Remotion; thử ở nhánh: `behapy-remotion.yml`) | tk2 tạo `kenh/tram-tra-chay/phong-cach.json` |
 | `5-phut-healthy` | hủy | | bỏ qua (không tốn phút Actions) | |
 | `mac-dinh` | | | `studio/scripts/topic_video.mjs` (bài thử, kênh chưa có máy riêng) | |
 

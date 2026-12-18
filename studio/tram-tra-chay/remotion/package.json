@@ -1,0 +1,6 @@
+{
+  "name": "behapy-remotion",
+  "private": true,
+  "description": "Khuôn dựng Behapy bằng Remotion (TR-K28). Dữ liệu (mốc giọng, cảnh, phụ đề) do dung_behapy.py --props xuất ra.",
+  "scripts": {"render": "remotion render src/index.ts Behapy"}
+}

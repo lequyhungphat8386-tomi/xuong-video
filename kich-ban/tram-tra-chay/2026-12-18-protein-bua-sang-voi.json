@@ -1,0 +1,176 @@
+{
+ "ten": "2026-12-18-protein-bua-sang-voi",
+ "ma": "D01b",
+ "title": "Ăn chay mà mau đói? Thêm đạm thực vật cho bữa sáng",
+ "nhac": "acoustic_warm.mp3",
+ "phat_am": {
+  "Behapy": "Bi ha pi",
+  "Dragon": "Đra-gơn",
+  "Superfoods": "Su-pơ-phút",
+  "Protein": "Prô-tê-in",
+  "Super": "Su-pơ",
+  "Mix": "Mích",
+  "NHS": "en hát ét",
+  "30g": "ba mươi gam",
+  "30g,": "ba mươi gam,",
+  "21,1g": "hai mươi mốt phẩy một gam",
+  "0,7g": "không phẩy bảy gam",
+  "21,1": "hai mươi mốt phẩy một",
+  "0,7": "không phẩy bảy"
+ },
+ "canh": [
+  {
+   "loi": "Ăn chay mà mới ăn xong đã đói, chiều nào cũng thèm ăn vặt?",
+   "chu": "ĂN XONG\nLẠI ĐÓI?",
+   "kho": "kho/banh-mi-1.mp4",
+   "nen": [
+    {
+     "khop": "thèm",
+     "kho": "kho/nuoc-ngot-2.mp4"
+    }
+   ]
+  },
+  {
+   "loi": "Cơm, xôi, bánh mì làm no bụng, nhưng đạm thì rất ít.",
+   "chu": "NHIỀU TINH BỘT\nÍT ĐẠM",
+   "kho": "kho/com-bat-2.mp4",
+   "nen": [
+    {
+     "khop": "bánh",
+     "kho": "kho/banh-mi-3.mp4"
+    }
+   ]
+  },
+  {
+   "loi": "Theo NHS, người ăn chay nên ăn đa dạng nguồn đạm mỗi ngày: đậu, đậu phụ và các loại hạt.",
+   "chu": "ĐẠM: ĂN ĐA DẠNG",
+   "nguon": "Nguồn: NHS (Anh)",
+   "kho": "kho/dau-ga-1.mp4",
+   "ds": [
+    {
+     "chu": "Đậu",
+     "khop": "đậu,"
+    },
+    {
+     "chu": "Đậu phụ",
+     "khop": "đậu phụ"
+    },
+    {
+     "chu": "Các loại hạt",
+     "khop": "hạt.",
+     "kho": "kho/hanh-nhan-2.mp4"
+    }
+   ]
+  },
+  {
+   "loi": "Nhưng sáng vội, trưa ăn ngoài, đâu phải lúc nào cũng nấu đủ.",
+   "chu": "KHÔNG KỊP NẤU",
+   "kho": "kho/an-chay-2.mp4"
+  },
+  {
+   "loi": "Cách nhanh nhất là thêm một ly đạm thực vật vào bữa sáng, pha chỉ một phút.",
+   "chu": "1 LY ĐẠM\n1 PHÚT",
+   "kho": "kho/sua-hat-1.mp4",
+   "nen": [
+    {
+     "khop": "pha",
+     "kho": "kho/smoothie-1.mp4"
+    }
+   ]
+  },
+  {
+   "loi": "Behapy chọn Protein Super Mix của Dragon Superfoods.",
+   "chu": "PROTEIN SUPER MIX",
+   "clip": "clip/P1.mp4",
+   "kho": "kho/sua-hat-2.mp4"
+  },
+  {
+   "loi": "Bột hữu cơ từ bốn nguồn đạm: gạo, đậu Hà Lan, gai dầu và hạnh nhân.",
+   "chu": "4 NGUỒN ĐẠM",
+   "clip": "clip/P2.mp4",
+   "kho": "kho/dau-hat-1.mp4",
+   "tron": [
+    {
+     "chu": "Gạo",
+     "khop": "gạo,",
+     "kho": "kho/com-bat-1.mp4"
+    },
+    {
+     "chu": "Đậu Hà Lan",
+     "khop": "đậu hà",
+     "kho": "kho/dau-ha-lan-1.mp4"
+    },
+    {
+     "chu": "Gai dầu",
+     "khop": "gai",
+     "kho": "clip/G1.jpg"
+    },
+    {
+     "chu": "Hạnh nhân",
+     "khop": "hạnh",
+     "kho": "kho/hanh-nhan-1.mp4"
+    }
+   ]
+  },
+  {
+   "loi": "Theo nhãn, 30g có 21,1 gam đạm, đủ chín axit amin thiết yếu, đường chỉ 0,7 gam.",
+   "chu": "THEO NHÃN / 30G",
+   "nguon": "Nguồn: nhãn sản phẩm",
+   "clip": "clip/P3.mp4",
+   "kho": "kho/hanh-nhan-3.mp4",
+   "ds": [
+    {
+     "chu": "21,1 g đạm",
+     "khop": "21,1"
+    },
+    {
+     "chu": "9 axit amin thiết yếu",
+     "khop": "chín"
+    },
+    {
+     "chu": "Đường 0,7 g",
+     "khop": "đường"
+    }
+   ]
+  },
+  {
+   "loi": "Hai muỗng, lắc với sữa hạt và chút hoa quả là xong.",
+   "chu": "2 MUỖNG\n+ SỮA HẠT",
+   "clip": "clip/P4.mp4",
+   "kho": "kho/may-xay-2.mp4",
+   "nen": [
+    {
+     "khop": "hoa quả",
+     "kho": "kho/smoothie-2.mp4"
+    }
+   ]
+  },
+  {
+   "loi": "Mua sản phẩm tại link dưới bình luận hoặc nhắn Behapy hỗ trợ nhé.",
+   "chu": "LINK DƯỚI\nBÌNH LUẬN",
+   "clip": "clip/P1.mp4",
+   "kho": "kho/sua-hat-2.mp4"
+  }
+ ],
+ "caption": "Ăn chay mà mới ăn xong đã đói? Cơm, xôi, bánh mì no bụng nhưng ít đạm. NHS khuyên người ăn chay ăn đa dạng nguồn đạm mỗi ngày: đậu, đậu phụ, các loại hạt.\n\nSáng vội thì thêm 1 ly đạm thực vật: Protein Super Mix của Dragon Superfoods tại Behapy, bột hữu cơ từ gạo, đậu Hà Lan, gai dầu, hạnh nhân. Theo nhãn: 30g có 21,1g đạm, đủ 9 axit amin thiết yếu, 0,7g đường.\n\nMua sản phẩm tại link dưới bình luận hoặc nhắn Behapy hỗ trợ nhé. Gọi/Zalo 0338.066.889 · www.behapymart.com",
+ "hashtags": [
+  "anchay",
+  "proteinthucvat",
+  "buasang",
+  "behapy",
+  "healthy"
+ ],
+ "sources": [
+  {
+   "title": "The vegetarian diet",
+   "publisher": "NHS",
+   "page": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegetarian-diet/"
+  },
+  {
+   "title": "Nhãn Protein Super Mix 500g (bảng dinh dưỡng, axit amin thiết yếu)",
+   "publisher": "Dragon Superfoods"
+  }
+ ],
+ "ghi_chu_kho": "Cảnh kho: Mixkit Stock Video Free License",
+ "link_binh_luan": "https://www.behapymart.com/shop/bot-protein-hon-hop-4-hat-huu-co-dragon-superfoods-500g-protein-super-mix"
+}
