@@ -3,8 +3,8 @@
  "may_dung": "tin-chay",
  "kieu": "ke-chuyen",
  "nhan": "Lối sống xanh",
- "tieu_de_man_hinh": "Đồi trọc cháy nắng hóa CHỐN THIỀN XANH",
- "nhan_manh": "CHỐN THIỀN XANH",
+ "tieu_de_man_hinh": "ĐỒI TRỌC cháy nắng hóa chốn thiền xanh",
+ "nhan_manh": "ĐỒI TRỌC",
  "nguon": {
   "bao": "Phatgiao.org.vn",
   "ngay": "22/12/2026",
@@ -39,7 +39,7 @@
   {
    "url": "https://i.ex-cdn.com/phatgiao.org.vn/files/content/2026/12/22/680738eb-dd53-4aef-a90d-7b5199c7566bjfif-0942.jpg",
    "chu_thich": "Ảnh: Phatgiao.org.vn",
-   "ghi_chu": "góc thiền"
+   "ghi_chu": "bảng thư pháp trong tịnh thất (đã thấy ở khung QC)"
   },
   {
    "url": "https://i.ex-cdn.com/phatgiao.org.vn/files/content/2026/12/22/8636ac15-7a88-4fb9-898c-49929a57e15djfif-0943.jpg",
@@ -81,8 +81,8 @@
    "page": "https://phatgiao.org.vn/bich-hai-huyen-son--chon-thien-giua-mien-son-cuoc-d107669.html"
   }
  ],
- "qc": "Lô 23/12 (khung 12:00). N1: lối sống xanh, Phật giáo; không thương hiệu. N2: phatgiao.org.vn 22/12/2026, tác giả Lưu Đình Long. N6: đủ ý (đồi trọc, tên gọi, cảnh quan, nông thiền, trà thất, Kathina 14/11/2026, quan niệm đạo có tình, câu kết). N8: không động vật. N9: khác 08:00 và 19:00. A1/A3: 9 ảnh gốc, mỗi ảnh tối đa 2 cảnh; ảnh chung chú thích nên không gọi tên chi tiết chưa chắc.",
- "phien_ban": 1,
+ "qc": "Lô 23/12 (khung 12:00). N1: lối sống xanh, Phật giáo; không thương hiệu. N2: phatgiao.org.vn 22/12/2026, tác giả Lưu Đình Long. N6: đủ ý (đồi trọc, tên gọi, cảnh quan, nông thiền, trà thất, Kathina 14/11/2026, quan niệm đạo có tình, câu kết). N8: không động vật. N9: khác 08:00 và 19:00. A1/A3: 9 ảnh gốc, mỗi ảnh tối đa 2 cảnh; ảnh chung chú thích nên không gọi tên chi tiết chưa chắc. Bản 2: chuyển ảnh thư pháp sang câu trà thất, tô vàng lại tiêu đề.",
+ "phien_ban": 2,
  "gio_dang": "12:00",
  "cau": [
   {
@@ -104,7 +104,7 @@
    "doc": "Tên gọi Bích Hải gợi màu biển xanh, còn Huyền Sơn gợi vẻ thâm trầm của núi non."
   },
   {
-   "anh": 4,
+   "anh": 0,
    "doc": "Nay nơi đây có đồi thông, giậu trúc, những khóm hoa, và chiếc cầu độc mộc bắc qua hồ Tịnh Thủy."
   },
   {
@@ -112,7 +112,7 @@
    "doc": "Sư chọn lối sống biết đủ và giản dị, kết hợp làm vườn với thiền tập. Vun đất, trồng cây, tưới nước đều là thực tập chánh niệm."
   },
   {
-   "anh": 7,
+   "anh": 4,
    "doc": "Tịnh thất còn có một trà thất, đón mọi người đến thưởng trà, đọc sách, viết thư pháp, vẽ tranh và tìm sự tĩnh lặng."
   },
   {
@@ -128,7 +128,7 @@
    "doc": "Câu chuyện gợi cho mỗi người tự hỏi, thế nào là đủ, và thế nào là hạnh phúc."
   },
   {
-   "anh": 0,
+   "anh": 7,
    "doc": "Theo dõi Tin Chay để cập nhật tin tức mới nhất và những câu chuyện về ngành chay.",
    "loai": "outro"
   }

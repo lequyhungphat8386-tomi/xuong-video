@@ -3,8 +3,8 @@
  "may_dung": "tin-chay",
  "kieu": "ke-chuyen",
  "nhan": "Câu chuyện chay",
- "tieu_de_man_hinh": "Quán chay TRẢ TIỀN TÙY TÚI đón 4.000 khách",
- "nhan_manh": "TRẢ TIỀN TÙY TÚI",
+ "tieu_de_man_hinh": "Quán chay trả tiền tùy túi đón 4.000 KHÁCH",
+ "nhan_manh": "4.000 KHÁCH",
  "nguon": {
   "bao": "Báo Thanh Niên",
   "ngay": "22/12/2026",
@@ -77,7 +77,7 @@
   }
  ],
  "qc": "Lô 23/12 (khung 19:00). N1: câu chuyện chay, giá trị cộng đồng; quán trả tiền tùy tâm, không phải bài PR. N2: Thanh Niên 22/12/2026, tác giả Ni Na. N6: đủ ý (khẩu hiệu, 30 món, khách, ngày rằm 3.000-4.000 lượt, xuất thân 2008, bà Dung 67 tuổi, chi phí 450 triệu, hỗ trợ 20-30%, cụ già thèm hủ tiếu, 6 năm, lời chị Phượng). Rau củ 27-30 tấn/tháng, đọc gần 30 tấn. N8: không động vật. N9: khác 08:00 và 12:00. A1/A3: 8 ảnh gốc, tối đa 3 cảnh.",
- "phien_ban": 1,
+ "phien_ban": 2,
  "gio_dang": "19:00",
  "cau": [
   {
