@@ -4,7 +4,7 @@
  "kieu": "ke-chuyen",
  "nhan": "Văn hóa ẩm thực",
  "tieu_de_man_hinh": "ĐỔI NGHỀ MỘT NGÀY để bán chè trôi nước",
- "nhan_manh": "ĐỔI NGHỀ MỘT NGÀY",
+ "nhan_manh": "ĐỔI NGHỀ",
  "nguon": {
   "bao": "Báo Thanh Niên",
   "ngay": "22/12/2026",
@@ -80,7 +80,7 @@
   }
  ],
  "qc": "Lô 24/12 (khung 12:00). N1: văn hóa ẩm thực, không thương hiệu. N2: Thanh Niên 22/12/2026, Cao An Biên. N6: đủ ý. N8: không động vật. A1/A3: 9 ảnh gốc.",
- "phien_ban": 1,
+ "phien_ban": 2,
  "gio_dang": "12:00",
  "cau": [
   {
@@ -103,7 +103,7 @@
   },
   {
    "anh": 5,
-   "doc": "Một tiểu thương khác ngày thường làm nghề khác ở chợ, dịp này cũng bày sạp chè, và cũng bán gần hết."
+   "doc": "Một tiểu thương khác cũng đổi nghề, dịp này bày sạp chè, và cũng bán gần hết."
   },
   {
    "anh": 7,
