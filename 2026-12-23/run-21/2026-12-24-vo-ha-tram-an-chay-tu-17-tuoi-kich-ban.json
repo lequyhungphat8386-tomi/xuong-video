@@ -64,7 +64,7 @@
   }
  ],
  "qc": "Lô 24/12 (khung 19:00). N1: người nổi tiếng ăn chay, theo lời nhân vật trên báo, không gắn sản phẩm. N2: CafeF 16/12/2026, Đinh Anh (dẫn Sức khỏe 24h); đối chiếu album với VnExpress 04/12/2026. N6: đủ ý. N8: bỏ tên cuộc thi/album có tên con vật. A3: 5 ảnh gốc, mỗi ảnh tối đa 3 cảnh.",
- "phien_ban": 1,
+ "phien_ban": 2,
  "gio_dang": "19:00",
  "cau": [
   {
@@ -74,7 +74,7 @@
   },
   {
    "anh": 2,
-   "doc": "Theo trang CafeF, nữ ca sĩ bắt đầu ăn chay khoảng thời gian giành giải nhất Ngôi sao tiếng hát truyền hình 2007.",
+   "doc": "Theo trang CafeF, nữ ca sĩ bắt đầu ăn chay khoảng năm 17 tuổi, cùng thời điểm cô giành giải nhất Ngôi sao tiếng hát truyền hình.",
    "loai": "the-bao"
   },
   {
@@ -87,11 +87,11 @@
   },
   {
    "anh": 3,
-   "doc": "Sinh năm 1990 tại TP.HCM, cô tốt nghiệp á khoa thanh nhạc, sang Mỹ học thạc sĩ, rồi về làm giảng viên Nhạc viện từ năm 30 tuổi."
+   "doc": "Sinh năm 1990 tại TP.HCM, cô tốt nghiệp á khoa thanh nhạc, sang Mỹ học thạc sĩ. Năm 30 tuổi, cô thành giảng viên Nhạc viện."
   },
   {
    "anh": 1,
-   "doc": "Năm 2025, cô cùng Đông Hùng hát Viết tiếp câu chuyện hòa bình trong đại lễ 50 năm thống nhất, khiến nhiều người xúc động."
+   "doc": "Năm 2025, cô cùng Đông Hùng hát, Viết tiếp câu chuyện hòa bình, trong đại lễ 50 năm thống nhất, khiến nhiều người xúc động."
   },
   {
    "anh": 3,

@@ -3,8 +3,8 @@
  "may_dung": "tin-chay",
  "kieu": "tin-nong",
  "nhan": "Cộng đồng",
- "tieu_de_man_hinh": "Chợ tết 0 ĐỒNG cho 100 hộ khó khăn",
- "nhan_manh": "0 ĐỒNG",
+ "tieu_de_man_hinh": "100 HỘ KHÓ KHĂN đi chợ 0 đồng",
+ "nhan_manh": "100 HỘ KHÓ KHĂN",
  "nguon": {
   "bao": "Báo Thanh Niên",
   "ngay": "23/12/2026",
@@ -75,17 +75,17 @@
   }
  ],
  "qc": "Lô 24/12 (khung 08:00). N1: tin cộng đồng, Hội Chữ thập đỏ tổ chức, không nhà tài trợ thương hiệu. N2: Thanh Niên 23/12/2026, Bá Duy. N6: đủ ý. N8: không động vật, bỏ qua mặt hàng gia vị có nguồn động vật. A1/A3: 8 ảnh gốc, mỗi ảnh tối đa 2-3 cảnh.",
- "phien_ban": 1,
+ "phien_ban": 2,
  "gio_dang": "08:00",
  "cau": [
   {
-   "anh": 0,
+   "anh": 3,
    "doc": "100 hộ khó khăn đi chợ tết mà không phải trả đồng nào.",
    "loai": "intro"
   },
   {
    "anh": 1,
-   "doc": "Theo báo Thanh Niên, ngày 23 tháng 12, Hội Chữ thập đỏ tỉnh Khánh Hòa mở chợ tết nhân ái 0 đồng tại phường Nha Trang.",
+   "doc": "Theo báo Thanh Niên, ngày 23 tháng 12, chợ tết 0 đồng mở tại phường Nha Trang, do Hội Chữ thập đỏ tỉnh Khánh Hòa tổ chức.",
    "loai": "the-bao"
   },
   {
@@ -106,7 +106,7 @@
   },
   {
    "anh": 2,
-   "doc": "Bà Đỗ Thị Khai Hoa, 60 tuổi, bị mù sau một tai nạn, nói rằng hồi giờ bà mới được nhận quà nhiều như vậy."
+   "doc": "Bà Đỗ Thị Khai Hoa, 60 tuổi, bị mù sau một tai nạn, kể rằng hồi giờ, bà mới được nhận quà nhiều như vậy."
   },
   {
    "anh": 4,
