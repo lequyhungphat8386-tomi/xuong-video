@@ -22,7 +22,13 @@
   {
    "url": "https://cdn2.tuoitre.vn/471584752817336320/2026/12/14/songtho4-17972391045811597705213.jpg",
    "chu_thich": "Ảnh: Thúy Hiền/Tuổi Trẻ",
-   "ghi_chu": "cụ Thảo vươn vai trước nhà"
+   "ghi_chu": "cụ Thảo vươn vai trước nhà; cắt bỏ góc dưới có con vật (N8)",
+   "cat": [
+    0.24,
+    0.04,
+    0.64,
+    0.56
+   ]
   },
   {
    "url": "https://cdn2.tuoitre.vn/471584752817336320/2026/12/14/songtho6-1797239090137439167894.jpg",
@@ -70,7 +76,7 @@
   }
  ],
  "qc": "Lô 25/12 (khung 08:00). N1: nhân vật thật, sống khỏe; bài không ghi ăn chay nên nhãn Sống khỏe. N2: Tuổi Trẻ 19/12/2026, Thúy Hiền. N6: đủ 3 cụ, 3 yếu tố, số liệu phường, lời nhắn người trẻ. N8: không động vật. A1/A3: 7 ảnh gốc, mỗi ảnh tối đa 2 cảnh.",
- "phien_ban": 1,
+ "phien_ban": 2,
  "gio_dang": "08:00",
  "cau": [
   {
@@ -93,7 +99,7 @@
   },
   {
    "anh": 2,
-   "doc": "Cụ bà Vương Nghiên cũng 100 tuổi, sáng nào cũng dạo quanh vườn cây."
+   "doc": "Cụ Vương Nghiên cũng 100 tuổi, sáng nào cũng dạo quanh vườn cây."
   },
   {
    "anh": 3,
