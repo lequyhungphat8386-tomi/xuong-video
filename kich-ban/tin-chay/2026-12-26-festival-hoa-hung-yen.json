@@ -6,7 +6,7 @@
  "tieu_de_man_hinh": "Rừng hoa rộng 7 HECTA ở Hưng Yên",
  "nhan_manh": "7 HECTA",
  "nguon": {
-  "bao": "Báo Nông nghiệp và Môi trường",
+  "bao": "Nông nghiệp và Môi trường",
   "ngay": "24/12/2026",
   "tieu_de_bai": "Trước giờ khai mạc Festival Hoa và sinh vật cảnh tỉnh Hưng Yên lần thứ I",
   "tac_gia": "Tú Thành",
@@ -35,12 +35,12 @@
   {
    "url": "https://i.ex-cdn.com/nongnghiepmoitruong.vn/files/content/2026/12/24/1798101809404_1775201447199443903_5223225207216080225_d9b52cb72b6aab22071b957f3d3c2684-154507_445-154513.jpg",
    "chu_thich": "Ảnh: Tú Thành/Nông nghiệp và Môi trường",
-   "ghi_chu": "không gian trưng bày"
+   "ghi_chu": "ảnh ghép: cổng tam quan, bảng Phố Hiến, gian làng nghề"
   },
   {
    "url": "https://i.ex-cdn.com/nongnghiepmoitruong.vn/files/content/2026/12/24/1798094774923_1775201447199443903_5223225207216080225_66b5687b66be8d617fc60c976169e701-154742_668-154748.jpg",
    "chu_thich": "Ảnh: Tú Thành/Nông nghiệp và Môi trường",
-   "ghi_chu": "ảnh trong bài, không chú thích"
+   "ghi_chu": "cây cảnh nghệ thuật"
   },
   {
    "url": "https://happyvietnam.vnanet.vn/images/thumbs/0121082_174408-hy2.jpeg",
@@ -51,6 +51,17 @@
    "url": "https://happyvietnam.vnanet.vn/images/thumbs/0121083_174504-hy3.jpeg",
    "chu_thich": "Ảnh: TTXVN phát",
    "ghi_chu": "người dân Phụng Công chăm hoa"
+  },
+  {
+   "url": "https://i.ex-cdn.com/nongnghiepmoitruong.vn/files/content/2026/12/24/1798101809404_1775201447199443903_5223225207216080225_d9b52cb72b6aab22071b957f3d3c2684-154507_445-154513.jpg",
+   "chu_thich": "Ảnh: Tú Thành/Nông nghiệp và Môi trường",
+   "ghi_chu": "cắt nửa dưới: gian làng nghề, vải lụa",
+   "cat": [
+    0,
+    0.5,
+    1,
+    1
+   ]
   }
  ],
  "caption": "RỪNG HOA 7 HECTA Ở HƯNG YÊN\n\nFestival Hoa và sinh vật cảnh Hưng Yên lần thứ I diễn ra từ 24 đến 28/12/2026 tại làng hoa Xuân Quan, xã Phụng Công. Không gian rộng 7 ha, tuyến trưng bày dài khoảng 3 km, dự kiến đón 200.000 lượt khách.\n\nLễ hội mở màn bằng đoàn xe hoa \"Dòng chảy hương sắc\" dọc đê 378. Khách tham quan được xem không gian di sản, gian làng nghề như tranh thêu Minh Lãng, chiếu Hới, chạm bạc Đồng Xâm, cùng hội thi, giao lưu nghệ nhân và đấu giá cây cảnh.\n\nHành trình \"Về miền di sản gốm và hoa\" nối vùng hoa với làng gốm Bát Tràng.\n\nTheo Báo Nông nghiệp và Môi trường",
@@ -79,8 +90,8 @@
    "page": "https://happyvietnam.vnanet.vn/vi/huong-sac-mien-di-san-ngay-hoi-hoa-va-sinh-vat-canh-dat-pho-hien"
   }
  ],
- "qc": "Lô 26/12 (12:00). N1: lễ hội cấp tỉnh, bài không nêu nhà tài trợ. N2: Nông nghiệp và Môi trường 24/12/2026, Tú Thành. N8: bỏ lụa đũi. A1: 7 ảnh, 2 ảnh TTXVN cùng chủ đề (A2).",
- "phien_ban": 1,
+ "qc": "Lô 26/12 (12:00). N1: lễ hội cấp tỉnh, bài không nêu nhà tài trợ. N2: Nông nghiệp và Môi trường 24/12/2026, Tú Thành. N8: bỏ lụa đũi. A1: 7 ảnh, 2 ảnh TTXVN cùng chủ đề (A2). Bản 2: rút tên báo để không chạm logo, xếp lại ảnh khớp lời.",
+ "phien_ban": 2,
  "gio_dang": "12:00",
  "cau": [
   {
@@ -94,7 +105,7 @@
    "loai": "the-bao"
   },
   {
-   "anh": 3,
+   "anh": 5,
    "doc": "Lễ hội kéo dài đến hết ngày 28 tháng 12, tại làng hoa Xuân Quan, xã Phụng Công, dự kiến đón 200 nghìn lượt khách."
   },
   {
@@ -102,16 +113,16 @@
    "doc": "Mở màn là đoàn xe hoa mang tên Dòng chảy hương sắc, diễu hành dọc đê 378 chiều 24 tháng 12."
   },
   {
-   "anh": 4,
+   "anh": 3,
    "doc": "Không gian di sản có cổng tam quan, trống đồng và góc tái hiện phố cổ, gắn mã QR giới thiệu Phố Hiến."
   },
   {
-   "anh": 3,
-   "doc": "Nhiều làng nghề cũng góp mặt, như tranh thêu Minh Lãng hơn 200 năm tuổi, chiếu Hới và chạm bạc Đồng Xâm."
+   "anh": 6,
+   "doc": "Phụng Công là vùng trồng hoa, cây cảnh trọng điểm của tỉnh Hưng Yên."
   },
   {
-   "anh": 5,
-   "doc": "Phụng Công là vùng trồng hoa, cây cảnh trọng điểm của tỉnh Hưng Yên."
+   "anh": 7,
+   "doc": "Nhiều làng nghề cũng góp mặt, như tranh thêu Minh Lãng hơn 200 năm tuổi, chiếu Hới và chạm bạc Đồng Xâm."
   },
   {
    "anh": 1,
@@ -122,11 +133,11 @@
    "doc": "Trong 5 ngày có hội thi, giao lưu nghệ nhân, hội thảo khoa học và phiên đấu giá cây cảnh nghệ thuật."
   },
   {
-   "anh": 6,
+   "anh": 5,
    "doc": "Du khách còn có thể theo hành trình Về miền di sản gốm và hoa, nối vùng hoa với làng gốm Bát Tràng."
   },
   {
-   "anh": 5,
+   "anh": 6,
    "doc": "Theo dõi Tin Chay để cập nhật tin tức mới nhất và những câu chuyện về ngành chay.",
    "loai": "outro"
   }
