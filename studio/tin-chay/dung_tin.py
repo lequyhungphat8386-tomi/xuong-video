@@ -6,8 +6,9 @@ Bố cục 1080x1920 (9:16):
   - 1/4 dưới: dải xanh lá đậm, logo tab bên trái, phụ đề chữ hoa trắng theo giọng đọc.
   - Cảnh 1 (3 giây đầu): tiêu đề tin cỡ lớn. Cảnh 2: thẻ bài báo gốc (báo, ngày, tiêu đề).
   - Cảnh cuối: logo + "Theo dõi Tin Chay" + nguồn.
-Giọng: Edge TTS (vi-VN-HoaiMyNeural), phụ đề canh theo từng từ (WordBoundary).
-Nhạc: nhạc nền tự tổng hợp trong studio/assets/music (không bản quyền).
+Giọng: Gemini "Leda" (QC G3), whisper căn phụ đề theo từng từ; Edge TTS chỉ dùng khi dựng thử không có khóa Gemini.
+Nhạc: studio/assets/music, giải mã từ ma-hoa/am-thanh.tar.gz.enc trên GitHub Actions.
+Chuyển cảnh: "chuyen" ở từng câu của kịch bản (xem THU-VIEN.md); mặc định trong phong-cach.json.
 
 python dung_tin.py <kich-ban.json> <ra.mp4> [--voice edge:vi-VN-HoaiMyNeural] [--no-tts]
 """
@@ -69,6 +70,8 @@ MUSIC = PC["am_thanh"]["nhac_theo_kieu"]
 MUSIC_VOL = PC["am_thanh"]["am_luong_nhac"]
 LUFS = PC["am_thanh"]["lufs"]
 CHU = PC["chu"]
+# chuyển cảnh: mặc định "cat" (cắt thẳng, như bản anh đã duyệt); từng câu đổi bằng "chuyen" trong kịch bản
+CHUYEN = PC.get("chuyen_canh", {"mac_dinh": "cat", "giay": 0.4})
 
 
 def font(name, size):
@@ -409,7 +412,8 @@ class Painter:
         src = self.spec["nguon"]
         d.text((W // 2, 1000), f"Nguồn: {src['bao']}, {src['ngay']}", font=self.f_outro_s, fill=(250, 204, 21, int(255 * a)), anchor="mt")
 
-    def frame(self, sc, t, sub):
+    def nen(self, sc, t):
+        """Hình của cảnh, chưa có lớp cố định (nguồn, logo, dải xanh) và phụ đề."""
         fr = Image.new("RGBA", (W, H), (0, 0, 0, 255))
         if sc["loai"] == "intro":
             self.scene_intro(fr, sc["anh"], t)
@@ -419,10 +423,47 @@ class Painter:
             self.scene_outro(fr, sc["anh"], t)
         else:
             self.scene_photo(fr, sc["anh"], t, sc["dur"], sc["n"])
+        return fr
+
+    def frame(self, sc, t, sub, chuyen=None):
+        """chuyen = (kiểu, hình cuối cảnh trước, tiến độ 0–1): lớp cố định và phụ đề đứng yên khi chuyển cảnh."""
+        fr = self.nen(sc, t)
+        if chuyen:
+            fr = chuyen_canh(chuyen[0], chuyen[1], fr, chuyen[2])
         fr.alpha_composite(self.static)
         if sub:
             self.subtitle(fr, sub)
         return fr
+
+
+# ---------- chuyển cảnh ----------
+
+def chuyen_canh(kieu, a, b, p):
+    """Trộn khung cuối cảnh trước (a) với khung cảnh mới (b), p: 0→1. Chỉ vùng ảnh trên dải xanh, phụ đề giữ nguyên.
+    Danh sách kiểu phải khớp kiem_kich_ban.CHUYEN_CANH."""
+    p = p * p * (3 - 2 * p)  # mượt đầu và cuối
+    box = (0, 0, W, BAND_Y)
+    ta, tb = a.crop(box), b.crop(box)
+    if kieu == "mo":
+        top = Image.blend(ta, tb, p)
+    elif kieu in ("truot-trai", "truot-len"):
+        top = ta.copy()
+        dx, dy = (int(W * p), 0) if kieu == "truot-trai" else (0, int(BAND_Y * p))
+        top.paste(ta, (-dx, -dy))
+        top.paste(tb, (W - dx if dx else 0, BAND_Y - dy if dy else 0))
+    elif kieu == "phong":
+        k = 1 + 0.25 * p
+        z = ta.resize((int(W * k), int(BAND_Y * k)))
+        z = z.crop(((z.width - W) // 2, (z.height - BAND_Y) // 2, (z.width - W) // 2 + W, (z.height - BAND_Y) // 2 + BAND_Y))
+        top = Image.blend(z, tb, p)
+    elif kieu == "loe":
+        trang = Image.new(ta.mode, ta.size, (255, 255, 255, 255))
+        top = Image.blend(ta, trang, p * 2) if p < 0.5 else Image.blend(trang, tb, (p - 0.5) * 2)
+    else:
+        return b
+    out = b.copy()
+    out.paste(top, (0, 0))
+    return out
 
 
 # ---------- chính ----------
@@ -653,6 +694,13 @@ def main():
         sys.exit(f"QC A1: cảnh {lap} dùng lại ảnh của cảnh liền trước, đổi chỉ số 'anh'.")
     if any(not (0 <= i < len(imgs)) for i in chi_so):
         sys.exit("QC A1: chỉ số 'anh' vượt số ảnh có.")
+    # tự kiểm kịch bản (N2, N5, thẻ bài báo, trùng bài, chuyển cảnh, N7) trước khi tốn lượt Gemini
+    import kiem_kich_ban
+    loi, canh_bao = kiem_kich_ban.kiem(spec, a.script)
+    for x in canh_bao:
+        print(f"::warning::{x}")
+    if loi:
+        sys.exit("Kịch bản chưa đạt:\n- " + "\n- ".join(loi))
 
     scenes = None
     voice_wav = os.path.join(tmp, "voice.wav")
@@ -678,7 +726,7 @@ def main():
     for sc in scenes:
         starts.append(acc)
         acc += sc["dur"]
-    si = 0
+    si, cuoi_truoc = 0, [None, None]
     for fi in range(nframes):
         t = fi / FPS
         while si + 1 < len(scenes) and t >= starts[si + 1]:
@@ -691,7 +739,12 @@ def main():
                 sub = txt
         if sc["subs"] and lt > sc["subs"][-1][1] + 0.4:
             sub = ""
-        enc.stdin.write(painter.frame(sc, lt, sub).convert("RGB").tobytes())
+        kieu, chuyen = spec["cau"][sc["n"]].get("chuyen", CHUYEN["mac_dinh"]), None
+        if si > 0 and kieu != "cat" and lt < CHUYEN["giay"]:
+            if cuoi_truoc[0] != si:  # hình cuối cảnh trước, vẽ 1 lần cho mỗi lần chuyển
+                cuoi_truoc[:] = [si, painter.nen(scenes[si - 1], scenes[si - 1]["dur"] - 1 / FPS)]
+            chuyen = (kieu, cuoi_truoc[1], lt / CHUYEN["giay"])
+        enc.stdin.write(painter.frame(sc, lt, sub, chuyen).convert("RGB").tobytes())
     enc.stdin.close()
     enc.wait()
 

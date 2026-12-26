@@ -99,7 +99,9 @@ Mẫu thật gần nhất: xem file mới nhất trong `kich-ban/tin-chay/`. Kh�
 - `anh`: `[{url, chu_thich: "Ảnh: <tác giả>/<báo>", ghi_chu, cat?}]`.
 - `cau`: `[{anh: <chỉ số ảnh>, doc: "<câu đọc>", loai?}]`. Câu đầu `"loai": "intro"`; **chỉ câu thứ 2** có `"loai": "the-bao"` (thẻ bài báo, mở bằng "Theo báo …"); câu giữa **không** ghi `loai`; câu cuối `"loai": "outro"` = câu kết N5.
 - `caption`, `caption_tiktok`, `hashtags` (luôn có `tinchay`, `tintucnganhchay`, `nganhchay`), `qc` (ghi chú đã kiểm mã nào), `phien_ban` (bắt đầu 1), `gio_dang`.
+- `chuyen` (tùy chọn, từng câu): chuyển cảnh vào câu đó: `cat` (mặc định), `mo`, `truot-trai`, `truot-len`, `phong`, `loe`. Xem `THU-VIEN.md` mục 1.
 - Không emoji. Câu có nhiều số/dấu phẩy dễ làm lệch phụ đề → viết gọn.
+- Máy dựng tự kiểm kịch bản trước khi gọi Gemini (`studio/tin-chay/kiem_kich_ban.py`): thiếu nguồn, câu kết N5 sai, thẻ bài báo không đúng 1 câu, trùng bài báo (bài chia phần thì tên file có `phan-`), chuyển cảnh sai tên → dừng, không tốn lượt. Số từ ngoài 150–280 → chỉ cảnh báo. Kiểm trước khi đẩy: `python studio/tin-chay/kiem_kich_ban.py <file>`.
 
 ## 7. "Sửa video trong ngày"
 
