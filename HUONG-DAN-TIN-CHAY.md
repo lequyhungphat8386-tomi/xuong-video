@@ -1,7 +1,7 @@
 # Sổ hướng dẫn kênh Tin Chay (tự đủ)
 
 Sổ này đủ để một phiên Claude mới chạy kênh Tin Chay chỉ với kho này, **không cần** kho TOMI riêng tư.
-Hai việc định kỳ: **Lô "Tin chay 3 video"** (16:43 giờ VN hằng ngày) và **"Sửa video trong ngày"** (12:47 và 21:47 giờ VN).
+Hai việc định kỳ: **Lô "Tin chay 3 video"** (8:17 sáng giờ VN hằng ngày gửi link bài, anh duyệt xong mới dựng) và **"Sửa video trong ngày"** (12:47 và 21:47 giờ VN).
 
 > Kho này CÔNG KHAI. Tuyệt đối không ghi khóa, token, ID Google Sheet, ID dự án Supabase, workspace_id, email, số điện thoại hay dữ liệu cá nhân vào bất kỳ file nào.
 > Những giá trị đó nằm trong **câu lệnh lịch / hướng dẫn dự án Claude** (riêng tư) hoặc trong **GitHub Secrets**.
@@ -24,17 +24,19 @@ Quy trình của anh Phát: 3 video/ngày, giờ đăng **08:00, 12:00, 19:00**.
 
 ## 2. Lô "Tin chay 3 video cho ngày mai"
 
+> **Anh duyệt bài trước, dựng sau** (anh chốt 30/12): buổi sáng làm bước 1–4 rồi gửi anh khoảng 5 bài (link, báo, ngày, tóm tắt 2–3 câu) và **dừng chờ**. Chỉ làm bước 5–11 cho bài anh đã duyệt hoặc link anh gửi. Anh chưa trả lời thì không dựng; duyệt ít hơn 3 bài thì làm đúng số đó.
+
 1. Clone nông kho này (`git clone --depth 1`). Kiểm tra có `studio/tin-chay/dung_tin.py`; thiếu thì dừng, báo anh.
 2. Kiểm tra `kich-ban/tin-chay/<ngày mai>-*.json`: khung giờ nào đã có (bài gấp làm trước) thì chỉ làm khung còn trống.
 3. Nếu có connector Google Sheets: đọc Sheet Tin chay, tab **Mẫu video**, **Nguồn theo dõi**, **Chủ đề**, **Tiêu chuẩn QC** (chỉ đọc đúng vùng cần).
 4. Chọn tin theo mục 3. **Không trùng bài**: grep URL/tiêu đề bài báo trong `kich-ban/tin-chay/` trước khi chọn. Không làm 2 video từ cùng 1 bài báo.
 5. Đọc bài gốc bằng WebFetch, lấy **≥4 ảnh thật khác nhau** trong bài (mẹo ở mục 4). Soát mọi tên, số liệu, ngày tháng với bài gốc.
-6. Viết 3 kịch bản (mục 6), mỗi file một `gio_dang` khác nhau: `"08:00"`, `"12:00"`, `"19:00"`.
-7. Đẩy cả 3 file lên **main** trong **1 commit** (commit tiếng Việt, kết thúc bằng dòng `Co-Authored-By: Claude <noreply@anthropic.com>`). Không tạo nhánh, không mở PR, không sửa file khác.
+6. Viết kịch bản cho các bài đã duyệt (mục 6), mỗi file một `gio_dang` khác nhau: `"08:00"`, `"12:00"`, `"19:00"`.
+7. Đẩy các file lên **main** trong **1 commit** (commit tiếng Việt, kết thúc bằng dòng `Co-Authored-By: Claude <noreply@anthropic.com>`). Không tạo nhánh, không mở PR, không sửa file khác.
 8. Chờ workflow "Dựng video" xong. Xem log (dòng "Chia câu", "QC ảnh n: WxH") và ảnh khung `-qc3/-qc12/-qc25` trên nhánh `thanh-pham`. Chạy hết bảng QC (mục 5, gồm vùng an toàn B6).
-9. Video lỗi: sửa kịch bản, tăng `phien_ban`, đẩy lại cùng tên file (TOMI ghi đè cùng bài). Tối đa 2 lần, **xong trước 19:45**.
-10. Nếu có Sheets: ghi 3 bài vào tab **Chủ đề**, trạng thái "Chờ anh duyệt", kèm link báo.
-11. Báo anh 1 tin ngắn: 3 bài, giờ đăng, nguồn.
+9. Video lỗi: sửa kịch bản, tăng `phien_ban`, đẩy lại cùng tên file (TOMI ghi đè cùng bài). Tối đa 2 lần, **xong trước 19:45** (anh duyệt muộn thì làm ngay khi có duyệt).
+10. Nếu có Sheets: ghi các bài đã làm vào tab **Chủ đề**, trạng thái "Chờ anh duyệt", kèm link báo.
+11. Báo anh 1 tin ngắn: bài nào, giờ đăng, nguồn.
 
 Giọng Gemini free chỉ ~10 lượt/ngày: **đừng dựng thử nhiều lần**; mỗi lần đẩy lên main là tốn lượt.
 
@@ -115,4 +117,4 @@ Mẫu thật gần nhất: xem file mới nhất trong `kich-ban/tin-chay/`. Kh�
 - Nếu ghi `the-bao` cho mọi câu thì cảnh nào cũng hiện thẻ bài báo.
 - WebFetch có hạn mức: đọc ít trang, chọn tin sớm; bài chỉ 1 ảnh thì bỏ ngay.
 - Đừng đánh "từ chối" bản cũ trong app trước khi dựng lại; gửi cùng `script_path` là ghi đè.
-- Lô chiều nên kiểm `kich-ban/tin-chay/` trước: có thể ngày mai đã có bài gấp.
+- Trước khi chọn bài nên kiểm `kich-ban/tin-chay/` trước: có thể ngày mai đã có bài gấp.
