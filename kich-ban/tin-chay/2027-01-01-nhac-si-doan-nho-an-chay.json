@@ -18,12 +18,12 @@
  },
  "anh": [
   {
-   "url": "https://kenh14cdn.com/203336854389633024/2026/11/25/doa-nho-1024x656-17954100422141067550662-1795568020039-1795568020607714840917.jpg",
-   "chu_thich": "Ảnh: Hội Nhạc sĩ Việt Nam",
-   "ghi_chu": "chân dung nhạc sĩ Doãn Nho"
+   "url": "https://i.vietgiaitri.com/2026/9/25/cuoc-song-tuoi-93-cua-dai-ta-nhac-si-doan-nho-o-ha-noi-1f4-7779617.webp",
+   "chu_thich": "Ảnh: Dân trí",
+   "ghi_chu": "ông trò chuyện, giọng rõ ràng"
   },
   {
-   "url": "https://kenh14cdn.com/203336854389633024/2026/11/25/sao-doc-lap-14-of-19-20260831075926-17954074407001056615666-1795568021455-17955680217821178550849.jpg",
+   "url": "https://img.hoguomopera.vn/files/upload/news/sao-doc-lap-14-of-19-20260831075926.jpg?id=3589f9fb-0d4e-41d2-95aa-e85e42f65efc",
    "chu_thich": "Ảnh: Minh Đức/TTXVN",
    "ghi_chu": "kéo violin trong Sao Độc lập"
   },
@@ -68,7 +68,7 @@
   "doannho",
   "songkhoe"
  ],
- "qc": "S2: anh chọn link này trên TOMI 31/12 thay bài đề xuất; bài 25/11/2026 quá 30 ngày (N2) nhưng vẫn làm theo ý anh. A2: bài gốc chỉ có 2 ảnh, thêm 6 ảnh cùng nhân vật từ bài Dân trí 24/9/2026. A3: mỗi ảnh tối đa 2 cảnh. Không gắn ăn chay với chữa bệnh hay sống thọ.",
+ "qc": "S2: anh chọn link này trên TOMI 31/12 thay bài đề xuất; bài 25/11/2026 quá 30 ngày (N2) nhưng vẫn làm theo ý anh. A2: bài gốc chỉ có 2 ảnh, thêm 6 ảnh cùng nhân vật từ bài Dân trí 24/9/2026. A3: mỗi ảnh tối đa 2 cảnh. Không gắn ăn chay với chữa bệnh hay sống thọ. Bản 2: thay 2 ảnh Kenh14 chỉ 640px (V1) bằng ảnh Dân trí và ảnh gốc Sao Độc lập.",
  "gio_dang": "12:00",
  "sources": [
   {
@@ -79,7 +79,7 @@
    "page": "https://kenh14.vn/nam-nghe-si-93-tuoi-hon-30-nam-an-chay-truong-nhung-trai-tim-van-tran-day-khat-khao-duoc-yeu-215261125075451112.chn"
   }
  ],
- "phien_ban": 1,
+ "phien_ban": 2,
  "cau": [
   {
    "anh": 0,
