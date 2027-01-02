@@ -1,0 +1,22 @@
+{
+  "name": "tomi-edit",
+  "private": true,
+  "description": "Máy dựng module Edit TOMI: đọc storyboard (timeline JSON) và xuất MP4 bằng Remotion. Remotion miễn phí cho cá nhân/công ty ≤3 người (remotion.dev/docs/license).",
+  "scripts": {
+    "chuan-bi": "node chuan-bi.mjs",
+    "studio": "npm run chuan-bi && remotion studio",
+    "render": "npm run chuan-bi && remotion render TomiEdit",
+    "kiem-tra": "tsc"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "@remotion/transitions": "4.0.550",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.0",
+    "typescript": "5.9.3"
+  }
+}

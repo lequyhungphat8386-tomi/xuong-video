@@ -1,0 +1,7103 @@
+{
+"_ghi_chu": "Thư viện edit TOMI (nguồn của bảng Supabase edit_thu_vien). Chỉ là mô tả, KHÔNG chứa tệp nhạc/SFX (tệp khóa bằng AM_THANH_KEY). Chuyển cảnh/hiệu ứng/kiểu chữ do TOMI tự viết; font Be Vietnam Pro, Oswald theo OFL.",
+"muc": [
+{
+"loai": "nhac",
+"ma": "hype",
+"ten": "hype",
+"nhom": "hype",
+"mo_ta": "năng lượng cao, EDM 128bpm — hook, tuyên bố, recap, chốt",
+"tags": [
+"hype"
+],
+"thoi_luong": 60.0,
+"bpm": 128,
+"thong_so": {},
+"tep": "music/hype.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "hype_2",
+"ten": "hype 2",
+"nhom": "hype",
+"mo_ta": "năng lượng cao, EDM 128bpm — hook, tuyên bố, recap, chốt",
+"tags": [
+"hype"
+],
+"thoi_luong": 61.94,
+"bpm": 124,
+"thong_so": {},
+"tep": "music/hype_2.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "tech",
+"ten": "tech",
+"nhom": "tech",
+"mo_ta": "arp điện tử 110bpm — hậu trường, công cụ, AI, dashboard",
+"tags": [
+"tech"
+],
+"thoi_luong": 61.09,
+"bpm": 110,
+"thong_so": {},
+"tep": "music/tech.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "tech_2",
+"ten": "tech 2",
+"nhom": "tech",
+"mo_ta": "arp điện tử 110bpm — hậu trường, công cụ, AI, dashboard",
+"tags": [
+"tech"
+],
+"thoi_luong": 57.93,
+"bpm": 116,
+"thong_so": {},
+"tep": "music/tech_2.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "sad",
+"ten": "sad",
+"nhom": "sad",
+"mo_ta": "piano buồn 70bpm — nỗi đau, quá khứ, thất bại",
+"tags": [
+"sad"
+],
+"thoi_luong": 61.71,
+"bpm": 70,
+"thong_so": {},
+"tep": "music/sad.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "sad_2",
+"ten": "sad 2",
+"nhom": "sad",
+"mo_ta": "piano buồn 70bpm — nỗi đau, quá khứ, thất bại",
+"tags": [
+"sad"
+],
+"thoi_luong": 58.18,
+"bpm": 66,
+"thong_so": {},
+"tep": "music/sad_2.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "happy",
+"ten": "happy",
+"nhom": "happy",
+"mo_ta": "ukulele + clap 118bpm — vui, kết quả tốt, đời thường",
+"tags": [
+"happy"
+],
+"thoi_luong": 56.95,
+"bpm": 118,
+"thong_so": {},
+"tep": "music/happy.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "happy_2",
+"ten": "happy 2",
+"nhom": "happy",
+"mo_ta": "ukulele + clap 118bpm — vui, kết quả tốt, đời thường",
+"tags": [
+"happy"
+],
+"thoi_luong": 62.95,
+"bpm": 122,
+"thong_so": {},
+"tep": "music/happy_2.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "mellow",
+"ten": "mellow",
+"nhom": "mellow",
+"mo_ta": "lofi electric piano 80bpm — du dương, thư giãn, kể chuyện",
+"tags": [
+"mellow"
+],
+"thoi_luong": 60.0,
+"bpm": 80,
+"thong_so": {},
+"tep": "music/mellow.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "mellow_2",
+"ten": "mellow 2",
+"nhom": "mellow",
+"mo_ta": "lofi electric piano 80bpm — du dương, thư giãn, kể chuyện",
+"tags": [
+"mellow"
+],
+"thoi_luong": 63.16,
+"bpm": 76,
+"thong_so": {},
+"tep": "music/mellow_2.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "lofi",
+"ten": "lofi",
+"nhom": "lofi",
+"mo_ta": "lofi biến thể — hoài niệm, chill",
+"tags": [
+"lofi"
+],
+"thoi_luong": 57.14,
+"bpm": 84,
+"thong_so": {},
+"tep": "music/lofi.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "lofi_2",
+"ten": "lofi 2",
+"nhom": "lofi",
+"mo_ta": "lofi biến thể — hoài niệm, chill",
+"tags": [
+"lofi"
+],
+"thoi_luong": 53.33,
+"bpm": 72,
+"thong_so": {},
+"tep": "music/lofi_2.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "epic",
+"ten": "epic",
+"nhom": "epic",
+"mo_ta": "dây + trống trận 90bpm — tầm nhìn, tuyên bố lớn",
+"tags": [
+"epic"
+],
+"thoi_luong": 64.0,
+"bpm": 90,
+"thong_so": {},
+"tep": "music/epic.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "epic_2",
+"ten": "epic 2",
+"nhom": "epic",
+"mo_ta": "dây + trống trận 90bpm — tầm nhìn, tuyên bố lớn",
+"tags": [
+"epic"
+],
+"thoi_luong": 64.0,
+"bpm": 90,
+"thong_so": {},
+"tep": "music/epic_2.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "suspense",
+"ten": "suspense",
+"nhom": "suspense",
+"mo_ta": "ostinato căng 100bpm — vấn đề, rủi ro, bí mật",
+"tags": [
+"suspense"
+],
+"thoi_luong": 57.6,
+"bpm": 100,
+"thong_so": {},
+"tep": "music/suspense.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "suspense_2",
+"ten": "suspense 2",
+"nhom": "suspense",
+"mo_ta": "ostinato căng 100bpm — vấn đề, rủi ro, bí mật",
+"tags": [
+"suspense"
+],
+"thoi_luong": 57.6,
+"bpm": 100,
+"thong_so": {},
+"tep": "music/suspense_2.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "corporate",
+"ten": "corporate",
+"nhom": "corporate",
+"mo_ta": "piano + guitar sáng 112bpm — doanh nghiệp, giới thiệu, hướng dẫn",
+"tags": [
+"corporate"
+],
+"thoi_luong": 60.0,
+"bpm": 112,
+"thong_so": {},
+"tep": "music/corporate.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "corporate_2",
+"ten": "corporate 2",
+"nhom": "corporate",
+"mo_ta": "piano + guitar sáng 112bpm — doanh nghiệp, giới thiệu, hướng dẫn",
+"tags": [
+"corporate"
+],
+"thoi_luong": 60.0,
+"bpm": 112,
+"thong_so": {},
+"tep": "music/corporate_2.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "inspire",
+"ten": "inspire",
+"nhom": "inspire",
+"mo_ta": "piano + strings 96bpm — truyền cảm hứng, câu chuyện vượt khó",
+"tags": [
+"inspire"
+],
+"thoi_luong": 60.0,
+"bpm": 96,
+"thong_so": {},
+"tep": "music/inspire.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "inspire_2",
+"ten": "inspire 2",
+"nhom": "inspire",
+"mo_ta": "piano + strings 96bpm — truyền cảm hứng, câu chuyện vượt khó",
+"tags": [
+"inspire"
+],
+"thoi_luong": 60.0,
+"bpm": 96,
+"thong_so": {},
+"tep": "music/inspire_2.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "lofi_hiphop",
+"ten": "lofi hiphop",
+"nhom": "lofi_hiphop",
+"mo_ta": "lofi hip-hop 84bpm, trống boom-bap + vinyl — chill, học tập, vlog đời thường",
+"tags": [
+"lofi_hiphop"
+],
+"thoi_luong": 57.14,
+"bpm": 84,
+"thong_so": {},
+"tep": "music/lofi_hiphop.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "cinematic_epic",
+"ten": "cinematic epic",
+"nhom": "cinematic_epic",
+"mo_ta": "dây + kèn + trống taiko 80bpm — tuyên bố lớn, hành trình, trailer",
+"tags": [
+"cinematic_epic"
+],
+"thoi_luong": 60.0,
+"bpm": 80,
+"thong_so": {},
+"tep": "music/cinematic_epic.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "corporate_upbeat",
+"ten": "corporate upbeat",
+"nhom": "corporate_upbeat",
+"mo_ta": "pop doanh nghiệp tươi 120bpm — giới thiệu công ty, sản phẩm, khoá học",
+"tags": [
+"corporate_upbeat"
+],
+"thoi_luong": 64.0,
+"bpm": 120,
+"thong_so": {},
+"tep": "music/corporate_upbeat.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "real_estate_luxury",
+"ten": "real estate luxury",
+"nhom": "real_estate_luxury",
+"mo_ta": "deep house sang trọng 100bpm — bất động sản, nội thất, khách sạn",
+"tags": [
+"real_estate_luxury"
+],
+"thoi_luong": 57.6,
+"bpm": 100,
+"thong_so": {},
+"tep": "music/real_estate_luxury.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "tiktok_trap",
+"ten": "tiktok trap",
+"nhom": "tiktok_trap",
+"mo_ta": "trap 140bpm, 808 + hi-hat roll — TikTok, hook nhanh, giới trẻ",
+"tags": [
+"tiktok_trap"
+],
+"thoi_luong": 61.71,
+"bpm": 140,
+"thong_so": {},
+"tep": "music/tiktok_trap.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "acoustic_warm",
+"ten": "acoustic warm",
+"nhom": "acoustic_warm",
+"mo_ta": "guitar mộc ấm 100bpm — câu chuyện, gia đình, ẩm thực",
+"tags": [
+"acoustic_warm"
+],
+"thoi_luong": 57.6,
+"bpm": 100,
+"thong_so": {},
+"tep": "music/acoustic_warm.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "ambient_calm",
+"ten": "ambient calm",
+"nhom": "ambient_calm",
+"mo_ta": "ambient pad + chuông 60bpm, không trống — thiền, sức khoẻ, spa",
+"tags": [
+"ambient_calm"
+],
+"thoi_luong": 64.0,
+"bpm": 60,
+"thong_so": {},
+"tep": "music/ambient_calm.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "news_bg",
+"ten": "news bg",
+"nhom": "news_bg",
+"mo_ta": "nền bản tin 120bpm, nhịp xung + timpani — tin tức, cập nhật, phân tích",
+"tags": [
+"news_bg"
+],
+"thoi_luong": 64.0,
+"bpm": 120,
+"thong_so": {},
+"tep": "music/news_bg.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "kids_playful",
+"ten": "kids playful",
+"nhom": "kids_playful",
+"mo_ta": "pizzicato + glockenspiel 126bpm — vui nhộn, trẻ em, mẹo hay",
+"tags": [
+"kids_playful"
+],
+"thoi_luong": 60.95,
+"bpm": 126,
+"thong_so": {},
+"tep": "music/kids_playful.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "nhac",
+"ma": "piano_minimal",
+"ten": "piano minimal",
+"nhom": "piano_minimal",
+"mo_ta": "piano tối giản 90bpm — tâm sự, cảm xúc, chiêm nghiệm",
+"tags": [
+"piano_minimal"
+],
+"thoi_luong": 64.0,
+"bpm": 90,
+"thong_so": {},
+"tep": "music/piano_minimal.mp3",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whoosh",
+"ten": "whoosh",
+"nhom": "transition",
+"mo_ta": "chữ hero/mega vào, đổi cảnh, card trượt",
+"tags": [
+"whoosh",
+"vút",
+"chuyển cảnh",
+"chữ bay vào"
+],
+"thoi_luong": 0.55,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whoosh.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whoosh_2",
+"ten": "whoosh 2",
+"nhom": "transition",
+"mo_ta": "chữ hero/mega vào, đổi cảnh, card trượt",
+"tags": [
+"whoosh",
+"vút",
+"chuyển cảnh",
+"chữ bay vào"
+],
+"thoi_luong": 0.35,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whoosh_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whoosh_3",
+"ten": "whoosh 3",
+"nhom": "transition",
+"mo_ta": "chữ hero/mega vào, đổi cảnh, card trượt",
+"tags": [
+"whoosh",
+"vút",
+"chuyển cảnh",
+"chữ bay vào"
+],
+"thoi_luong": 0.8,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whoosh_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whoosh_4",
+"ten": "whoosh 4",
+"nhom": "transition",
+"mo_ta": "chữ hero/mega vào, đổi cảnh, card trượt",
+"tags": [
+"whoosh",
+"vút",
+"chuyển cảnh",
+"chữ bay vào"
+],
+"thoi_luong": 0.45,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whoosh_4.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whoosh_5",
+"ten": "whoosh 5",
+"nhom": "transition",
+"mo_ta": "chữ hero/mega vào, đổi cảnh, card trượt",
+"tags": [
+"whoosh",
+"vút",
+"chuyển cảnh",
+"chữ bay vào"
+],
+"thoi_luong": 1.1,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whoosh_5.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whoosh_6",
+"ten": "whoosh 6",
+"nhom": "transition",
+"mo_ta": "chữ hero/mega vào, đổi cảnh, card trượt",
+"tags": [
+"whoosh",
+"vút",
+"chuyển cảnh",
+"chữ bay vào"
+],
+"thoi_luong": 0.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whoosh_6.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whoosh_7",
+"ten": "whoosh 7",
+"nhom": "transition",
+"mo_ta": "chữ hero/mega vào, đổi cảnh, card trượt",
+"tags": [
+"whoosh",
+"vút",
+"chuyển cảnh",
+"chữ bay vào"
+],
+"thoi_luong": 0.25,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whoosh_7.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whoosh_8",
+"ten": "whoosh 8",
+"nhom": "transition",
+"mo_ta": "chữ hero/mega vào, đổi cảnh, card trượt",
+"tags": [
+"whoosh",
+"vút",
+"chuyển cảnh",
+"chữ bay vào"
+],
+"thoi_luong": 0.7,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whoosh_8.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whoosh_fast",
+"ten": "whoosh fast",
+"nhom": "transition",
+"mo_ta": "jump cut nhanh, pill bật",
+"tags": [
+"whoosh",
+"nhanh",
+"cut"
+],
+"thoi_luong": 0.18,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whoosh_fast.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whoosh_slow",
+"ten": "whoosh slow",
+"nhom": "transition",
+"mo_ta": "light leak, chuyển mood chậm",
+"tags": [
+"whoosh",
+"chậm",
+"fade"
+],
+"thoi_luong": 1.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whoosh_slow.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whoosh_deep",
+"ten": "whoosh deep",
+"nhom": "transition",
+"mo_ta": "iris tối mở ra, vào panel",
+"tags": [
+"whoosh",
+"trầm"
+],
+"thoi_luong": 0.9,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whoosh_deep.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whoosh_reverse",
+"ten": "whoosh reverse",
+"nhom": "transition",
+"mo_ta": "trước khi chữ lớn đập vào (đặt kết thúc đúng frame)",
+"tags": [
+"reverse",
+"hút vào"
+],
+"thoi_luong": 0.7,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whoosh_reverse.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "swoosh_up",
+"ten": "swoosh up",
+"nhom": "transition",
+"mo_ta": "chữ/thẻ bay lên, số tăng",
+"tags": [
+"swoosh",
+"lên",
+"bay lên"
+],
+"thoi_luong": 0.3,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/swoosh_up.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "swoosh_down",
+"ten": "swoosh down",
+"nhom": "transition",
+"mo_ta": "chữ rơi xuống, rời cảnh",
+"tags": [
+"swoosh",
+"xuống",
+"rơi"
+],
+"thoi_luong": 0.3,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/swoosh_down.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "swoosh_up_2",
+"ten": "swoosh up 2",
+"nhom": "transition",
+"mo_ta": "chữ/thẻ bay lên, số tăng",
+"tags": [
+"swoosh",
+"lên",
+"bay lên"
+],
+"thoi_luong": 0.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/swoosh_up_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "swoosh_down_2",
+"ten": "swoosh down 2",
+"nhom": "transition",
+"mo_ta": "chữ rơi xuống, rời cảnh",
+"tags": [
+"swoosh",
+"xuống",
+"rơi"
+],
+"thoi_luong": 0.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/swoosh_down_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "swipe",
+"ten": "swipe",
+"nhom": "ui",
+"mo_ta": "vuốt màn hình điện thoại, lật thẻ",
+"tags": [
+"vuốt",
+"swipe",
+"lướt"
+],
+"thoi_luong": 0.22,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/swipe.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "swipe_2",
+"ten": "swipe 2",
+"nhom": "ui",
+"mo_ta": "vuốt màn hình điện thoại, lật thẻ",
+"tags": [
+"vuốt",
+"swipe",
+"lướt"
+],
+"thoi_luong": 0.16,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/swipe_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "swipe_3",
+"ten": "swipe 3",
+"nhom": "ui",
+"mo_ta": "vuốt màn hình điện thoại, lật thẻ",
+"tags": [
+"vuốt",
+"swipe",
+"lướt"
+],
+"thoi_luong": 0.3,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/swipe_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "swipe_4",
+"ten": "swipe 4",
+"nhom": "ui",
+"mo_ta": "vuốt màn hình điện thoại, lật thẻ",
+"tags": [
+"vuốt",
+"swipe",
+"lướt"
+],
+"thoi_luong": 0.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/swipe_4.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "slide",
+"ten": "slide",
+"nhom": "ui",
+"mo_ta": "panel/thẻ trượt vào",
+"tags": [
+"trượt",
+"slide",
+"panel"
+],
+"thoi_luong": 0.35,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/slide.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "slide_2",
+"ten": "slide 2",
+"nhom": "ui",
+"mo_ta": "panel/thẻ trượt vào",
+"tags": [
+"trượt",
+"slide",
+"panel"
+],
+"thoi_luong": 0.55,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/slide_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "impact",
+"ten": "impact",
+"nhom": "impact",
+"mo_ta": "stamp, chữ mega đập, 100%, kết luận",
+"tags": [
+"impact",
+"đập",
+"hit",
+"dấu"
+],
+"thoi_luong": 0.7,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/impact.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "impact_2",
+"ten": "impact 2",
+"nhom": "impact",
+"mo_ta": "stamp, chữ mega đập, 100%, kết luận",
+"tags": [
+"impact",
+"đập",
+"hit",
+"dấu"
+],
+"thoi_luong": 0.9,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/impact_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "impact_3",
+"ten": "impact 3",
+"nhom": "impact",
+"mo_ta": "stamp, chữ mega đập, 100%, kết luận",
+"tags": [
+"impact",
+"đập",
+"hit",
+"dấu"
+],
+"thoi_luong": 0.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/impact_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "impact_4",
+"ten": "impact 4",
+"nhom": "impact",
+"mo_ta": "stamp, chữ mega đập, 100%, kết luận",
+"tags": [
+"impact",
+"đập",
+"hit",
+"dấu"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/impact_4.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "impact_5",
+"ten": "impact 5",
+"nhom": "impact",
+"mo_ta": "stamp, chữ mega đập, 100%, kết luận",
+"tags": [
+"impact",
+"đập",
+"hit",
+"dấu"
+],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/impact_5.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "impact_6",
+"ten": "impact 6",
+"nhom": "impact",
+"mo_ta": "stamp, chữ mega đập, 100%, kết luận",
+"tags": [
+"impact",
+"đập",
+"hit",
+"dấu"
+],
+"thoi_luong": 0.8,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/impact_6.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "boom",
+"ten": "boom",
+"nhom": "impact",
+"mo_ta": "slam_bg hook, mở màn, con số lớn",
+"tags": [
+"boom",
+"nổ trầm",
+"bass"
+],
+"thoi_luong": 1.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/boom.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "boom_2",
+"ten": "boom 2",
+"nhom": "impact",
+"mo_ta": "slam_bg hook, mở màn, con số lớn",
+"tags": [
+"boom",
+"nổ trầm",
+"bass"
+],
+"thoi_luong": 2.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/boom_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "boom_3",
+"ten": "boom 3",
+"nhom": "impact",
+"mo_ta": "slam_bg hook, mở màn, con số lớn",
+"tags": [
+"boom",
+"nổ trầm",
+"bass"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/boom_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "boom_4",
+"ten": "boom 4",
+"nhom": "impact",
+"mo_ta": "slam_bg hook, mở màn, con số lớn",
+"tags": [
+"boom",
+"nổ trầm",
+"bass"
+],
+"thoi_luong": 3.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/boom_4.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "sub_drop",
+"ten": "sub drop",
+"nhom": "impact",
+"mo_ta": "ngay sau riser, cảnh chuyển lớn",
+"tags": [
+"sub drop",
+"bass drop",
+"rơi"
+],
+"thoi_luong": 1.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/sub_drop.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "sub_drop_2",
+"ten": "sub drop 2",
+"nhom": "impact",
+"mo_ta": "ngay sau riser, cảnh chuyển lớn",
+"tags": [
+"sub drop",
+"bass drop",
+"rơi"
+],
+"thoi_luong": 2.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/sub_drop_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "sub_drop_3",
+"ten": "sub drop 3",
+"nhom": "impact",
+"mo_ta": "ngay sau riser, cảnh chuyển lớn",
+"tags": [
+"sub drop",
+"bass drop",
+"rơi"
+],
+"thoi_luong": 1.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/sub_drop_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "cinematic_hit",
+"ten": "cinematic hit",
+"nhom": "impact",
+"mo_ta": "câu chốt, tiết lộ, title lớn",
+"tags": [
+"cinematic",
+"điện ảnh",
+"trailer"
+],
+"thoi_luong": 2.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/cinematic_hit.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "cinematic_hit_2",
+"ten": "cinematic hit 2",
+"nhom": "impact",
+"mo_ta": "câu chốt, tiết lộ, title lớn",
+"tags": [
+"cinematic",
+"điện ảnh",
+"trailer"
+],
+"thoi_luong": 2.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/cinematic_hit_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "cinematic_hit_3",
+"ten": "cinematic hit 3",
+"nhom": "impact",
+"mo_ta": "câu chốt, tiết lộ, title lớn",
+"tags": [
+"cinematic",
+"điện ảnh",
+"trailer"
+],
+"thoi_luong": 2.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/cinematic_hit_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "braam",
+"ten": "braam",
+"nhom": "impact",
+"mo_ta": "tuyên bố lớn kiểu trailer",
+"tags": [
+"braam",
+"kèn đồng",
+"trailer",
+"căng"
+],
+"thoi_luong": 2.8,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/braam.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "braam_2",
+"ten": "braam 2",
+"nhom": "impact",
+"mo_ta": "tuyên bố lớn kiểu trailer",
+"tags": [
+"braam",
+"trầm"
+],
+"thoi_luong": 3.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/braam_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "transition_hit",
+"ten": "transition hit",
+"nhom": "transition",
+"mo_ta": "đổi cảnh lớn có đập",
+"tags": [
+"whoosh+impact",
+"chuyển cảnh mạnh"
+],
+"thoi_luong": 1.1,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/transition_hit.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "transition_hit_2",
+"ten": "transition hit 2",
+"nhom": "transition",
+"mo_ta": "đổi cảnh lớn có boom",
+"tags": [
+"whoosh+boom"
+],
+"thoi_luong": 2.05,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/transition_hit_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "transition_hit_3",
+"ten": "transition hit 3",
+"nhom": "transition",
+"mo_ta": "build up ngắn rồi đập",
+"tags": [
+"riser+impact"
+],
+"thoi_luong": 1.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/transition_hit_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "transition_hit_4",
+"ten": "transition hit 4",
+"nhom": "transition",
+"mo_ta": "chuyển nhẹ vui",
+"tags": [
+"swoosh+pop"
+],
+"thoi_luong": 0.38,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/transition_hit_4.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "riser",
+"ten": "riser",
+"nhom": "build",
+"mo_ta": "dồn trước khoảnh khắc lớn 0.5s (kết thúc đúng frame đập)",
+"tags": [
+"riser",
+"dâng lên",
+"build up",
+"căng dần"
+],
+"thoi_luong": 0.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/riser.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "riser_1s",
+"ten": "riser 1s",
+"nhom": "build",
+"mo_ta": "dồn trước khoảnh khắc lớn 1s (kết thúc đúng frame đập)",
+"tags": [
+"riser",
+"dâng lên",
+"build up",
+"căng dần"
+],
+"thoi_luong": 1.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/riser_1s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "riser_2s",
+"ten": "riser 2s",
+"nhom": "build",
+"mo_ta": "dồn trước khoảnh khắc lớn 2s (kết thúc đúng frame đập)",
+"tags": [
+"riser",
+"dâng lên",
+"build up",
+"căng dần"
+],
+"thoi_luong": 2.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/riser_2s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "riser_3s",
+"ten": "riser 3s",
+"nhom": "build",
+"mo_ta": "dồn trước khoảnh khắc lớn 3s (kết thúc đúng frame đập)",
+"tags": [
+"riser",
+"dâng lên",
+"build up",
+"căng dần"
+],
+"thoi_luong": 3.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/riser_3s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "riser_4s",
+"ten": "riser 4s",
+"nhom": "build",
+"mo_ta": "dồn trước khoảnh khắc lớn 4s (kết thúc đúng frame đập)",
+"tags": [
+"riser",
+"dâng lên",
+"build up",
+"căng dần"
+],
+"thoi_luong": 4.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/riser_4s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "downlifter",
+"ten": "downlifter",
+"nhom": "build",
+"mo_ta": "sau cú đập, rời cảnh căng",
+"tags": [
+"downlifter",
+"hạ xuống",
+"xả"
+],
+"thoi_luong": 1.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/downlifter.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "downlifter_2",
+"ten": "downlifter 2",
+"nhom": "build",
+"mo_ta": "sau cú đập, rời cảnh căng",
+"tags": [
+"downlifter",
+"hạ xuống",
+"xả"
+],
+"thoi_luong": 1.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/downlifter_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "downlifter_3",
+"ten": "downlifter 3",
+"nhom": "build",
+"mo_ta": "sau cú đập, rời cảnh căng",
+"tags": [
+"downlifter",
+"hạ xuống",
+"xả"
+],
+"thoi_luong": 2.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/downlifter_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "reverse_cymbal",
+"ten": "reverse cymbal",
+"nhom": "build",
+"mo_ta": "đặt sao cho kết thúc đúng lúc chữ xuất hiện",
+"tags": [
+"reverse cymbal",
+"hút ngược",
+"dồn"
+],
+"thoi_luong": 0.8,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/reverse_cymbal.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "reverse_cymbal_2",
+"ten": "reverse cymbal 2",
+"nhom": "build",
+"mo_ta": "đặt sao cho kết thúc đúng lúc chữ xuất hiện",
+"tags": [
+"reverse cymbal",
+"hút ngược",
+"dồn"
+],
+"thoi_luong": 1.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/reverse_cymbal_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "reverse_cymbal_3",
+"ten": "reverse cymbal 3",
+"nhom": "build",
+"mo_ta": "đặt sao cho kết thúc đúng lúc chữ xuất hiện",
+"tags": [
+"reverse cymbal",
+"hút ngược",
+"dồn"
+],
+"thoi_luong": 2.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/reverse_cymbal_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "pop",
+"ten": "pop",
+"nhom": "ui",
+"mo_ta": "emoji/pill/tag/chip bật ra",
+"tags": [
+"pop",
+"bật",
+"emoji",
+"tag"
+],
+"thoi_luong": 0.12,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/pop.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "pop_2",
+"ten": "pop 2",
+"nhom": "ui",
+"mo_ta": "emoji/pill/tag/chip bật ra",
+"tags": [
+"pop",
+"bật",
+"emoji",
+"tag"
+],
+"thoi_luong": 0.12,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/pop_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "pop_3",
+"ten": "pop 3",
+"nhom": "ui",
+"mo_ta": "emoji/pill/tag/chip bật ra",
+"tags": [
+"pop",
+"bật",
+"emoji",
+"tag"
+],
+"thoi_luong": 0.12,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/pop_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "pop_4",
+"ten": "pop 4",
+"nhom": "ui",
+"mo_ta": "emoji/pill/tag/chip bật ra",
+"tags": [
+"pop",
+"bật",
+"emoji",
+"tag"
+],
+"thoi_luong": 0.12,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/pop_4.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "pop_5",
+"ten": "pop 5",
+"nhom": "ui",
+"mo_ta": "emoji/pill/tag/chip bật ra",
+"tags": [
+"pop",
+"bật",
+"emoji",
+"tag"
+],
+"thoi_luong": 0.12,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/pop_5.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "pop_6",
+"ten": "pop 6",
+"nhom": "ui",
+"mo_ta": "emoji/pill/tag/chip bật ra",
+"tags": [
+"pop",
+"bật",
+"emoji",
+"tag"
+],
+"thoi_luong": 0.12,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/pop_6.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "bubble",
+"ten": "bubble",
+"nhom": "ui",
+"mo_ta": "sticker vui, chat bubble",
+"tags": [
+"bong bóng",
+"bubble",
+"vui"
+],
+"thoi_luong": 0.18,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/bubble.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "bubble_2",
+"ten": "bubble 2",
+"nhom": "ui",
+"mo_ta": "sticker vui, chat bubble",
+"tags": [
+"bong bóng",
+"bubble",
+"vui"
+],
+"thoi_luong": 0.18,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/bubble_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "bubble_3",
+"ten": "bubble 3",
+"nhom": "ui",
+"mo_ta": "sticker vui, chat bubble",
+"tags": [
+"bong bóng",
+"bubble",
+"vui"
+],
+"thoi_luong": 0.18,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/bubble_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "blip",
+"ten": "blip",
+"nhom": "ui",
+"mo_ta": "HUD/số nhảy/icon nhỏ",
+"tags": [
+"blip",
+"bíp",
+"số",
+"HUD"
+],
+"thoi_luong": 0.07,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/blip.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "blip_2",
+"ten": "blip 2",
+"nhom": "ui",
+"mo_ta": "HUD/số nhảy/icon nhỏ",
+"tags": [
+"blip",
+"bíp",
+"số",
+"HUD"
+],
+"thoi_luong": 0.07,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/blip_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "blip_3",
+"ten": "blip 3",
+"nhom": "ui",
+"mo_ta": "HUD/số nhảy/icon nhỏ",
+"tags": [
+"blip",
+"bíp",
+"số",
+"HUD"
+],
+"thoi_luong": 0.07,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/blip_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "blip_4",
+"ten": "blip 4",
+"nhom": "ui",
+"mo_ta": "HUD/số nhảy/icon nhỏ",
+"tags": [
+"blip",
+"bíp",
+"số",
+"HUD"
+],
+"thoi_luong": 0.07,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/blip_4.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "blip_5",
+"ten": "blip 5",
+"nhom": "ui",
+"mo_ta": "HUD/số nhảy/icon nhỏ",
+"tags": [
+"blip",
+"bíp",
+"số",
+"HUD"
+],
+"thoi_luong": 0.07,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/blip_5.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "tick",
+"ten": "tick",
+"nhom": "ui",
+"mo_ta": "counter mỗi bước, kim đồng hồ",
+"tags": [
+"tick",
+"đồng hồ",
+"đếm"
+],
+"thoi_luong": 0.05,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/tick.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "tick_2",
+"ten": "tick 2",
+"nhom": "ui",
+"mo_ta": "counter mỗi bước, kim đồng hồ",
+"tags": [
+"tick",
+"đồng hồ",
+"đếm"
+],
+"thoi_luong": 0.05,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/tick_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "tick_3",
+"ten": "tick 3",
+"nhom": "ui",
+"mo_ta": "counter mỗi bước, kim đồng hồ",
+"tags": [
+"tick",
+"đồng hồ",
+"đếm"
+],
+"thoi_luong": 0.05,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/tick_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "clock_ticking",
+"ten": "clock ticking",
+"nhom": "ui",
+"mo_ta": "nói về thời gian, deadline (4s loop)",
+"tags": [
+"tích tắc",
+"đồng hồ chạy",
+"thời gian"
+],
+"thoi_luong": 4.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/clock_ticking.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "clock_ticking_fast",
+"ten": "clock ticking fast",
+"nhom": "ui",
+"mo_ta": "áp lực thời gian",
+"tags": [
+"tích tắc nhanh",
+"gấp"
+],
+"thoi_luong": 3.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/clock_ticking_fast.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "countdown_321",
+"ten": "countdown 321",
+"nhom": "ui",
+"mo_ta": "đếm ngược 3-2-1 (beep cuối ở 3.0s)",
+"tags": [
+"đếm ngược",
+"3 2 1"
+],
+"thoi_luong": 3.4,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/countdown_321.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "click",
+"ten": "click",
+"nhom": "ui",
+"mo_ta": "bấm nút, chọn mục",
+"tags": [
+"click",
+"bấm",
+"chuột"
+],
+"thoi_luong": 0.03,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/click.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "click_2",
+"ten": "click 2",
+"nhom": "ui",
+"mo_ta": "bấm nút, chọn mục",
+"tags": [
+"click",
+"bấm",
+"chuột"
+],
+"thoi_luong": 0.03,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/click_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "click_3",
+"ten": "click 3",
+"nhom": "ui",
+"mo_ta": "bấm nút, chọn mục",
+"tags": [
+"click",
+"bấm",
+"chuột"
+],
+"thoi_luong": 0.03,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/click_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "click_4",
+"ten": "click 4",
+"nhom": "ui",
+"mo_ta": "bấm nút, chọn mục",
+"tags": [
+"click",
+"bấm",
+"chuột"
+],
+"thoi_luong": 0.03,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/click_4.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "click_5",
+"ten": "click 5",
+"nhom": "ui",
+"mo_ta": "bấm nút, chọn mục",
+"tags": [
+"click",
+"bấm",
+"chuột"
+],
+"thoi_luong": 0.03,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/click_5.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "mouse_click",
+"ten": "mouse click",
+"nhom": "ui",
+"mo_ta": "bấm chuột trên UI showcase",
+"tags": [
+"chuột",
+"click đôi"
+],
+"thoi_luong": 0.11,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/mouse_click.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "typing_1s",
+"ten": "typing 1s",
+"nhom": "ui",
+"mo_ta": "prompt_box gõ chữ, search bar",
+"tags": [
+"gõ phím",
+"typing",
+"bàn phím"
+],
+"thoi_luong": 1.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/typing_1s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "typing_2s",
+"ten": "typing 2s",
+"nhom": "ui",
+"mo_ta": "prompt_box gõ chữ, search bar",
+"tags": [
+"gõ phím",
+"typing",
+"bàn phím"
+],
+"thoi_luong": 2.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/typing_2s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "typing_4s",
+"ten": "typing 4s",
+"nhom": "ui",
+"mo_ta": "prompt_box gõ chữ, search bar",
+"tags": [
+"gõ phím",
+"typing",
+"bàn phím"
+],
+"thoi_luong": 4.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/typing_4s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "keyboard_enter",
+"ten": "keyboard enter",
+"nhom": "ui",
+"mo_ta": "gõ xong bấm Enter",
+"tags": [
+"enter",
+"gửi lệnh"
+],
+"thoi_luong": 0.06,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/keyboard_enter.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ding",
+"ten": "ding",
+"nhom": "chime",
+"mo_ta": "kết luận, đáp án, check ✅",
+"tags": [
+"ding",
+"chuông",
+"kết luận"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ding.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ding_2",
+"ten": "ding 2",
+"nhom": "chime",
+"mo_ta": "kết luận, đáp án, check ✅",
+"tags": [
+"ding",
+"chuông",
+"kết luận"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ding_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ding_3",
+"ten": "ding 3",
+"nhom": "chime",
+"mo_ta": "kết luận, đáp án, check ✅",
+"tags": [
+"ding",
+"chuông",
+"kết luận"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ding_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ding_4",
+"ten": "ding 4",
+"nhom": "chime",
+"mo_ta": "kết luận, đáp án, check ✅",
+"tags": [
+"ding",
+"chuông",
+"kết luận"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ding_4.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "success",
+"ten": "success",
+"nhom": "chime",
+"mo_ta": "hoàn tất, kết quả tốt",
+"tags": [
+"thành công",
+"success",
+"hoàn thành"
+],
+"thoi_luong": 1.72,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/success.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "success_2",
+"ten": "success 2",
+"nhom": "chime",
+"mo_ta": "đạt mục tiêu",
+"tags": [
+"thành công",
+"level up"
+],
+"thoi_luong": 1.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/success_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "success_3",
+"ten": "success 3",
+"nhom": "chime",
+"mo_ta": "check mục cuối checklist",
+"tags": [
+"hoàn thành nhẹ"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/success_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "level_up",
+"ten": "level up",
+"nhom": "chime",
+"mo_ta": "nâng cấp, mở khoá",
+"tags": [
+"lên cấp",
+"game"
+],
+"thoi_luong": 0.79,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/level_up.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "notification",
+"ten": "notification",
+"nhom": "chime",
+"mo_ta": "thông báo đẩy, tin nhắn mới, đơn hàng",
+"tags": [
+"thông báo",
+"notification",
+"tin nhắn",
+"đơn hàng"
+],
+"thoi_luong": 0.92,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/notification.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "notification_2",
+"ten": "notification 2",
+"nhom": "chime",
+"mo_ta": "thông báo đẩy, tin nhắn mới, đơn hàng",
+"tags": [
+"thông báo",
+"notification",
+"tin nhắn",
+"đơn hàng"
+],
+"thoi_luong": 1.03,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/notification_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "notification_3",
+"ten": "notification 3",
+"nhom": "chime",
+"mo_ta": "thông báo đẩy, tin nhắn mới, đơn hàng",
+"tags": [
+"thông báo",
+"notification",
+"tin nhắn",
+"đơn hàng"
+],
+"thoi_luong": 0.92,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/notification_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "notification_4",
+"ten": "notification 4",
+"nhom": "chime",
+"mo_ta": "thông báo đẩy, tin nhắn mới, đơn hàng",
+"tags": [
+"thông báo",
+"notification",
+"tin nhắn",
+"đơn hàng"
+],
+"thoi_luong": 0.92,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/notification_4.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "notification_5",
+"ten": "notification 5",
+"nhom": "chime",
+"mo_ta": "thông báo đẩy, tin nhắn mới, đơn hàng",
+"tags": [
+"thông báo",
+"notification",
+"tin nhắn",
+"đơn hàng"
+],
+"thoi_luong": 0.92,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/notification_5.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "message_sent",
+"ten": "message sent",
+"nhom": "chime",
+"mo_ta": "gửi tin nhắn, gửi prompt",
+"tags": [
+"gửi tin",
+"send"
+],
+"thoi_luong": 0.18,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/message_sent.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "error",
+"ten": "error",
+"nhom": "chime",
+"mo_ta": "sai lầm, ❌, cách cũ",
+"tags": [
+"lỗi",
+"sai",
+"error",
+"buzz"
+],
+"thoi_luong": 0.45,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/error.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "error_2",
+"ten": "error 2",
+"nhom": "chime",
+"mo_ta": "sai lầm nhẹ",
+"tags": [
+"lỗi",
+"từ chối"
+],
+"thoi_luong": 0.58,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/error_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "wrong_buzzer",
+"ten": "wrong buzzer",
+"nhom": "chime",
+"mo_ta": "câu trả lời sai kiểu gameshow",
+"tags": [
+"sai",
+"buzzer",
+"gameshow"
+],
+"thoi_luong": 0.8,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/wrong_buzzer.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "correct",
+"ten": "correct",
+"nhom": "chime",
+"mo_ta": "đáp án đúng",
+"tags": [
+"đúng",
+"chính xác",
+"gameshow"
+],
+"thoi_luong": 1.17,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/correct.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "coin",
+"ten": "coin",
+"nhom": "chime",
+"mo_ta": "tiền, doanh thu, giá",
+"tags": [
+"xu",
+"tiền",
+"coin"
+],
+"thoi_luong": 0.44,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/coin.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "coin_2",
+"ten": "coin 2",
+"nhom": "chime",
+"mo_ta": "tiền rơi, nhận thưởng",
+"tags": [
+"tiền rơi",
+"xu"
+],
+"thoi_luong": 0.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/coin_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "cash_register",
+"ten": "cash register",
+"nhom": "chime",
+"mo_ta": "chốt đơn, doanh thu tăng",
+"tags": [
+"ka-ching",
+"bán hàng",
+"doanh thu",
+"tiền"
+],
+"thoi_luong": 1.4,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/cash_register.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "money_count",
+"ten": "money count",
+"nhom": "chime",
+"mo_ta": "tiền, lương, thu nhập",
+"tags": [
+"đếm tiền",
+"tiền"
+],
+"thoi_luong": 1.14,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/money_count.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "alarm",
+"ten": "alarm",
+"nhom": "chime",
+"mo_ta": "cảnh báo, deadline",
+"tags": [
+"báo thức",
+"cảnh báo"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/alarm.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "phone_vibrate",
+"ten": "phone vibrate",
+"nhom": "chime",
+"mo_ta": "điện thoại rung, có cuộc gọi",
+"tags": [
+"rung điện thoại",
+"vibrate"
+],
+"thoi_luong": 1.3,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/phone_vibrate.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "phone_ring",
+"ten": "phone ring",
+"nhom": "chime",
+"mo_ta": "cuộc gọi",
+"tags": [
+"chuông điện thoại"
+],
+"thoi_luong": 1.3,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/phone_ring.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "glitch",
+"ten": "glitch",
+"nhom": "tech",
+"mo_ta": "glitch cut, chữ RGB split, AI",
+"tags": [
+"glitch",
+"nhiễu",
+"lỗi số",
+"AI"
+],
+"thoi_luong": 0.3,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/glitch.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "glitch_2",
+"ten": "glitch 2",
+"nhom": "tech",
+"mo_ta": "glitch cut, chữ RGB split, AI",
+"tags": [
+"glitch",
+"nhiễu",
+"lỗi số",
+"AI"
+],
+"thoi_luong": 0.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/glitch_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "glitch_3",
+"ten": "glitch 3",
+"nhom": "tech",
+"mo_ta": "glitch cut, chữ RGB split, AI",
+"tags": [
+"glitch",
+"nhiễu",
+"lỗi số",
+"AI"
+],
+"thoi_luong": 0.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/glitch_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "glitch_4",
+"ten": "glitch 4",
+"nhom": "tech",
+"mo_ta": "glitch cut, chữ RGB split, AI",
+"tags": [
+"glitch",
+"nhiễu",
+"lỗi số",
+"AI"
+],
+"thoi_luong": 0.8,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/glitch_4.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "glitch_5",
+"ten": "glitch 5",
+"nhom": "tech",
+"mo_ta": "glitch cut, chữ RGB split, AI",
+"tags": [
+"glitch",
+"nhiễu",
+"lỗi số",
+"AI"
+],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/glitch_5.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "glitch_6",
+"ten": "glitch 6",
+"nhom": "tech",
+"mo_ta": "glitch cut, chữ RGB split, AI",
+"tags": [
+"glitch",
+"nhiễu",
+"lỗi số",
+"AI"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/glitch_6.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "static",
+"ten": "static",
+"nhom": "tech",
+"mo_ta": "TV nhiễu, mất tín hiệu",
+"tags": [
+"nhiễu TV",
+"static"
+],
+"thoi_luong": 1.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/static.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "static_burst",
+"ten": "static burst",
+"nhom": "tech",
+"mo_ta": "cắt glitch",
+"tags": [
+"nhiễu ngắn"
+],
+"thoi_luong": 0.15,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/static_burst.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "data_burst",
+"ten": "data burst",
+"nhom": "tech",
+"mo_ta": "dashboard, số liệu chạy, AI xử lý",
+"tags": [
+"dữ liệu",
+"data",
+"xử lý",
+"computer"
+],
+"thoi_luong": 0.9,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/data_burst.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "data_burst_2",
+"ten": "data burst 2",
+"nhom": "tech",
+"mo_ta": "dashboard, số liệu chạy, AI xử lý",
+"tags": [
+"dữ liệu",
+"data",
+"xử lý",
+"computer"
+],
+"thoi_luong": 1.28,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/data_burst_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "data_burst_3",
+"ten": "data burst 3",
+"nhom": "tech",
+"mo_ta": "dashboard, số liệu chạy, AI xử lý",
+"tags": [
+"dữ liệu",
+"data",
+"xử lý",
+"computer"
+],
+"thoi_luong": 1.88,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/data_burst_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "scan",
+"ten": "scan",
+"nhom": "tech",
+"mo_ta": "HUD quét mặt, AI phân tích",
+"tags": [
+"quét",
+"scan",
+"nhận diện"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/scan.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "scan_2",
+"ten": "scan 2",
+"nhom": "tech",
+"mo_ta": "quét ngắn",
+"tags": [
+"quét nhanh"
+],
+"thoi_luong": 0.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/scan_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "hud_lock",
+"ten": "hud lock",
+"nhom": "tech",
+"mo_ta": "HUD khoá mặt xong",
+"tags": [
+"khoá mục tiêu",
+"lock",
+"HUD"
+],
+"thoi_luong": 0.57,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/hud_lock.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "hud_lock_2",
+"ten": "hud lock 2",
+"nhom": "tech",
+"mo_ta": "khoá mục tiêu",
+"tags": [
+"lock on"
+],
+"thoi_luong": 0.3,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/hud_lock_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ui_open",
+"ten": "ui open",
+"nhom": "tech",
+"mo_ta": "mở/đóng cửa sổ, panel",
+"tags": [
+"mở UI",
+"đóng UI",
+"cửa sổ"
+],
+"thoi_luong": 0.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ui_open.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ui_close",
+"ten": "ui close",
+"nhom": "tech",
+"mo_ta": "mở/đóng cửa sổ, panel",
+"tags": [
+"mở UI",
+"đóng UI",
+"cửa sổ"
+],
+"thoi_luong": 0.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ui_close.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "beep_computer",
+"ten": "beep computer",
+"nhom": "tech",
+"mo_ta": "AI/robot trả lời",
+"tags": [
+"beep",
+"máy tính",
+"robot"
+],
+"thoi_luong": 0.54,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/beep_computer.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "beep_computer_2",
+"ten": "beep computer 2",
+"nhom": "tech",
+"mo_ta": "AI/robot trả lời",
+"tags": [
+"beep",
+"máy tính",
+"robot"
+],
+"thoi_luong": 0.62,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/beep_computer_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "beep_computer_3",
+"ten": "beep computer 3",
+"nhom": "tech",
+"mo_ta": "AI/robot trả lời",
+"tags": [
+"beep",
+"máy tính",
+"robot"
+],
+"thoi_luong": 0.7,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/beep_computer_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "beep_computer_4",
+"ten": "beep computer 4",
+"nhom": "tech",
+"mo_ta": "AI/robot trả lời",
+"tags": [
+"beep",
+"máy tính",
+"robot"
+],
+"thoi_luong": 0.78,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/beep_computer_4.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "power_up",
+"ten": "power up",
+"nhom": "tech",
+"mo_ta": "bật lên, kích hoạt AI",
+"tags": [
+"khởi động",
+"power up",
+"sạc"
+],
+"thoi_luong": 1.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/power_up.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "power_down",
+"ten": "power down",
+"nhom": "tech",
+"mo_ta": "tắt, thất bại, hết pin",
+"tags": [
+"tắt",
+"power down"
+],
+"thoi_luong": 1.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/power_down.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "laser",
+"ten": "laser",
+"nhom": "tech",
+"mo_ta": "tia sáng, chữ bắn ra",
+"tags": [
+"laser",
+"bắn"
+],
+"thoi_luong": 0.25,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/laser.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "teleport",
+"ten": "teleport",
+"nhom": "tech",
+"mo_ta": "đối tượng xuất hiện thần kỳ",
+"tags": [
+"dịch chuyển",
+"xuất hiện"
+],
+"thoi_luong": 0.8,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/teleport.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "hologram",
+"ten": "hologram",
+"nhom": "tech",
+"mo_ta": "UI nổi, hologram",
+"tags": [
+"hologram",
+"ảo"
+],
+"thoi_luong": 1.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/hologram.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "drone_tech",
+"ten": "drone tech",
+"nhom": "tech",
+"mo_ta": "nền căng dưới cảnh tech (3s)",
+"tags": [
+"drone",
+"nền căng",
+"công nghệ"
+],
+"thoi_luong": 3.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/drone_tech.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "sparkle",
+"ten": "sparkle",
+"nhom": "magic",
+"mo_ta": "✨ xuất hiện, highlight, đẹp",
+"tags": [
+"lấp lánh",
+"sparkle",
+"phép màu",
+"✨"
+],
+"thoi_luong": 1.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/sparkle.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "sparkle_2",
+"ten": "sparkle 2",
+"nhom": "magic",
+"mo_ta": "✨ xuất hiện, highlight, đẹp",
+"tags": [
+"lấp lánh",
+"sparkle",
+"phép màu",
+"✨"
+],
+"thoi_luong": 1.3,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/sparkle_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "sparkle_3",
+"ten": "sparkle 3",
+"nhom": "magic",
+"mo_ta": "✨ xuất hiện, highlight, đẹp",
+"tags": [
+"lấp lánh",
+"sparkle",
+"phép màu",
+"✨"
+],
+"thoi_luong": 1.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/sparkle_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "sparkle_4",
+"ten": "sparkle 4",
+"nhom": "magic",
+"mo_ta": "✨ xuất hiện, highlight, đẹp",
+"tags": [
+"lấp lánh",
+"sparkle",
+"phép màu",
+"✨"
+],
+"thoi_luong": 1.9,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/sparkle_4.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "shimmer",
+"ten": "shimmer",
+"nhom": "magic",
+"mo_ta": "light leak, mood happy, end card",
+"tags": [
+"shimmer",
+"lung linh",
+"ánh sáng"
+],
+"thoi_luong": 1.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/shimmer.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "shimmer_2",
+"ten": "shimmer 2",
+"nhom": "magic",
+"mo_ta": "light leak, mood happy, end card",
+"tags": [
+"shimmer",
+"lung linh",
+"ánh sáng"
+],
+"thoi_luong": 1.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/shimmer_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "shimmer_3",
+"ten": "shimmer 3",
+"nhom": "magic",
+"mo_ta": "light leak, mood happy, end card",
+"tags": [
+"shimmer",
+"lung linh",
+"ánh sáng"
+],
+"thoi_luong": 1.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/shimmer_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "magic",
+"ten": "magic",
+"nhom": "magic",
+"mo_ta": "biến hoá, trước→sau, AI làm phép",
+"tags": [
+"phép thuật",
+"magic",
+"biến hoá",
+"🪄"
+],
+"thoi_luong": 1.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/magic.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "magic_2",
+"ten": "magic 2",
+"nhom": "magic",
+"mo_ta": "biến hoá, trước→sau, AI làm phép",
+"tags": [
+"phép thuật",
+"magic",
+"biến hoá",
+"🪄"
+],
+"thoi_luong": 1.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/magic_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "magic_3",
+"ten": "magic 3",
+"nhom": "magic",
+"mo_ta": "biến hoá, trước→sau, AI làm phép",
+"tags": [
+"phép thuật",
+"magic",
+"biến hoá",
+"🪄"
+],
+"thoi_luong": 1.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/magic_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "fairy_dust",
+"ten": "fairy dust",
+"nhom": "magic",
+"mo_ta": "mood mellow, chuyển nhẹ",
+"tags": [
+"bụi tiên",
+"nhẹ nhàng"
+],
+"thoi_luong": 2.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/fairy_dust.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "camera_shutter",
+"ten": "camera shutter",
+"nhom": "foley",
+"mo_ta": "ảnh chụp màn hình xuất hiện, flash",
+"tags": [
+"chụp ảnh",
+"camera",
+"shutter"
+],
+"thoi_luong": 0.35,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/camera_shutter.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "camera_shutter_2",
+"ten": "camera shutter 2",
+"nhom": "foley",
+"mo_ta": "nhiều ảnh xuất hiện",
+"tags": [
+"chụp liên tiếp"
+],
+"thoi_luong": 0.84,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/camera_shutter_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "flash_pop",
+"ten": "flash pop",
+"nhom": "foley",
+"mo_ta": "flash trắng",
+"tags": [
+"flash",
+"chớp sáng"
+],
+"thoi_luong": 0.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/flash_pop.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "paper",
+"ten": "paper",
+"nhom": "foley",
+"mo_ta": "lật trang, tài liệu",
+"tags": [
+"giấy",
+"lật trang"
+],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/paper.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "paper_2",
+"ten": "paper 2",
+"nhom": "foley",
+"mo_ta": "bỏ đi, gạch bỏ",
+"tags": [
+"vò giấy"
+],
+"thoi_luong": 0.7,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/paper_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "stamp",
+"ten": "stamp",
+"nhom": "foley",
+"mo_ta": "stamp ĐÃ DUYỆT/100%",
+"tags": [
+"đóng dấu",
+"stamp",
+"duyệt"
+],
+"thoi_luong": 0.35,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/stamp.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "stamp_2",
+"ten": "stamp 2",
+"nhom": "foley",
+"mo_ta": "stamp ĐÃ DUYỆT/100%",
+"tags": [
+"đóng dấu",
+"stamp",
+"duyệt"
+],
+"thoi_luong": 0.35,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/stamp_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "pen_scribble",
+"ten": "pen scribble",
+"nhom": "foley",
+"mo_ta": "gạch bỏ chữ, viết tay",
+"tags": [
+"viết",
+"gạch"
+],
+"thoi_luong": 0.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/pen_scribble.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "zipper",
+"ten": "zipper",
+"nhom": "foley",
+"mo_ta": "mở ra, tiết lộ",
+"tags": [
+"kéo khoá",
+"mở"
+],
+"thoi_luong": 0.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/zipper.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "heartbeat",
+"ten": "heartbeat",
+"nhom": "foley",
+"mo_ta": "hồi hộp, căng thẳng (2 nhịp)",
+"tags": [
+"nhịp tim",
+"hồi hộp"
+],
+"thoi_luong": 1.05,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/heartbeat.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "heartbeat_loop",
+"ten": "heartbeat loop",
+"nhom": "foley",
+"mo_ta": "nền hồi hộp 4s",
+"tags": [
+"nhịp tim",
+"loop"
+],
+"thoi_luong": 4.26,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/heartbeat_loop.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "door_knock",
+"ten": "door knock",
+"nhom": "foley",
+"mo_ta": "có người đến, cơ hội",
+"tags": [
+"gõ cửa"
+],
+"thoi_luong": 0.78,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/door_knock.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "footsteps",
+"ten": "footsteps",
+"nhom": "foley",
+"mo_ta": "bước tiếp, hành trình",
+"tags": [
+"bước chân"
+],
+"thoi_luong": 2.7,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/footsteps.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "water_drop",
+"ten": "water drop",
+"nhom": "foley",
+"mo_ta": "nhẹ nhàng, tinh tế",
+"tags": [
+"giọt nước",
+"drop"
+],
+"thoi_luong": 0.12,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/water_drop.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "rubber_band",
+"ten": "rubber band",
+"nhom": "foley",
+"mo_ta": "hài hước, bật lại",
+"tags": [
+"bật dây",
+"boing"
+],
+"thoi_luong": 0.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/rubber_band.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "cartoon_slip",
+"ten": "cartoon slip",
+"nhom": "foley",
+"mo_ta": "fail hài hước",
+"tags": [
+"trượt",
+"hài"
+],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/cartoon_slip.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "balloon_pop",
+"ten": "balloon pop",
+"nhom": "foley",
+"mo_ta": "phá vỡ niềm tin sai",
+"tags": [
+"nổ bóng"
+],
+"thoi_luong": 0.12,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/balloon_pop.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "crowd_cheer",
+"ten": "crowd cheer",
+"nhom": "foley",
+"mo_ta": "thành tựu, ăn mừng (tổng hợp)",
+"tags": [
+"vỗ tay",
+"cổ vũ",
+"đám đông"
+],
+"thoi_luong": 2.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/crowd_cheer.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "applause",
+"ten": "applause",
+"nhom": "foley",
+"mo_ta": "kết thúc, chúc mừng",
+"tags": [
+"vỗ tay",
+"applause"
+],
+"thoi_luong": 2.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/applause.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "kick",
+"ten": "kick",
+"nhom": "drum",
+"mo_ta": "nhấn nhịp từ khoá",
+"tags": [
+"kick",
+"trống",
+"nhịp"
+],
+"thoi_luong": 0.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/kick.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "kick_2",
+"ten": "kick 2",
+"nhom": "drum",
+"mo_ta": "nhấn nhịp",
+"tags": [
+"kick",
+"trống"
+],
+"thoi_luong": 0.7,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/kick_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "snare",
+"ten": "snare",
+"nhom": "drum",
+"mo_ta": "nhấn chữ",
+"tags": [
+"snare",
+"trống"
+],
+"thoi_luong": 0.3,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/snare.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "clap",
+"ten": "clap",
+"nhom": "drum",
+"mo_ta": "pop hero vui",
+"tags": [
+"clap",
+"vỗ tay đơn"
+],
+"thoi_luong": 0.3,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/clap.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "clap_2",
+"ten": "clap 2",
+"nhom": "drum",
+"mo_ta": "pop hero vui",
+"tags": [
+"clap"
+],
+"thoi_luong": 0.3,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/clap_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "drum_roll",
+"ten": "drum roll",
+"nhom": "drum",
+"mo_ta": "chuẩn bị công bố (2s)",
+"tags": [
+"trống dồn",
+"drum roll",
+"hồi hộp"
+],
+"thoi_luong": 3.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/drum_roll.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "tom_hits",
+"ten": "tom hits",
+"nhom": "drum",
+"mo_ta": "epic, tuyên bố",
+"tags": [
+"trống trận",
+"epic"
+],
+"thoi_luong": 0.84,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/tom_hits.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "cymbal_crash",
+"ten": "cymbal crash",
+"nhom": "drum",
+"mo_ta": "mở đầu đoạn mới",
+"tags": [
+"chập chõa",
+"crash"
+],
+"thoi_luong": 2.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/cymbal_crash.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "tape_stop",
+"ten": "tape stop",
+"nhom": "drum",
+"mo_ta": "khựng lại, 'nhưng mà…'",
+"tags": [
+"tape stop",
+"dừng băng",
+"khựng"
+],
+"thoi_luong": 0.8,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/tape_stop.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "record_scratch",
+"ten": "record scratch",
+"nhom": "drum",
+"mo_ta": "phủ định bất ngờ, 'khoan đã'",
+"tags": [
+"scratch",
+"cắt ngang",
+"khoan đã"
+],
+"thoi_luong": 0.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/record_scratch.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "vinyl_rewind",
+"ten": "vinyl rewind",
+"nhom": "drum",
+"mo_ta": "quay về quá khứ, 'trước đây'",
+"tags": [
+"tua lại",
+"rewind"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/vinyl_rewind.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "stinger_happy",
+"ten": "stinger happy",
+"nhom": "stinger",
+"mo_ta": "kết câu vui",
+"tags": [
+"stinger",
+"nhạc ngắn",
+"happy"
+],
+"thoi_luong": 1.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/stinger_happy.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "stinger_sad",
+"ten": "stinger sad",
+"nhom": "stinger",
+"mo_ta": "câu buồn, thất bại",
+"tags": [
+"stinger",
+"nhạc ngắn",
+"sad"
+],
+"thoi_luong": 1.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/stinger_sad.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "stinger_epic",
+"ten": "stinger epic",
+"nhom": "stinger",
+"mo_ta": "tuyên bố lớn",
+"tags": [
+"stinger",
+"nhạc ngắn",
+"epic"
+],
+"thoi_luong": 1.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/stinger_epic.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "stinger_mystery",
+"ten": "stinger mystery",
+"nhom": "stinger",
+"mo_ta": "bí mật, hé lộ",
+"tags": [
+"stinger",
+"nhạc ngắn",
+"mystery"
+],
+"thoi_luong": 1.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/stinger_mystery.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "stinger_win",
+"ten": "stinger win",
+"nhom": "stinger",
+"mo_ta": "chiến thắng",
+"tags": [
+"stinger",
+"nhạc ngắn",
+"win"
+],
+"thoi_luong": 1.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/stinger_win.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "stinger_tension",
+"ten": "stinger tension",
+"nhom": "stinger",
+"mo_ta": "căng thẳng, rủi ro",
+"tags": [
+"stinger",
+"nhạc ngắn",
+"tension"
+],
+"thoi_luong": 1.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/stinger_tension.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "tension_drone",
+"ten": "tension drone",
+"nhom": "atmos",
+"mo_ta": "nền căng dưới con số đau (4s)",
+"tags": [
+"căng thẳng",
+"drone",
+"suspense"
+],
+"thoi_luong": 4.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/tension_drone.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "tension_drone_2",
+"ten": "tension drone 2",
+"nhom": "atmos",
+"mo_ta": "nền căng (6s)",
+"tags": [
+"căng",
+"rủi ro"
+],
+"thoi_luong": 6.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/tension_drone_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "wind",
+"ten": "wind",
+"nhom": "atmos",
+"mo_ta": "cô đơn, trống rỗng (4s)",
+"tags": [
+"gió",
+"trống trải"
+],
+"thoi_luong": 4.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/wind.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "vinyl_crackle",
+"ten": "vinyl crackle",
+"nhom": "atmos",
+"mo_ta": "mood mellow/hoài niệm (5s loop)",
+"tags": [
+"vinyl",
+"lofi",
+"hoài niệm"
+],
+"thoi_luong": 5.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/vinyl_crackle.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "rain",
+"ten": "rain",
+"nhom": "atmos",
+"mo_ta": "mood sad (5s)",
+"tags": [
+"mưa",
+"buồn"
+],
+"thoi_luong": 5.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/rain.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "office_room",
+"ten": "office room",
+"nhom": "atmos",
+"mo_ta": "cảnh làm việc (5s)",
+"tags": [
+"văn phòng",
+"room tone"
+],
+"thoi_luong": 5.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/office_room.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "crowd_murmur",
+"ten": "crowd murmur",
+"nhom": "atmos",
+"mo_ta": "sự kiện, đông người (4s)",
+"tags": [
+"đám đông",
+"ồn ào"
+],
+"thoi_luong": 4.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/crowd_murmur.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "riser_0_6s",
+"ten": "riser 0 6s",
+"nhom": "build",
+"mo_ta": "dồn trước khoảnh khắc lớn 0.6s",
+"tags": [
+"riser",
+"dâng lên",
+"build up"
+],
+"thoi_luong": 0.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/riser_0_6s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "riser_1_5s",
+"ten": "riser 1 5s",
+"nhom": "build",
+"mo_ta": "dồn trước khoảnh khắc lớn 1.5s",
+"tags": [
+"riser",
+"dâng lên",
+"build up"
+],
+"thoi_luong": 1.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/riser_1_5s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "riser_noise_0_6s",
+"ten": "riser noise 0 6s",
+"nhom": "build",
+"mo_ta": "riser nhiễu trắng 0.6s trước cú đập",
+"tags": [
+"riser",
+"noise",
+"hút lên"
+],
+"thoi_luong": 0.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/riser_noise_0_6s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "riser_noise_1s",
+"ten": "riser noise 1s",
+"nhom": "build",
+"mo_ta": "riser nhiễu trắng 1s trước cú đập",
+"tags": [
+"riser",
+"noise",
+"hút lên"
+],
+"thoi_luong": 1.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/riser_noise_1s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "riser_noise_2s",
+"ten": "riser noise 2s",
+"nhom": "build",
+"mo_ta": "riser nhiễu trắng 2s trước cú đập",
+"tags": [
+"riser",
+"noise",
+"hút lên"
+],
+"thoi_luong": 2.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/riser_noise_2s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "riser_tension_1s",
+"ten": "riser tension 1s",
+"nhom": "build",
+"mo_ta": "dồn căng kiểu trailer 1s",
+"tags": [
+"riser",
+"căng",
+"trailer"
+],
+"thoi_luong": 1.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/riser_tension_1s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "riser_tension_2s",
+"ten": "riser tension 2s",
+"nhom": "build",
+"mo_ta": "dồn căng kiểu trailer 2s",
+"tags": [
+"riser",
+"căng",
+"trailer"
+],
+"thoi_luong": 2.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/riser_tension_2s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "riser_tension_3s",
+"ten": "riser tension 3s",
+"nhom": "build",
+"mo_ta": "dồn căng kiểu trailer 3s",
+"tags": [
+"riser",
+"căng",
+"trailer"
+],
+"thoi_luong": 3.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/riser_tension_3s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "riser_pitch_1s",
+"ten": "riser pitch 1s",
+"nhom": "build",
+"mo_ta": "tông lên + rung nhanh dần 1s",
+"tags": [
+"riser",
+"lên cao",
+"tremolo"
+],
+"thoi_luong": 1.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/riser_pitch_1s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "riser_pitch_2s",
+"ten": "riser pitch 2s",
+"nhom": "build",
+"mo_ta": "tông lên + rung nhanh dần 2s",
+"tags": [
+"riser",
+"lên cao",
+"tremolo"
+],
+"thoi_luong": 2.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/riser_pitch_2s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "reverse_cymbal_0_6s",
+"ten": "reverse cymbal 0 6s",
+"nhom": "build",
+"mo_ta": "kết thúc đúng frame chữ lớn (0.6s)",
+"tags": [
+"reverse cymbal",
+"hút ngược"
+],
+"thoi_luong": 0.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/reverse_cymbal_0_6s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "reverse_swell_1s",
+"ten": "reverse swell 1s",
+"nhom": "build",
+"mo_ta": "hút vào mềm trước tiêu đề (1s)",
+"tags": [
+"reverse",
+"swell",
+"hút vào"
+],
+"thoi_luong": 1.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/reverse_swell_1s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "reverse_swell_2s",
+"ten": "reverse swell 2s",
+"nhom": "build",
+"mo_ta": "hút vào dài trước tiêu đề (2s)",
+"tags": [
+"reverse",
+"swell"
+],
+"thoi_luong": 2.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/reverse_swell_2s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "hit_punch",
+"ten": "hit punch",
+"nhom": "impact",
+"mo_ta": "nhấn chữ/b-roll vào mạnh, gọn",
+"tags": [
+"hit",
+"punch",
+"đấm"
+],
+"thoi_luong": 0.45,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/hit_punch.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "hit_punch_2",
+"ten": "hit punch 2",
+"nhom": "impact",
+"mo_ta": "nhấn chữ/b-roll vào mạnh, gọn",
+"tags": [
+"hit",
+"punch",
+"đấm"
+],
+"thoi_luong": 0.38,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/hit_punch_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "hit_punch_3",
+"ten": "hit punch 3",
+"nhom": "impact",
+"mo_ta": "nhấn chữ/b-roll vào mạnh, gọn",
+"tags": [
+"hit",
+"punch",
+"đấm"
+],
+"thoi_luong": 0.55,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/hit_punch_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "hit_metal",
+"ten": "hit metal",
+"nhom": "impact",
+"mo_ta": "đập kim loại, con số lớn",
+"tags": [
+"kim loại",
+"metal",
+"keng"
+],
+"thoi_luong": 1.4,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/hit_metal.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "hit_metal_2",
+"ten": "hit metal 2",
+"nhom": "impact",
+"mo_ta": "đập kim loại, con số lớn",
+"tags": [
+"kim loại",
+"metal",
+"keng"
+],
+"thoi_luong": 1.4,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/hit_metal_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "hit_deep",
+"ten": "hit deep",
+"nhom": "impact",
+"mo_ta": "cú đập trầm, tiết lộ",
+"tags": [
+"trầm",
+"deep hit",
+"bass"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/hit_deep.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "hit_deep_2",
+"ten": "hit deep 2",
+"nhom": "impact",
+"mo_ta": "cú đập trầm, tiết lộ",
+"tags": [
+"trầm",
+"deep hit",
+"bass"
+],
+"thoi_luong": 1.8,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/hit_deep_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "hit_snap",
+"ten": "hit snap",
+"nhom": "impact",
+"mo_ta": "cắt gọn, chữ bật",
+"tags": [
+"snap",
+"tách"
+],
+"thoi_luong": 0.08,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/hit_snap.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "hit_glass",
+"ten": "hit glass",
+"nhom": "impact",
+"mo_ta": "chữ sáng, đẹp, cao cấp",
+"tags": [
+"thuỷ tinh",
+"sáng"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/hit_glass.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "hit_cinematic_short",
+"ten": "hit cinematic short",
+"nhom": "impact",
+"mo_ta": "title lớn, không quá dài",
+"tags": [
+"cinematic",
+"ngắn"
+],
+"thoi_luong": 1.4,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/hit_cinematic_short.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "hit_trailer",
+"ten": "hit trailer",
+"nhom": "impact",
+"mo_ta": "tuyên bố, chương mới",
+"tags": [
+"trailer",
+"braam ngắn"
+],
+"thoi_luong": 1.8,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/hit_trailer.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "intro_hit",
+"ten": "intro hit",
+"nhom": "impact",
+"mo_ta": "đầu video: hút ngược rồi đập (đập ở 0.8s)",
+"tags": [
+"mở màn",
+"intro"
+],
+"thoi_luong": 2.4,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/intro_hit.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "outro_hit",
+"ten": "outro hit",
+"nhom": "impact",
+"mo_ta": "thẻ kết, câu chốt cuối",
+"tags": [
+"kết",
+"outro",
+"end card"
+],
+"thoi_luong": 2.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/outro_hit.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ui_click_soft",
+"ten": "ui click soft",
+"nhom": "ui",
+"mo_ta": "bấm UI nhẹ nhàng, không gắt",
+"tags": [
+"click mềm",
+"bấm nhẹ"
+],
+"thoi_luong": 0.03,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ui_click_soft.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ui_click_soft_2",
+"ten": "ui click soft 2",
+"nhom": "ui",
+"mo_ta": "bấm UI nhẹ nhàng, không gắt",
+"tags": [
+"click mềm",
+"bấm nhẹ"
+],
+"thoi_luong": 0.03,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ui_click_soft_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ui_tap",
+"ten": "ui tap",
+"nhom": "ui",
+"mo_ta": "chạm màn hình, chọn thẻ",
+"tags": [
+"chạm",
+"tap"
+],
+"thoi_luong": 0.06,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ui_tap.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ui_tap_2",
+"ten": "ui tap 2",
+"nhom": "ui",
+"mo_ta": "chạm màn hình, chọn thẻ",
+"tags": [
+"chạm",
+"tap"
+],
+"thoi_luong": 0.06,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ui_tap_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ui_toggle_on",
+"ten": "ui toggle on",
+"nhom": "ui",
+"mo_ta": "bật công tắc, chọn",
+"tags": [
+"bật",
+"toggle"
+],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ui_toggle_on.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ui_toggle_off",
+"ten": "ui toggle off",
+"nhom": "ui",
+"mo_ta": "tắt công tắc, bỏ chọn",
+"tags": [
+"tắt",
+"toggle"
+],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ui_toggle_off.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ui_hover",
+"ten": "ui hover",
+"nhom": "ui",
+"mo_ta": "rê qua mục, highlight rất nhẹ",
+"tags": [
+"rê chuột",
+"hover"
+],
+"thoi_luong": 0.07,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ui_hover.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ui_select",
+"ten": "ui select",
+"nhom": "ui",
+"mo_ta": "chọn mục trong danh sách",
+"tags": [
+"chọn",
+"select"
+],
+"thoi_luong": 0.38,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ui_select.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ui_confirm",
+"ten": "ui confirm",
+"nhom": "ui",
+"mo_ta": "xác nhận, lưu xong",
+"tags": [
+"xác nhận",
+"ok"
+],
+"thoi_luong": 0.64,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ui_confirm.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ui_back",
+"ten": "ui back",
+"nhom": "ui",
+"mo_ta": "quay lại, đóng",
+"tags": [
+"quay lại",
+"back"
+],
+"thoi_luong": 0.12,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ui_back.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ui_swipe_soft",
+"ten": "ui swipe soft",
+"nhom": "ui",
+"mo_ta": "vuốt thẻ nhẹ",
+"tags": [
+"vuốt nhẹ",
+"swipe"
+],
+"thoi_luong": 0.25,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ui_swipe_soft.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "ui_type_key",
+"ten": "ui type key",
+"nhom": "ui",
+"mo_ta": "một phím gõ",
+"tags": [
+"phím",
+"key"
+],
+"thoi_luong": 0.04,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/ui_type_key.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "coin_drop",
+"ten": "coin drop",
+"nhom": "chime",
+"mo_ta": "đồng xu rơi nảy, tiết kiệm",
+"tags": [
+"đồng xu rơi",
+"tiền"
+],
+"thoi_luong": 1.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/coin_drop.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "coin_multi",
+"ten": "coin multi",
+"nhom": "chime",
+"mo_ta": "nhận nhiều tiền, thưởng",
+"tags": [
+"nhiều xu",
+"tiền"
+],
+"thoi_luong": 1.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/coin_multi.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "coins_pour",
+"ten": "coins pour",
+"nhom": "chime",
+"mo_ta": "tiền về ào ào (1.6s)",
+"tags": [
+"đổ tiền",
+"tiền xu"
+],
+"thoi_luong": 1.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/coins_pour.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "cash_ching",
+"ten": "cash ching",
+"nhom": "chime",
+"mo_ta": "ra tiền, chốt đơn (ngắn)",
+"tags": [
+"ka-ching",
+"doanh thu",
+"tiền"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/cash_ching.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "cash_ching_2",
+"ten": "cash ching 2",
+"nhom": "chime",
+"mo_ta": "giá, khuyến mãi",
+"tags": [
+"ka-ching",
+"giá"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/cash_ching_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "money_bag",
+"ten": "money bag",
+"nhom": "chime",
+"mo_ta": "đặt túi tiền, thu nhập lớn",
+"tags": [
+"túi tiền",
+"tiền"
+],
+"thoi_luong": 0.64,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/money_bag.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "price_tag",
+"ten": "price tag",
+"nhom": "chime",
+"mo_ta": "hiện giá tiền, con số",
+"tags": [
+"giá",
+"nhãn giá"
+],
+"thoi_luong": 0.54,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/price_tag.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "purchase_success",
+"ten": "purchase success",
+"nhom": "chime",
+"mo_ta": "chốt đơn thành công",
+"tags": [
+"mua thành công",
+"đơn hàng"
+],
+"thoi_luong": 1.36,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/purchase_success.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "bed_rain_light",
+"ten": "bed rain light",
+"nhom": "bed",
+"mo_ta": "mưa nhẹ: buồn, hoài niệm, thư giãn (12s, loop liền)",
+"tags": [
+"nền",
+"ambience",
+"loop",
+"rain"
+],
+"thoi_luong": 12.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/bed_rain_light.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "bed_rain_heavy",
+"ten": "bed rain heavy",
+"nhom": "bed",
+"mo_ta": "mưa to: kịch tính, khó khăn (12s, loop liền)",
+"tags": [
+"nền",
+"ambience",
+"loop",
+"rain"
+],
+"thoi_luong": 12.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/bed_rain_heavy.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "bed_room_tone",
+"ten": "bed room tone",
+"nhom": "bed",
+"mo_ta": "room tone: lấp khoảng lặng giữa các câu (10s, loop liền)",
+"tags": [
+"nền",
+"ambience",
+"loop",
+"room"
+],
+"thoi_luong": 10.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/bed_room_tone.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "bed_city",
+"ten": "bed city",
+"nhom": "bed",
+"mo_ta": "thành phố, giao thông: đô thị, BĐS (14s, loop liền)",
+"tags": [
+"nền",
+"ambience",
+"loop",
+"city"
+],
+"thoi_luong": 14.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/bed_city.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "bed_cafe",
+"ten": "bed cafe",
+"nhom": "bed",
+"mo_ta": "quán cà phê: trò chuyện, chia sẻ, review đồ uống (14s, loop liền)",
+"tags": [
+"nền",
+"ambience",
+"loop",
+"cafe"
+],
+"thoi_luong": 14.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/bed_cafe.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "bed_office",
+"ten": "bed office",
+"nhom": "bed",
+"mo_ta": "văn phòng: làm việc, công sở (12s, loop liền)",
+"tags": [
+"nền",
+"ambience",
+"loop",
+"office"
+],
+"thoi_luong": 12.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/bed_office.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "bed_night",
+"ten": "bed night",
+"nhom": "bed",
+"mo_ta": "đêm, dế kêu: yên tĩnh, kể chuyện (14s, loop liền)",
+"tags": [
+"nền",
+"ambience",
+"loop",
+"night"
+],
+"thoi_luong": 14.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/bed_night.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "bed_ocean",
+"ten": "bed ocean",
+"nhom": "bed",
+"mo_ta": "sóng biển: du lịch, thư giãn, nghỉ dưỡng (16s, loop liền)",
+"tags": [
+"nền",
+"ambience",
+"loop",
+"ocean"
+],
+"thoi_luong": 16.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/bed_ocean.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "bed_wind_soft",
+"ten": "bed wind soft",
+"nhom": "bed",
+"mo_ta": "gió nhẹ: trống trải, suy tư (12s, loop liền)",
+"tags": [
+"nền",
+"ambience",
+"loop",
+"wind"
+],
+"thoi_luong": 12.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/bed_wind_soft.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "bed_fire",
+"ten": "bed fire",
+"nhom": "bed",
+"mo_ta": "lửa bập bùng: ấm cúng, kể chuyện (12s, loop liền)",
+"tags": [
+"nền",
+"ambience",
+"loop",
+"fire"
+],
+"thoi_luong": 12.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/bed_fire.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "bed_forest",
+"ten": "bed forest",
+"nhom": "bed",
+"mo_ta": "rừng, chim hót: thiên nhiên, sức khoẻ (14s, loop liền)",
+"tags": [
+"nền",
+"ambience",
+"loop",
+"forest"
+],
+"thoi_luong": 14.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/bed_forest.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "bed_tech_hum",
+"ten": "bed tech hum",
+"nhom": "bed",
+"mo_ta": "máy chủ rì rì + bíp: công nghệ, AI (10s, loop liền)",
+"tags": [
+"nền",
+"ambience",
+"loop",
+"tech"
+],
+"thoi_luong": 10.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/bed_tech_hum.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "boing",
+"ten": "boing",
+"nhom": "cartoon",
+"mo_ta": "hài hước, nảy lên, bất ngờ vui",
+"tags": [
+"boing",
+"lò xo",
+"hài"
+],
+"thoi_luong": 0.7,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/boing.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "boing_2",
+"ten": "boing 2",
+"nhom": "cartoon",
+"mo_ta": "hài hước, nảy lên, bất ngờ vui",
+"tags": [
+"boing",
+"lò xo",
+"hài"
+],
+"thoi_luong": 0.55,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/boing_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "boing_3",
+"ten": "boing 3",
+"nhom": "cartoon",
+"mo_ta": "hài hước, nảy lên, bất ngờ vui",
+"tags": [
+"boing",
+"lò xo",
+"hài"
+],
+"thoi_luong": 0.9,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/boing_3.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "cartoon_pop",
+"ten": "cartoon pop",
+"nhom": "cartoon",
+"mo_ta": "emoji/sticker bật vui nhộn",
+"tags": [
+"pop hoạt hình",
+"bật"
+],
+"thoi_luong": 0.16,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/cartoon_pop.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "slide_whistle_up",
+"ten": "slide whistle up",
+"nhom": "cartoon",
+"mo_ta": "tăng vọt vui nhộn",
+"tags": [
+"sáo trượt",
+"hài",
+"lên"
+],
+"thoi_luong": 0.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/slide_whistle_up.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "slide_whistle_down",
+"ten": "slide whistle down",
+"nhom": "cartoon",
+"mo_ta": "tụt dốc, thất bại hài",
+"tags": [
+"sáo trượt",
+"hài",
+"xuống"
+],
+"thoi_luong": 0.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/slide_whistle_down.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "cartoon_spring",
+"ten": "cartoon spring",
+"nhom": "cartoon",
+"mo_ta": "bật lò xo, nhảy ra",
+"tags": [
+"lò xo",
+"kim loại"
+],
+"thoi_luong": 0.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/cartoon_spring.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "cartoon_bonk",
+"ten": "cartoon bonk",
+"nhom": "cartoon",
+"mo_ta": "gõ đầu, nhận ra sai",
+"tags": [
+"bonk",
+"gõ đầu",
+"hài"
+],
+"thoi_luong": 0.18,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/cartoon_bonk.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "cartoon_zip",
+"ten": "cartoon zip",
+"nhom": "cartoon",
+"mo_ta": "biến mất nhanh, chạy đi",
+"tags": [
+"vụt",
+"zip",
+"chạy mất"
+],
+"thoi_luong": 0.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/cartoon_zip.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "swell_soft",
+"ten": "swell soft",
+"nhom": "swell",
+"mo_ta": "dâng nhẹ cảm xúc, chuyển đoạn êm",
+"tags": [
+"swell",
+"pad",
+"nhẹ"
+],
+"thoi_luong": 2.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/swell_soft.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "swell_bright",
+"ten": "swell bright",
+"nhom": "swell",
+"mo_ta": "giải pháp, kết quả tốt",
+"tags": [
+"swell",
+"sáng",
+"lạc quan"
+],
+"thoi_luong": 2.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/swell_bright.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "swell_dark",
+"ten": "swell dark",
+"nhom": "swell",
+"mo_ta": "vấn đề, rủi ro",
+"tags": [
+"swell",
+"tối",
+"căng"
+],
+"thoi_luong": 2.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/swell_dark.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "swell_pad_2s",
+"ten": "swell pad 2s",
+"nhom": "swell",
+"mo_ta": "nền chuyển đoạn 2s",
+"tags": [
+"pad",
+"swell"
+],
+"thoi_luong": 2.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/swell_pad_2s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "swell_pad_3s",
+"ten": "swell pad 3s",
+"nhom": "swell",
+"mo_ta": "nền chuyển đoạn 3s",
+"tags": [
+"pad",
+"swell"
+],
+"thoi_luong": 3.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/swell_pad_3s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "glitch_digital",
+"ten": "glitch digital",
+"nhom": "tech",
+"mo_ta": "glitch ngắn số hoá",
+"tags": [
+"glitch",
+"số"
+],
+"thoi_luong": 0.35,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/glitch_digital.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "glitch_digital_2",
+"ten": "glitch digital 2",
+"nhom": "tech",
+"mo_ta": "glitch dài hơn",
+"tags": [
+"glitch",
+"số"
+],
+"thoi_luong": 0.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/glitch_digital_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "glitch_short",
+"ten": "glitch short",
+"nhom": "tech",
+"mo_ta": "nháy glitch 1 frame",
+"tags": [
+"glitch",
+"cực ngắn"
+],
+"thoi_luong": 0.12,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/glitch_short.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "glitch_stutter",
+"ten": "glitch stutter",
+"nhom": "tech",
+"mo_ta": "chữ/hình giật lặp",
+"tags": [
+"stutter",
+"giật",
+"lặp"
+],
+"thoi_luong": 0.49,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/glitch_stutter.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "glitch_bitcrush",
+"ten": "glitch bitcrush",
+"nhom": "tech",
+"mo_ta": "lỗi số, AI hỏng",
+"tags": [
+"bitcrush",
+"8-bit"
+],
+"thoi_luong": 0.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/glitch_bitcrush.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "glitch_tape",
+"ten": "glitch tape",
+"nhom": "tech",
+"mo_ta": "tua nhầm, khựng lại",
+"tags": [
+"băng từ",
+"tape"
+],
+"thoi_luong": 0.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/glitch_tape.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "heartbeat_single",
+"ten": "heartbeat single",
+"nhom": "foley",
+"mo_ta": "khựng lại một nhịp",
+"tags": [
+"nhịp tim",
+"1 nhịp"
+],
+"thoi_luong": 0.74,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/heartbeat_single.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "heartbeat_slow",
+"ten": "heartbeat slow",
+"nhom": "foley",
+"mo_ta": "chờ đợi, căng thẳng (chậm)",
+"tags": [
+"nhịp tim chậm",
+"hồi hộp"
+],
+"thoi_luong": 2.46,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/heartbeat_slow.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "heartbeat_fast",
+"ten": "heartbeat fast",
+"nhom": "foley",
+"mo_ta": "lo sợ, gấp gáp",
+"tags": [
+"nhịp tim nhanh",
+"sợ"
+],
+"thoi_luong": 2.3,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/heartbeat_fast.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "applause_small",
+"ten": "applause small",
+"nhom": "crowd",
+"mo_ta": "vài người vỗ tay, cảm ơn",
+"tags": [
+"vỗ tay",
+"nhỏ"
+],
+"thoi_luong": 2.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/applause_small.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "applause_big",
+"ten": "applause big",
+"nhom": "crowd",
+"mo_ta": "thành tựu lớn, kết thúc ấn tượng",
+"tags": [
+"vỗ tay lớn",
+"khán phòng"
+],
+"thoi_luong": 3.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/applause_big.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "cheer_short",
+"ten": "cheer short",
+"nhom": "crowd",
+"mo_ta": "ăn mừng ngắn",
+"tags": [
+"hò reo",
+"yeah"
+],
+"thoi_luong": 1.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/cheer_short.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "crowd_ooh",
+"ten": "crowd ooh",
+"nhom": "crowd",
+"mo_ta": "khán giả 'ồ' ngạc nhiên",
+"tags": [
+"ồ",
+"wow",
+"ngạc nhiên"
+],
+"thoi_luong": 1.4,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/crowd_ooh.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whoosh_soft",
+"ten": "whoosh soft",
+"nhom": "transition",
+"mo_ta": "chuyển nhẹ dưới giọng nói",
+"tags": [
+"whoosh mềm",
+"nhẹ"
+],
+"thoi_luong": 0.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whoosh_soft.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whoosh_soft_2",
+"ten": "whoosh soft 2",
+"nhom": "transition",
+"mo_ta": "chữ trượt nhẹ",
+"tags": [
+"whoosh mềm"
+],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whoosh_soft_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whoosh_air",
+"ten": "whoosh air",
+"nhom": "transition",
+"mo_ta": "thoáng, chuyển sáng",
+"tags": [
+"gió",
+"air"
+],
+"thoi_luong": 0.8,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whoosh_air.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whoosh_heavy",
+"ten": "whoosh heavy",
+"nhom": "transition",
+"mo_ta": "khối lớn bay vào, b-roll full",
+"tags": [
+"whoosh nặng",
+"trầm"
+],
+"thoi_luong": 1.1,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whoosh_heavy.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "swoosh_out",
+"ten": "swoosh out",
+"nhom": "transition",
+"mo_ta": "b-roll/thẻ rời khỏi khung",
+"tags": [
+"swoosh ra",
+"rời cảnh"
+],
+"thoi_luong": 0.45,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/swoosh_out.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "swoosh_out_2",
+"ten": "swoosh out 2",
+"nhom": "transition",
+"mo_ta": "rời cảnh chậm hơn",
+"tags": [
+"swoosh ra"
+],
+"thoi_luong": 0.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/swoosh_out_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whip",
+"ten": "whip",
+"nhom": "transition",
+"mo_ta": "whip pan, chuyển cực nhanh",
+"tags": [
+"whip",
+"quất"
+],
+"thoi_luong": 0.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whip.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "whip_2",
+"ten": "whip 2",
+"nhom": "transition",
+"mo_ta": "whip pan ngắn",
+"tags": [
+"whip"
+],
+"thoi_luong": 0.15,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/whip_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "pop_soft",
+"ten": "pop soft",
+"nhom": "ui",
+"mo_ta": "emoji/chữ nhỏ dưới giọng nói",
+"tags": [
+"pop mềm"
+],
+"thoi_luong": 0.12,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/pop_soft.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "pop_soft_2",
+"ten": "pop soft 2",
+"nhom": "ui",
+"mo_ta": "chữ nhỏ bật nhẹ",
+"tags": [
+"pop mềm"
+],
+"thoi_luong": 0.12,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/pop_soft_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "pop_bright",
+"ten": "pop bright",
+"nhom": "ui",
+"mo_ta": "tag/sticker bật rõ",
+"tags": [
+"pop sáng"
+],
+"thoi_luong": 0.1,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/pop_bright.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "pop_bubble",
+"ten": "pop bubble",
+"nhom": "ui",
+"mo_ta": "bong bóng chat, sticker",
+"tags": [
+"pop bong bóng"
+],
+"thoi_luong": 0.13,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/pop_bubble.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "pop_cork",
+"ten": "pop cork",
+"nhom": "ui",
+"mo_ta": "khui, ăn mừng",
+"tags": [
+"bật nút chai",
+"ăn mừng"
+],
+"thoi_luong": 0.15,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/pop_cork.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "sparkle_soft",
+"ten": "sparkle soft",
+"nhom": "magic",
+"mo_ta": "emoji/sticker xuất hiện dưới giọng",
+"tags": [
+"lấp lánh nhẹ"
+],
+"thoi_luong": 0.8,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/sparkle_soft.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "twinkle",
+"ten": "twinkle",
+"nhom": "magic",
+"mo_ta": "đẹp, mới, sạch",
+"tags": [
+"lấp lánh",
+"chuông nhỏ"
+],
+"thoi_luong": 0.54,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/twinkle.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "chime_soft",
+"ten": "chime soft",
+"nhom": "magic",
+"mo_ta": "ý hay, mẹo",
+"tags": [
+"chuông nhẹ"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/chime_soft.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "magic_rise",
+"ten": "magic rise",
+"nhom": "magic",
+"mo_ta": "biến hoá, trước → sau",
+"tags": [
+"phép màu",
+"dâng"
+],
+"thoi_luong": 1.3,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/magic_rise.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "notif_soft",
+"ten": "notif soft",
+"nhom": "chime",
+"mo_ta": "thông báo dưới giọng nói",
+"tags": [
+"thông báo nhẹ"
+],
+"thoi_luong": 0.5,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/notif_soft.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "notif_pop",
+"ten": "notif pop",
+"nhom": "chime",
+"mo_ta": "thông báo bật lên trên điện thoại",
+"tags": [
+"thông báo",
+"pop"
+],
+"thoi_luong": 0.63,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/notif_pop.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "message_in",
+"ten": "message in",
+"nhom": "chime",
+"mo_ta": "tin nhắn mới trong chat",
+"tags": [
+"tin nhắn đến"
+],
+"thoi_luong": 0.15,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/message_in.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "message_in_2",
+"ten": "message in 2",
+"nhom": "chime",
+"mo_ta": "tin nhắn mới (biến thể)",
+"tags": [
+"tin nhắn đến"
+],
+"thoi_luong": 0.56,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/message_in_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "like_pop",
+"ten": "like pop",
+"nhom": "chime",
+"mo_ta": "tim/like bật lên",
+"tags": [
+"thả tim",
+"like"
+],
+"thoi_luong": 0.53,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/like_pop.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "typing_3s",
+"ten": "typing 3s",
+"nhom": "ui",
+"mo_ta": "gõ prompt/tìm kiếm 3s",
+"tags": [
+"gõ phím",
+"typing"
+],
+"thoi_luong": 3.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/typing_3s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "typing_soft_2s",
+"ten": "typing soft 2s",
+"nhom": "ui",
+"mo_ta": "gõ chữ dưới giọng nói",
+"tags": [
+"gõ phím nhẹ"
+],
+"thoi_luong": 2.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/typing_soft_2s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "keyboard_enter_2",
+"ten": "keyboard enter 2",
+"nhom": "ui",
+"mo_ta": "bấm Enter gửi",
+"tags": [
+"enter"
+],
+"thoi_luong": 0.07,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/keyboard_enter_2.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "typewriter_ding",
+"ten": "typewriter ding",
+"nhom": "ui",
+"mo_ta": "hết dòng máy đánh chữ",
+"tags": [
+"máy đánh chữ",
+"ding"
+],
+"thoi_luong": 0.95,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/typewriter_ding.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "typewriter_keys_2s",
+"ten": "typewriter keys 2s",
+"nhom": "ui",
+"mo_ta": "chữ hiện từng ký tự kiểu máy chữ",
+"tags": [
+"máy đánh chữ",
+"gõ"
+],
+"thoi_luong": 2.19,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/typewriter_keys_2s.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "transition_soft",
+"ten": "transition soft",
+"nhom": "transition",
+"mo_ta": "chuyển clip nhẹ nhàng",
+"tags": [
+"chuyển nhẹ",
+"shimmer"
+],
+"thoi_luong": 0.8,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/transition_soft.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "transition_glitch",
+"ten": "transition glitch",
+"nhom": "transition",
+"mo_ta": "chuyển clip kiểu glitch",
+"tags": [
+"chuyển glitch"
+],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/transition_glitch.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "transition_whip_hit",
+"ten": "transition whip hit",
+"nhom": "transition",
+"mo_ta": "whip pan đập mạnh",
+"tags": [
+"whip + đập"
+],
+"thoi_luong": 0.58,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/transition_whip_hit.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "transition_riser_hit",
+"ten": "transition riser hit",
+"nhom": "transition",
+"mo_ta": "dồn ngắn rồi đập (đập ở 0.6s)",
+"tags": [
+"riser + đập"
+],
+"thoi_luong": 1.2,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/transition_riser_hit.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "sub_drop_short",
+"ten": "sub drop short",
+"nhom": "impact",
+"mo_ta": "rơi bass ngắn sau hook",
+"tags": [
+"sub drop",
+"ngắn"
+],
+"thoi_luong": 0.6,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/sub_drop_short.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "sfx",
+"ma": "sub_boom_soft",
+"ten": "sub boom soft",
+"nhom": "impact",
+"mo_ta": "nhấn trầm nhẹ dưới giọng",
+"tags": [
+"boom mềm"
+],
+"thoi_luong": 1.0,
+"bpm": null,
+"thong_so": {},
+"tep": "sfx/sub_boom_soft.flac",
+"nguon": "ai-video-studio (kho tổng hợp)",
+"giay_phep": "chua-ro",
+"dung_cong_khai": false
+},
+{
+"loai": "chuyen_canh",
+"ma": "cat",
+"ten": "Cắt thẳng",
+"nhom": "chuyen_canh",
+"mo_ta": "Đổi cảnh ngay, nhịp nhanh, dùng nhiều nhất (70-80% cảnh)",
+"tags": [],
+"thoi_luong": 0,
+"bpm": null,
+"thong_so": {
+"remotion": null,
+"ffmpeg_xfade": null,
+"sfx_goi_y": null
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "chuyen_canh",
+"ma": "mo_dan",
+"ten": "Mờ dần",
+"nhom": "chuyen_canh",
+"mo_ta": "Chuyển êm, kể chuyện, cảm xúc",
+"tags": [],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {
+"remotion": "fade",
+"ffmpeg_xfade": "fade",
+"sfx_goi_y": null
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "chuyen_canh",
+"ma": "truot_trai",
+"ten": "Trượt sang trái",
+"nhom": "chuyen_canh",
+"mo_ta": "Sang ý mới, danh sách, bước tiếp theo",
+"tags": [],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {
+"remotion": "slide from-right",
+"ffmpeg_xfade": "slideleft",
+"sfx_goi_y": "whoosh_2"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "chuyen_canh",
+"ma": "truot_len",
+"ten": "Trượt lên",
+"nhom": "chuyen_canh",
+"mo_ta": "Kiểu lướt Reels/TikTok, đổi chủ đề",
+"tags": [],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {
+"remotion": "slide from-bottom",
+"ffmpeg_xfade": "slideup",
+"sfx_goi_y": "whoosh"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "chuyen_canh",
+"ma": "quet",
+"ten": "Quét ngang",
+"nhom": "chuyen_canh",
+"mo_ta": "So sánh trước/sau, đổi bối cảnh",
+"tags": [],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {
+"remotion": "wipe from-left",
+"ffmpeg_xfade": "wipeleft",
+"sfx_goi_y": "whoosh"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "chuyen_canh",
+"ma": "lat",
+"ten": "Lật thẻ",
+"nhom": "chuyen_canh",
+"mo_ta": "Đổi mặt thẻ, tiết lộ đáp án",
+"tags": [],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {
+"remotion": "flip",
+"ffmpeg_xfade": "hlslice",
+"sfx_goi_y": "whoosh_2"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "chuyen_canh",
+"ma": "dong_ho",
+"ten": "Quét kim đồng hồ",
+"nhom": "chuyen_canh",
+"mo_ta": "Thời gian trôi, đếm ngược",
+"tags": [],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {
+"remotion": "clockWipe",
+"ffmpeg_xfade": "radial",
+"sfx_goi_y": "clock_ticking"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "chuyen_canh",
+"ma": "mong_mat",
+"ten": "Mống mắt (tròn mở)",
+"nhom": "chuyen_canh",
+"mo_ta": "Mở đầu/kết, tập trung vào chi tiết",
+"tags": [],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {
+"remotion": "iris",
+"ffmpeg_xfade": "circleopen",
+"sfx_goi_y": null
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "chuyen_canh",
+"ma": "zoom_dam",
+"ten": "Zoom đấm",
+"nhom": "chuyen_canh",
+"mo_ta": "Nhấn mạnh câu chốt, vào hook",
+"tags": [],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {
+"remotion": "zoom-punch (tự viết)",
+"ffmpeg_xfade": "zoomin",
+"sfx_goi_y": "boom"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "chuyen_canh",
+"ma": "nhay_trang",
+"ten": "Chớp trắng",
+"nhom": "chuyen_canh",
+"mo_ta": "Bất ngờ, đổi nhịp, nhạc lên đỉnh",
+"tags": [],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {
+"remotion": "flash (tự viết)",
+"ffmpeg_xfade": "fadewhite",
+"sfx_goi_y": "camera_shutter"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "chuyen_canh",
+"ma": "nhoe",
+"ten": "Nhòe chuyển",
+"nhom": "chuyen_canh",
+"mo_ta": "Mơ màng, hồi tưởng",
+"tags": [],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {
+"remotion": "blur (tự viết)",
+"ffmpeg_xfade": "hblur",
+"sfx_goi_y": null
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "chuyen_canh",
+"ma": "glitch",
+"ten": "Nhiễu số",
+"nhom": "chuyen_canh",
+"mo_ta": "Công nghệ, lỗi, tin nóng",
+"tags": [],
+"thoi_luong": 0.4,
+"bpm": null,
+"thong_so": {
+"remotion": "glitch (tự viết)",
+"ffmpeg_xfade": "pixelize",
+"sfx_goi_y": "data_burst"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "hieu_ung",
+"ma": "ken_burns_vao",
+"ten": "Zoom chậm vào",
+"nhom": "chuyen_dong",
+"mo_ta": "Ảnh tĩnh sống động, 100%→112%",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"tu": 1.0,
+"den": 1.12
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "hieu_ung",
+"ma": "ken_burns_ra",
+"ten": "Zoom chậm ra",
+"nhom": "chuyen_dong",
+"mo_ta": "Mở rộng bối cảnh, 112%→100%",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"tu": 1.12,
+"den": 1.0
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "hieu_ung",
+"ma": "lia_ngang",
+"ten": "Lia ngang",
+"nhom": "chuyen_dong",
+"mo_ta": "Ảnh ngang trong khung dọc, lia trái→phải",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"huong": "trai_phai"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "hieu_ung",
+"ma": "zoom_nhip",
+"ten": "Zoom theo nhịp",
+"nhom": "chuyen_dong",
+"mo_ta": "Giật nhẹ 105% đúng phách nhạc",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"muc": 1.05
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "hieu_ung",
+"ma": "rung",
+"ten": "Rung máy",
+"nhom": "nhan_manh",
+"mo_ta": "Rung 0.3s khi có boom/impact",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"bien_do_px": 12,
+"giay": 0.3
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "hieu_ung",
+"ma": "chop",
+"ten": "Chớp sáng",
+"nhom": "nhan_manh",
+"mo_ta": "Flash trắng 2 khung hình",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"khung": 2
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "hieu_ung",
+"ma": "khung_bo_goc",
+"ten": "Khung bo góc + bóng",
+"nhom": "bo_cuc",
+"mo_ta": "Đặt ảnh chụp màn hình/clip vào thẻ bo góc nổi trên nền (như video mẫu Helix)",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"bo_goc": 28,
+"bong": 0.35,
+"le": 60
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "hieu_ung",
+"ma": "nen_luoi_toi",
+"ten": "Nền tối kẻ lưới",
+"nhom": "nen",
+"mo_ta": "Nền đen kẻ ô mờ, hợp video hướng dẫn/công nghệ",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"mau": "#0b0b0f",
+"o_px": 48,
+"do_mo": 0.08
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "hieu_ung",
+"ma": "nen_mo",
+"ten": "Nền mờ từ chính clip",
+"nhom": "nen",
+"mo_ta": "Clip ngang trong khung dọc: nền là clip phóng to làm mờ",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"blur": 40
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "hieu_ung",
+"ma": "chia_doi",
+"ten": "Chia đôi màn hình",
+"nhom": "bo_cuc",
+"mo_ta": "Trước/sau, so sánh 2 bên",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"huong": "doc"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "hieu_ung",
+"ma": "mui_ten_khoanh",
+"ten": "Mũi tên + khoanh tròn",
+"nhom": "chi_dan",
+"mo_ta": "Chỉ vào chi tiết quan trọng trên màn hình",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "hieu_ung",
+"ma": "lam_cham",
+"ten": "Làm chậm",
+"nhom": "toc_do",
+"mo_ta": "Slow-motion khoảnh khắc đắt giá",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"toc_do": 0.5
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "hieu_ung",
+"ma": "tua_nhanh",
+"ten": "Tua nhanh",
+"nhom": "toc_do",
+"mo_ta": "Rút ngắn đoạn dài (nấu, đi đường)",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"toc_do": 2.0
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "hieu_ung",
+"ma": "dong_bang",
+"ten": "Đóng băng khung",
+"nhom": "nhan_manh",
+"mo_ta": "Dừng hình + chữ chú thích",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"giay": 1.0
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "hieu_ung",
+"ma": "loc_mau_am",
+"ten": "Lọc màu ấm",
+"nhom": "mau",
+"mo_ta": "Đồ ăn, đời thường",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"lut": "am"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "hieu_ung",
+"ma": "loc_mau_lanh",
+"ten": "Lọc màu lạnh sạch",
+"nhom": "mau",
+"mo_ta": "Công nghệ, tin tức",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"lut": "lanh"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "kieu_chu",
+"ma": "phu_de_karaoke",
+"ten": "Phụ đề tô từ",
+"nhom": "phu_de",
+"mo_ta": "Chữ trắng viền, từ đang đọc đổi màu nhấn; ≤2 dòng, 3-10 từ/đoạn",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"font": "BeVietnamPro-ExtraBold",
+"co": 54,
+"mau": "#ffffff",
+"mau_nhan": "#ff7a1a",
+"vi_tri": "duoi_giua"
+},
+"tep": null,
+"nguon": "Be Vietnam Pro / Oswald (OFL, dùng công khai được)",
+"giay_phep": "OFL",
+"dung_cong_khai": true
+},
+{
+"loai": "kieu_chu",
+"ma": "phu_de_tu_khoa",
+"ten": "Phụ đề tô từ khóa",
+"nhom": "phu_de",
+"mo_ta": "Như video mẫu: câu trắng, từ khóa đổi màu cam",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"font": "BeVietnamPro-ExtraBold",
+"co": 58,
+"mau": "#ffffff",
+"mau_nhan": "#ff7a1a"
+},
+"tep": null,
+"nguon": "Be Vietnam Pro / Oswald (OFL, dùng công khai được)",
+"giay_phep": "OFL",
+"dung_cong_khai": true
+},
+{
+"loai": "kieu_chu",
+"ma": "tieu_de_hero",
+"ten": "Tiêu đề lớn mở đầu",
+"nhom": "tieu_de",
+"mo_ta": "2 dòng: dòng trắng + dòng màu, bật vào trong 0.3s",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"font": "oswald",
+"co": 104,
+"mau": "#ffffff",
+"mau_nhan": "#ff5a1f"
+},
+"tep": null,
+"nguon": "Be Vietnam Pro / Oswald (OFL, dùng công khai được)",
+"giay_phep": "OFL",
+"dung_cong_khai": true
+},
+{
+"loai": "kieu_chu",
+"ma": "the_buoc",
+"ten": "Nhãn BƯỚC x/y",
+"nhom": "nhan",
+"mo_ta": "Chip đỏ cam \"BƯỚC 3/8\" + tiêu đề bước (kiểu video mẫu)",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"font": "BeVietnamPro-ExtraBold",
+"nen": "#ff4d2e",
+"co": 28
+},
+"tep": null,
+"nguon": "Be Vietnam Pro / Oswald (OFL, dùng công khai được)",
+"giay_phep": "OFL",
+"dung_cong_khai": true
+},
+{
+"loai": "kieu_chu",
+"ma": "chip_tu_khoa",
+"ten": "Chip từ khóa",
+"nhom": "nhan",
+"mo_ta": "Viên thuốc bo tròn, chữ đậm, trượt vào",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"nen": "#ffffff",
+"mau": "#111111",
+"co": 30
+},
+"tep": null,
+"nguon": "Be Vietnam Pro / Oswald (OFL, dùng công khai được)",
+"giay_phep": "OFL",
+"dung_cong_khai": true
+},
+{
+"loai": "kieu_chu",
+"ma": "nguon_tin",
+"ten": "Dòng nguồn",
+"nhom": "thong_tin",
+"mo_ta": "Chữ nhỏ góc dưới: \"Nguồn: ...\"",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"font": "BeVietnamPro-Medium",
+"co": 24,
+"do_mo": 0.8
+},
+"tep": null,
+"nguon": "Be Vietnam Pro / Oswald (OFL, dùng công khai được)",
+"giay_phep": "OFL",
+"dung_cong_khai": true
+},
+{
+"loai": "kieu_chu",
+"ma": "lower_third",
+"ten": "Thẻ tên người nói",
+"nhom": "thong_tin",
+"mo_ta": "Tên + chức danh, trượt từ trái",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"co": 34
+},
+"tep": null,
+"nguon": "Be Vietnam Pro / Oswald (OFL, dùng công khai được)",
+"giay_phep": "OFL",
+"dung_cong_khai": true
+},
+{
+"loai": "kieu_chu",
+"ma": "meo_ghi_chu",
+"ten": "Ghi chú mẹo",
+"nhom": "thong_tin",
+"mo_ta": "Thẻ nhỏ biểu tượng 💡 dưới khung chính (như video mẫu)",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"co": 26
+},
+"tep": null,
+"nguon": "Be Vietnam Pro / Oswald (OFL, dùng công khai được)",
+"giay_phep": "OFL",
+"dung_cong_khai": true
+},
+{
+"loai": "kieu_chu",
+"ma": "cta_cuoi",
+"ten": "Kêu gọi cuối video",
+"nhom": "ket",
+"mo_ta": "Theo dõi / bình luận / lưu lại, kèm nút",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"co": 58
+},
+"tep": null,
+"nguon": "Be Vietnam Pro / Oswald (OFL, dùng công khai được)",
+"giay_phep": "OFL",
+"dung_cong_khai": true
+},
+{
+"loai": "phong_cach",
+"ma": "huong_dan_toi",
+"ten": "Hướng dẫn từng bước nền tối",
+"nhom": "huong_dan",
+"mo_ta": "Rút từ video mẫu anh gửi 17/12 (HelixStu): nền lưới tối, thẻ BƯỚC x/y, ảnh màn hình trong khung bo góc, phụ đề tô từ khóa cam, ghi chú mẹo, cảnh báo cuối video",
+"tags": [
+"huong-dan",
+"cong-nghe"
+],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"nen": "nen_luoi_toi",
+"khung": "khung_bo_goc",
+"phu_de": "phu_de_tu_khoa",
+"nhan": "the_buoc",
+"ghi_chu": "meo_ghi_chu",
+"chuyen_canh_chinh": "cat",
+"chuyen_canh_doi_buoc": "truot_len",
+"sfx_doi_buoc": "whoosh_2",
+"sfx_hien_chu": "click",
+"nhac_mood": "tech",
+"am_luong_nhac": 0.12,
+"nhip_canh_giay": [
+2.5,
+4.5
+],
+"cau_truc": [
+"hook 0-3s: câu gây tò mò + tiêu đề hero",
+"lời hứa: xem hết để tránh lỗi",
+"các bước, mỗi bước 1 thẻ",
+"lưu ý/giới hạn cuối",
+"câu hỏi kéo bình luận"
+]
+},
+"tep": null,
+"nguon": "Phân tích video tham khảo (không chép hình/thương hiệu)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "phong_cach",
+"ma": "pov_doi_thuong",
+"ten": "POV đời thường",
+"nhom": "pov",
+"mo_ta": "POV đời thường (rút từ 3 video mẫu anh gửi 17/12): kể theo mốc giờ, cắt nhanh 1,3–2,8s/cảnh, xen góc tay thứ nhất + góc đặt máy rộng, giữ tiếng gốc, chữ ít",
+"tags": [
+"pov"
+],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"chuyen_canh_chinh": "cat",
+"hieu_ung": [
+"zoom_nhip",
+"lam_cham"
+],
+"phu_de": "phu_de_karaoke",
+"nhac_mood": "lofi",
+"giu_mau_goc": true,
+"nhip_canh_giay": [
+1.3,
+2.8
+],
+"hook": "0-3s: nhãn (POV) hoặc màn hình báo thức + số tập",
+"nhan_moc_gio": "giờ to giữa trên (vd 3:50) + 1 dòng hành động nhỏ",
+"xen_goc": [
+"tay thứ nhất",
+"đặt máy rộng thấy người"
+],
+"dem_so": "lặp thao tác thì hiện +1 +2 +3",
+"am_thanh": "giữ tiếng gốc (ASMR) + nhạc nhỏ",
+"ket": "mốc giờ hoàn thành (vd 16:00 Hoàn thành)",
+"chu_it": true
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "phong_cach",
+"ma": "tin_chay",
+"ten": "Tin Chay (bản tin)",
+"nhom": "tin",
+"mo_ta": "Đang chạy bằng máy FFmpeg: studio/kenh/tin-chay/phong-cach.json",
+"tags": [
+"tin"
+],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"may_dung": "ffmpeg",
+"tep": "studio/kenh/tin-chay/phong-cach.json"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "tu-viet",
+"dung_cong_khai": true
+},
+{
+"loai": "kieu_chu",
+"ma": "moc_gio",
+"ten": "Mốc giờ POV",
+"nhom": "nhan",
+"mo_ta": "Giờ chữ to đậm giữa trên + 1 dòng hành động nhỏ bên dưới",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"font": "BeVietnamPro-ExtraBold",
+"co": 96,
+"co_phu": 36,
+"mau": "#ffffff",
+"vi_tri": "tren_giua"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "OFL",
+"dung_cong_khai": true
+},
+{
+"loai": "kieu_chu",
+"ma": "dem_so",
+"ten": "Đếm số +1",
+"nhom": "nhan",
+"mo_ta": "Số nhỏ +1, +2… bật cạnh vật khi lặp thao tác",
+"tags": [],
+"thoi_luong": null,
+"bpm": null,
+"thong_so": {
+"co": 40,
+"mau": "#ffffff"
+},
+"tep": null,
+"nguon": "tự viết (TOMI)",
+"giay_phep": "OFL",
+"dung_cong_khai": true
+}
+]
+}

@@ -1,0 +1,24 @@
+{
+  "khung": {"rong": 1080, "cao": 1920, "fps": 30},
+  "phong_cach": "huong_dan_toi",
+  "canh": [
+    {"id": "c1", "nguon": {"loai": "nen", "thoi_luong": 3},
+     "chu": [{"kieu": "tieu_de_hero", "noi_dung": "TOMI tự edit\nvideo cho anh"}],
+     "sfx": [{"ma": "whoosh", "tai": 0}]},
+    {"id": "c2", "nguon": {"loai": "nen", "thoi_luong": 3}, "chuyen_vao": {"ma": "truot_len"},
+     "chu": [{"kieu": "the_buoc", "noi_dung": "BƯỚC 1/3 | Bỏ clip vào thư mục"}, {"kieu": "meo_ghi_chu", "noi_dung": "Clip thô, 1 video mẫu, logo", "tu": 0.6}],
+     "sfx": [{"ma": "whoosh_2", "tai": 0}, {"ma": "click", "tai": 0.6}]},
+    {"id": "c3", "nguon": {"loai": "nen", "thoi_luong": 3}, "chuyen_vao": {"ma": "truot_len"},
+     "chu": [{"kieu": "the_buoc", "noi_dung": "BƯỚC 2/3 | AI dựng storyboard"}, {"kieu": "chip_tu_khoa", "noi_dung": "chọn cảnh đắt giá", "tu": 0.5}]},
+    {"id": "c4", "nguon": {"loai": "nen", "thoi_luong": 3}, "chuyen_vao": {"ma": "mong_mat"},
+     "chu": [{"kieu": "the_buoc", "noi_dung": "BƯỚC 3/3 | Anh sửa tay, bấm xuất"}]}
+  ],
+  "phu_de": {"bat": true, "doan": [
+    {"noi_dung": "Không cắt video, mà *viết storyboard*", "tu": 0.2, "den": 2.8},
+    {"noi_dung": "Anh chỉ cần *bỏ clip* vào thư mục", "tu": 3.2, "den": 5.6},
+    {"noi_dung": "AI tự chọn *cảnh đắt giá*", "tu": 6.0, "den": 8.4},
+    {"noi_dung": "Chỗ nào chưa ưng, anh *sửa tay*", "tu": 9.0, "den": 11.0}
+  ]},
+  "nhac": {"ma": "tech"},
+  "ket": {"noi_dung": "Lưu lại để *dùng thử*", "giay": 2}
+}
