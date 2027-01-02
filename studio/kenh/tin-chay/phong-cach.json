@@ -1,6 +1,7 @@
 {
   "_ghi_chu": "Phong cách edit kênh Tin Chay. Máy dựng studio/tin-chay/dung_tin.py đọc file này. Mọi góp ý sửa video của anh: ghi vào tab Tiêu chuẩn QC Sheet Tin chay TRƯỚC, rồi sửa số ở đây. Màu ghi [R,G,B].",
   "khung": {"rong": 1080, "cao": 1920, "fps": 30},
+  "chuyen_canh": {"mac_dinh": "cat", "giay": 0.4, "_ghi_chu": "cat | mo | truot-trai | truot-len | phong | loe; từng câu đổi bằng \"chuyen\" trong kịch bản"},
   "bo_cuc": {
     "dai_xanh_y": 1440,
     "chuyen_mo": 260,
